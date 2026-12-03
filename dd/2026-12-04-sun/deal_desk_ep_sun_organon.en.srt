@@ -1,0 +1,483 @@
+1
+00:00:00,500 --> 00:00:05,425
+Here's a number worth stopping for. $11.75 billion. That's what Sun
+
+2
+00:00:05,425 --> 00:00:10,203
+Pharma, India's biggest drug maker, agreed to pay for Organon, an
+
+3
+00:00:10,203 --> 00:00:14,466
+American company most of you have probably never heard of.
+
+4
+00:00:15,066 --> 00:00:19,970
+And here's the wild part. Organon's own adviser ran a cash-flow
+
+5
+00:00:19,970 --> 00:00:24,096
+model. It topped out at $13.90 a share. Sun paid $14.
+
+6
+00:00:24,696 --> 00:00:28,172
+So why pay more than the seller's own model? I read the merger
+
+7
+00:00:28,172 --> 00:00:30,920
+filings, so you don't have to. Let's get into it.
+
+8
+00:00:31,920 --> 00:00:36,532
+So first: who exactly is Organon? Organon was born in June 2021,
+
+9
+00:00:36,532 --> 00:00:41,071
+when Merck spun off the businesses it no longer wanted. Women's
+
+10
+00:00:41,071 --> 00:00:44,746
+health, biosimilars, and a big bag of older brands.
+
+11
+00:00:45,296 --> 00:00:49,209
+But it didn't leave home for free. Organon started life with
+
+12
+00:00:49,209 --> 00:00:53,318
+$9.5 billion of debt. And $9 billion of that went straight back
+
+13
+00:00:53,318 --> 00:00:56,449
+to Merck. That debt has shaped everything since.
+
+14
+00:00:57,049 --> 00:01:04,373
+In 2025, Organon made $6.2 billion in revenue, down 3%. Almost $3.7 billion came from
+
+15
+00:01:04,373 --> 00:01:10,749
+established brands: older medicines, most of them long past their patents.
+
+16
+00:01:11,299 --> 00:01:15,660
+In May 2025, it cut its quarterly dividend from 28 cents a
+
+17
+00:01:15,660 --> 00:01:19,270
+share, to 2 cents. The reason? Paying down debt.
+
+18
+00:01:19,820 --> 00:01:24,405
+Then, in October, its CEO resigned. An internal investigation found
+
+19
+00:01:24,405 --> 00:01:28,512
+that some U.S. wholesalers had been asked to buy more of its
+
+20
+00:01:28,512 --> 00:01:32,002
+contraceptive implant, Nexplanon, than they needed.
+
+21
+00:01:32,602 --> 00:01:38,669
+So, picture the company Sun was looking at. Big. Profitable. Carrying a lot of debt. And
+
+22
+00:01:38,669 --> 00:01:44,736
+losing a little ground, every year. And keep one date in mind: 26 April 2027. That's the
+
+23
+00:01:44,736 --> 00:01:49,286
+latest this deal's deadline can stretch to. We'll come back to it.
+
+24
+00:01:50,286 --> 00:01:55,971
+Now, flip to Sun. Sun Pharma is India's largest drug maker. And for years, it's been
+
+25
+00:01:55,971 --> 00:02:01,046
+trying to grow beyond generics, into its own branded, speciality medicines.
+
+26
+00:02:01,596 --> 00:02:06,426
+Organon helps in three ways. First, scale. In its last financial
+
+27
+00:02:06,426 --> 00:02:11,256
+year, Sun made about $6.2 billion in revenue. Organon made about
+
+28
+00:02:11,256 --> 00:02:14,577
+the same. So overnight, Sun roughly doubles.
+
+29
+00:02:15,127 --> 00:02:19,684
+Second, reach. Together, they'll sell in more than 150 markets,
+
+30
+00:02:19,684 --> 00:02:23,373
+with 18 of them bringing in over $100 million each.
+
+31
+00:02:23,873 --> 00:02:28,039
+Third, new businesses. Sun becomes a top three player in women's
+
+32
+00:02:28,039 --> 00:02:31,750
+health worldwide, and the seventh largest in biosimilars.
+
+33
+00:02:32,350 --> 00:02:38,090
+And this isn't Sun's first big bet on a company in trouble. In 2014, it bought
+
+34
+00:02:38,090 --> 00:02:44,271
+Ranbaxy, a rival hit by U.S. drug safety bans, for about $4 billion, including debt.
+
+35
+00:02:44,271 --> 00:02:48,907
+But that time, Sun paid in shares. This time, it's paying cash.
+
+36
+00:02:49,457 --> 00:02:54,453
+Not bad, for a company Dilip Shanghvi started in the early 1980s, with
+
+37
+00:02:54,453 --> 00:02:58,522
+5 psychiatry drugs, and ₹10,000 borrowed from his father.
+
+38
+00:02:59,522 --> 00:03:02,738
+So how did the price get to $14? The merger proxy
+
+39
+00:03:02,738 --> 00:03:05,692
+tells the story. And it was a proper auction.
+
+40
+00:03:06,192 --> 00:03:11,172
+Organon's board looked at everything: selling parts, merging, or selling the
+
+41
+00:03:11,172 --> 00:03:15,103
+whole company. It received about 24 indications of interest.
+
+42
+00:03:15,653 --> 00:03:20,259
+Sun opened with a range: $12 to $14 a share. Then it firmed
+
+43
+00:03:20,259 --> 00:03:23,851
+up, at $13.50. The board's answer? Not enough.
+
+44
+00:03:24,401 --> 00:03:30,186
+Meanwhile, rivals circled. One bidder, called Party C in the filing,
+
+45
+00:03:30,186 --> 00:03:35,546
+moved from $11.75 to $13. Another, Party D, floated $12 to $14.
+
+46
+00:03:36,096 --> 00:03:39,791
+Then came the final round. Party C said it couldn't line up
+
+47
+00:03:39,791 --> 00:03:42,859
+its financing in time. Party D didn't bid at all.
+
+48
+00:03:43,409 --> 00:03:50,317
+Sun put in $14. Organon's chair, Carrie Cox, pushed for $14.50. Dilip Shanghvi,
+
+49
+00:03:50,317 --> 00:03:56,088
+Sun's founder, held at $14. On 26 April 2026, the deal was signed.
+
+50
+00:03:56,638 --> 00:04:00,841
+Notice what decided it. Not just the price. The certainty of the money.
+
+51
+00:04:01,841 --> 00:04:06,124
+Now, $11.75 billion is the headline. But Organon's
+
+52
+00:04:06,124 --> 00:04:09,808
+shareholders aren't getting $11.75 billion.
+
+53
+00:04:10,308 --> 00:04:15,772
+$14 times about 285 million shares is roughly $4 billion. That's the
+
+54
+00:04:15,772 --> 00:04:21,396
+equity. The rest, about $7.8 billion, is the debt Organon carries, net
+
+55
+00:04:21,396 --> 00:04:25,494
+of cash, and other obligations, which Sun takes on.
+
+56
+00:04:26,044 --> 00:04:30,250
+Think of it like buying a house with a mortgage. You pay the seller
+
+57
+00:04:30,250 --> 00:04:34,267
+for the house. And you take over the loan. Add the two together,
+
+58
+00:04:34,267 --> 00:04:37,343
+and you get the enterprise value: $11.75 billion.
+
+59
+00:04:37,943 --> 00:04:44,896
+Organon's adjusted EBITDA for 2025 was about $1.9 billion. So Sun is paying roughly
+
+60
+00:04:44,896 --> 00:04:51,849
+6.2 times. The comparable deals Morgan Stanley looked at went for 6.2 to 6.5 times.
+
+61
+00:04:51,849 --> 00:04:56,791
+So on that yardstick, Sun paid at the low end of the range.
+
+62
+00:04:57,341 --> 00:05:01,775
+For shareholders, though, $14 was more than double the $6.91 the
+
+63
+00:05:01,775 --> 00:05:05,793
+stock closed at on 9 April, before press reports moved it.
+
+64
+00:05:06,793 --> 00:05:13,310
+So, back to our puzzle. The cash-flow model said $6.80 to $13.90. Sun paid $14. Why?
+
+65
+00:05:13,860 --> 00:05:19,560
+Look at what that model assumed. Organon's own projections had revenue rising for
+
+66
+00:05:19,560 --> 00:05:25,331
+a few years, peaking in 2029, and then falling. And beyond the forecast, the model
+
+67
+00:05:25,331 --> 00:05:29,342
+assumed Organon would shrink, by 0 to 2% a year, forever.
+
+68
+00:05:29,892 --> 00:05:35,103
+That's Organon on its own. Older drugs, heavy debt, slowly fading. But Sun
+
+69
+00:05:35,103 --> 00:05:39,681
+isn't buying Organon on its own. It's buying Organon, inside Sun.
+
+70
+00:05:40,281 --> 00:05:45,450
+Sun expects synergies of more than $350 million, within 2 to 4
+
+71
+00:05:45,450 --> 00:05:50,451
+years. Count that as yearly savings, and the multiple Sun is
+
+72
+00:05:50,451 --> 00:05:54,453
+paying drops from about 6.2 times to around 5.2.
+
+73
+00:05:55,003 --> 00:05:59,664
+And here's a detail most coverage missed. In January, Organon itself
+
+74
+00:05:59,664 --> 00:06:03,983
+showed Sun a preliminary estimate of about $700 million in cost
+
+75
+00:06:03,983 --> 00:06:07,822
+savings. That's double what Sun has promised the market.
+
+76
+00:06:08,372 --> 00:06:10,907
+And running older brands cheaply, around the
+
+77
+00:06:10,907 --> 00:06:13,500
+world, is exactly what Sun does for a living.
+
+78
+00:06:14,050 --> 00:06:19,187
+To be fair, the cash-flow model is only one of several. Morgan Stanley's
+
+79
+00:06:19,187 --> 00:06:24,182
+comparable deals analysis gave $13.40 to $15.30, which does cover $14.
+
+80
+00:06:24,732 --> 00:06:29,172
+But here's the point. The seller's model values Organon as Organon.
+
+81
+00:06:29,172 --> 00:06:33,016
+The buyer values it as part of Sun. That gap, is the deal.
+
+82
+00:06:34,016 --> 00:06:38,581
+Now, the money. Sun is paying cash. But it didn't have $12 billion
+
+83
+00:06:38,581 --> 00:06:42,938
+sitting around. At the end of March, it had about $3.6 billion.
+
+84
+00:06:43,488 --> 00:06:48,112
+So it lined up a bridge loan: about $12 billion, committed by banks, for
+
+85
+00:06:48,112 --> 00:06:52,672
+18 months. A bridge is exactly what it sounds like. Short-term money to
+
+86
+00:06:52,672 --> 00:06:55,947
+get you across, until you arrange something longer.
+
+87
+00:06:56,497 --> 00:07:01,003
+That loan was spread across 11 banks, roughly $1 billion each. State
+
+88
+00:07:01,003 --> 00:07:04,515
+Bank of India is the only Indian lender in the group.
+
+89
+00:07:05,065 --> 00:07:08,606
+And reports say Sun has started replacing it: a $4
+
+90
+00:07:08,606 --> 00:07:12,146
+billion, five-year loan, plus rupee bonds at home.
+
+91
+00:07:12,696 --> 00:07:19,009
+So what does that do to the balance sheet? Moody's expects net debt at about 2.3 times
+
+92
+00:07:19,009 --> 00:07:25,102
+EBITDA right after the deal, falling towards 1.5 times within about 18 months. Both
+
+93
+00:07:25,102 --> 00:07:29,727
+Moody's and S&P still rate Sun investment grade. Baa1 and BBB+.
+
+94
+00:07:30,727 --> 00:07:35,144
+Now, the part most coverage skipped. Who carries the risk, if this falls apart?
+
+95
+00:07:35,694 --> 00:07:40,331
+If Organon walks away for a better offer, it pays Sun $120
+
+96
+00:07:40,331 --> 00:07:43,929
+million. That's about 3% of the equity value.
+
+97
+00:07:44,479 --> 00:07:49,891
+And if Sun walks, or the deal fails? Organon asked for a 7% reverse break fee. It
+
+98
+00:07:49,891 --> 00:07:54,435
+didn't get one. There's no reverse break fee in the final agreement.
+
+99
+00:07:54,985 --> 00:08:00,607
+Instead, Organon can go to court, and force Sun to close. Lawyers call it specific
+
+100
+00:08:00,607 --> 00:08:05,680
+performance. And the Indian parent's own exposure is capped at $1 billion.
+
+101
+00:08:06,229 --> 00:08:10,520
+There's an Indian angle, too. Sun has to stay within India's overseas
+
+102
+00:08:10,520 --> 00:08:14,562
+investment limits, and report the investment to the Reserve Bank.
+
+103
+00:08:15,112 --> 00:08:20,451
+And there's a clock. If regulators are still reviewing it, the deadline can be
+
+104
+00:08:20,451 --> 00:08:25,858
+pushed out to 26 April 2027. But if Sun is the one who extends it, Sun takes on
+
+105
+00:08:25,858 --> 00:08:29,554
+a tougher duty to accept the fixes regulators ask for.
+
+106
+00:08:30,554 --> 00:08:35,464
+So, what could go wrong? Three things to watch. One: Nexplanon. It's
+
+107
+00:08:35,464 --> 00:08:39,940
+Organon's flagship contraceptive implant. U.S. sales are under
+
+108
+00:08:39,940 --> 00:08:43,911
+pressure, and S&P flags that it loses exclusivity soon.
+
+109
+00:08:44,461 --> 00:08:48,936
+Two: integration. Merging two companies this size is hard, and the
+
+110
+00:08:48,936 --> 00:08:53,005
+savings take years to show up. Both rating agencies flag it.
+
+111
+00:08:53,555 --> 00:08:56,793
+Three: debt. If cash flows disappoint, paying
+
+112
+00:08:56,793 --> 00:08:59,815
+down $12 billion of borrowing gets slower.
+
+113
+00:09:00,415 --> 00:09:05,153
+As of early December, most approvals are in. Europe's competition
+
+114
+00:09:05,153 --> 00:09:10,036
+regulator hasn't ruled yet. And Sun expects to close by March 2027.
+
+115
+00:09:11,036 --> 00:09:15,210
+So, was $14 too much? It depends on whose model you believe.
+
+116
+00:09:15,760 --> 00:09:20,570
+On its own, Organon was a shrinking business with too much debt.
+
+117
+00:09:20,570 --> 00:09:25,079
+Inside Sun, with savings and global reach, it could be worth
+
+118
+00:09:25,079 --> 00:09:28,836
+more. Sun has put $11.75 billion behind that view.
+
+119
+00:09:29,436 --> 00:09:33,976
+This isn't investment advice. We explain deals. We don't tell you what to buy.
+
+120
+00:09:34,476 --> 00:09:38,378
+If you want the next deal broken down like this, subscribe. And tell
+
+121
+00:09:38,378 --> 00:09:41,419
+me in the comments, which deal I should open up next.
