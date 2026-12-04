@@ -1,0 +1,315 @@
+1
+00:00:00,500 --> 00:00:05,572
+Last month, Mahanadi Coalfields, the company that digs about one in every five
+
+2
+00:00:05,572 --> 00:00:09,539
+tonnes of India's coal, sold 10% of its shares to the public.
+
+3
+00:00:10,039 --> 00:00:12,925
+The issue was worth nearly ₹9,000 crore.
+
+4
+00:00:13,425 --> 00:00:16,765
+Mahanadi Coalfields will not receive a single rupee of it.
+
+5
+00:00:17,315 --> 00:00:21,239
+And retail investors bought less than half of the shares set aside for them.
+
+6
+00:00:21,789 --> 00:00:25,966
+So who actually bought this coal giant? And why is Coal India selling it?
+
+7
+00:00:26,416 --> 00:00:27,648
+Let's open the order book.
+
+8
+00:00:28,648 --> 00:00:32,591
+Mahanadi Coalfields was set up in 1992, and it mines the
+
+9
+00:00:32,591 --> 00:00:35,618
+Talcher and Ib Valley coalfields in Odisha.
+
+10
+00:00:36,018 --> 00:00:39,319
+It runs 17 mines, and last financial year it
+
+11
+00:00:39,319 --> 00:00:42,470
+produced about 218 million tonnes of coal.
+
+12
+00:00:42,870 --> 00:00:45,900
+That's roughly 28% of Coal India's output, and
+
+13
+00:00:45,900 --> 00:00:48,864
+about a fifth of all the coal mined in India.
+
+14
+00:00:49,265 --> 00:00:51,202
+Most of it goes to power stations.
+
+15
+00:00:51,652 --> 00:00:58,075
+It's also very profitable. Last year it earned about ₹10,700 crore after tax, roughly a
+
+16
+00:00:58,075 --> 00:01:03,465
+third of Coal India's entire group profit, and it carries almost no debt.
+
+17
+00:01:03,965 --> 00:01:07,808
+Until last month, Coal India owned all of it. And the
+
+18
+00:01:07,808 --> 00:01:11,361
+Government of India owns about 61% of Coal India.
+
+19
+00:01:12,261 --> 00:01:13,974
+This was not a normal IPO.
+
+20
+00:01:14,374 --> 00:01:19,072
+Every share on offer came from Coal India: 66 crore shares, exactly
+
+21
+00:01:19,072 --> 00:01:22,929
+10% of the company, in what's called an offer for sale.
+
+22
+00:01:23,379 --> 00:01:27,429
+In an offer for sale, the company issues no new shares. Existing
+
+23
+00:01:27,429 --> 00:01:31,225
+shares simply change hands, so the money goes to the seller.
+
+24
+00:01:31,625 --> 00:01:34,429
+Here, that's Coal India. Mahanadi gets nothing.
+
+25
+00:01:34,979 --> 00:01:40,078
+The price band was ₹129 to ₹136 a share. At the top of the
+
+26
+00:01:40,078 --> 00:01:45,529
+band, the issue raised nearly ₹9,000 crore for Coal India, and
+
+27
+00:01:45,529 --> 00:01:49,749
+valued the whole company at about ₹90,000 crore.
+
+28
+00:01:50,249 --> 00:01:56,042
+The shares were split into buckets: 42.5% for big institutions, nearly
+
+29
+00:01:56,042 --> 00:02:01,670
+30% for retail investors, about 13% for wealthy individuals, 10% for
+
+30
+00:02:01,670 --> 00:02:05,974
+Coal India's own shareholders, and 5% for employees.
+
+31
+00:02:06,874 --> 00:02:08,087
+Now watch the scoreboard.
+
+32
+00:02:08,537 --> 00:02:14,615
+The day before the issue opened, anchor investors put in about ₹2,300
+
+33
+00:02:14,615 --> 00:02:20,077
+crore. The largest single cheque came from LIC, at ₹568 crore.
+
+34
+00:02:20,577 --> 00:02:24,146
+Day one: the book was covered just 0.38 times.
+
+35
+00:02:24,546 --> 00:02:26,359
+Day two: 0.49.
+
+36
+00:02:26,859 --> 00:02:30,420
+Then on the last day, the institutions arrived.
+
+37
+00:02:30,420 --> 00:02:33,527
+Their bucket ended 4.95 times subscribed.
+
+38
+00:02:34,027 --> 00:02:39,503
+Everyone else held back. Wealthy individuals bid for about two-thirds of their
+
+39
+00:02:39,503 --> 00:02:43,785
+quota. Retail investors, for under half. Employees, just 22%.
+
+40
+00:02:44,235 --> 00:02:47,531
+Overall, the book closed 1.52 times covered,
+
+41
+00:02:47,531 --> 00:02:50,527
+carried almost entirely by institutions.
+
+42
+00:02:51,427 --> 00:02:54,335
+Why did retail investors stay away? The reviews
+
+43
+00:02:54,335 --> 00:02:57,429
+published before the issue pointed to four things.
+
+44
+00:02:57,879 --> 00:03:04,640
+First, profits have been sliding. After-tax profit fell from about
+
+45
+00:03:04,640 --> 00:03:10,582
+₹11,800 crore in FY2024, to about ₹10,700 crore in FY2026.
+
+46
+00:03:11,032 --> 00:03:15,355
+Second, the extra price Mahanadi earns on coal sold through
+
+47
+00:03:15,355 --> 00:03:19,825
+e-auctions has shrunk, from about ₹800 a tonne to under ₹300.
+
+48
+00:03:20,275 --> 00:03:24,780
+Third, control. Most of its coal is sold at prices notified by Coal
+
+49
+00:03:24,780 --> 00:03:28,679
+India, and Coal India decides how much profit comes out as
+
+50
+00:03:28,679 --> 00:03:32,310
+dividends. Last year, that was roughly three-quarters.
+
+51
+00:03:32,760 --> 00:03:35,633
+And fourth, the energy transition, which raises
+
+52
+00:03:35,633 --> 00:03:38,751
+questions about how long coal demand keeps growing.
+
+53
+00:03:39,251 --> 00:03:44,140
+Recent history didn't help either. When Bharat Coking Coal listed in
+
+54
+00:03:44,140 --> 00:03:48,885
+January, its issue was covered nearly 147 times. When Coal India's
+
+55
+00:03:48,885 --> 00:03:53,558
+mine-planning arm listed in March, it was covered just over once.
+
+56
+00:03:54,008 --> 00:03:58,335
+None of this is a verdict on the shares. It's simply what investors were weighing.
+
+57
+00:03:59,235 --> 00:04:03,009
+So why sell now? The stated aim is to unlock value, so that a
+
+58
+00:04:03,009 --> 00:04:06,535
+business buried inside the group gets a price of its own.
+
+59
+00:04:06,985 --> 00:04:12,247
+There's also a rulebook. Under listing rules revised this year, a company
+
+60
+00:04:12,247 --> 00:04:17,726
+valued between ₹50,000 crore and ₹1 lakh crore can list with as little as 8%
+
+61
+00:04:17,726 --> 00:04:21,907
+public shareholding, but it must reach 25% within 5 years.
+
+62
+00:04:22,357 --> 00:04:25,922
+Mahanadi listed with 10%. And the government has
+
+63
+00:04:25,922 --> 00:04:28,744
+approved Coal India selling up to 25%.
+
+64
+00:04:29,194 --> 00:04:34,335
+So this is unlikely to be the last sale. Another 15% of the company would have to
+
+65
+00:04:34,335 --> 00:04:38,778
+reach the public within 5 years, unless the rules or deadlines change.
+
+66
+00:04:39,228 --> 00:04:42,300
+And the money from each sale goes to Coal India,
+
+67
+00:04:42,300 --> 00:04:45,116
+which is itself 61% owned by the government.
+
+68
+00:04:46,016 --> 00:04:49,237
+So, back to the question. Who bought Mahanadi Coalfields?
+
+69
+00:04:49,687 --> 00:04:54,530
+Mostly institutions: insurers like LIC, mutual funds and foreign funds,
+
+70
+00:04:54,530 --> 00:04:58,487
+who bid for nearly five times what was set aside for them.
+
+71
+00:04:58,887 --> 00:05:01,148
+Retail investors mostly sat it out.
+
+72
+00:05:01,548 --> 00:05:05,300
+Coal India got nearly ₹9,000 crore in cash, and
+
+73
+00:05:05,300 --> 00:05:08,733
+kept 90% of its most profitable subsidiary.
+
+74
+00:05:09,183 --> 00:05:13,165
+And Mahanadi itself? Not a rupee. Just a share price of its own,
+
+75
+00:05:13,165 --> 00:05:16,400
+and a public scoreboard for everything it does next.
+
+76
+00:05:16,900 --> 00:05:20,978
+The shares began trading on 27 November. We won't get into share
+
+77
+00:05:20,978 --> 00:05:24,227
+prices here. On this channel, we stick to the deal.
+
+78
+00:05:25,127 --> 00:05:29,098
+If you want the next big deal explained in plain English, subscribe.
+
+79
+00:05:29,098 --> 00:05:32,544
+And tell me in the comments which deal we should open next.
