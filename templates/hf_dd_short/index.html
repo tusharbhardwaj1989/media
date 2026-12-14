@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "InterX"; font-weight: 800; src: url("assets/fonts/inter-latin-800-normal.woff2"); }
+      @font-face { font-family: "InterX"; font-weight: 600; src: url("assets/fonts/inter-latin-600-normal.woff2"); }
+      @font-face { font-family: "PlexX"; font-weight: 700; src: url("assets/fonts/ibm-plex-mono-latin-700-normal.woff2"); }
+      @font-face { font-family: "CaveatX"; font-weight: 600; src: url("assets/fonts/caveat-latin-600-normal.woff2"); }
+      :root { --bg: #f4f2ec; --ink: #1c2230; --mute: #6b7280; --tata: #2257a8; --apl: #c96f12; --red: #b8322a; --green: #24785a; --card: #fffdf8; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+      #root { position: relative; width: 100%; height: 100%; font-family: "InterX", sans-serif; color: var(--ink);
+        background-color: var(--bg);
+        background-image: linear-gradient(#e7e3d8 2px, transparent 2px), linear-gradient(90deg, #e7e3d8 2px, transparent 2px);
+        background-size: 72px 72px; }
+      .abs { position: absolute; }
+      .mono { font-family: "PlexX", monospace; font-variant-numeric: tabular-nums; }
+      .hand { font-family: "CaveatX", cursive; }
+      .brand { left: 120px; top: 300px; font-weight: 800; letter-spacing: 0.18em; font-size: 30px; }
+      .brand b { color: var(--apl); }
+      .h1 { left: 120px; width: 760px; font-weight: 800; font-size: 92px; line-height: 1.02; }
+      .lbl { left: 120px; font-weight: 600; font-size: 40px; color: var(--mute); }
+      .barbox { left: 120px; width: 760px; height: 120px; border: 5px solid var(--ink); background: #fff; }
+      .barfill { position: absolute; left: 0; top: 0; bottom: 0; transform-origin: left center; }
+      .card { left: 120px; width: 660px; background: var(--card); border: 3px solid #d9d4c7; border-left: 16px solid var(--ink); border-radius: 12px; padding: 22px 30px; }
+      .card h4 { font-size: 30px; letter-spacing: 0.12em; color: var(--mute); font-weight: 600; }
+      .card .v { font-size: 72px; font-weight: 700; margin-top: 6px; }
+      .stamp { border: 8px solid var(--red); color: var(--red); font-weight: 800; font-size: 64px; letter-spacing: 0.05em; padding: 10px 28px; background: rgba(255,253,248,.92); white-space: nowrap; }
+      .cap { left: 120px; width: 660px; text-align: center; font-weight: 800; font-size: 50px; line-height: 1.1; color: #fff;
+        background: rgba(28,34,48,.92); border-radius: 14px; padding: 16px 20px; }
+      .src { left: 120px; width: 660px; top: 1202px; font-size: 28px; color: #757b88; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="28" data-width="1080" data-height="1920">
+      <div id="brand" class="abs brand clip" data-start="0" data-duration="28" data-track-index="0">THE DEAL <b>DESK</b> INDIA</div>
+
+      <!-- HOOK 0–4.5 -->
+      <div id="hk-title" class="abs h1 clip" style="top:380px" data-start="0" data-duration="4.5" data-track-index="1">Tata Steel cut its <span style="color:var(--red)">APL Apollo</span> deal by over a third.</div>
+      <div id="hk-sub" class="abs hand clip" style="left:120px;width:760px;top:720px;font-size:66px;color:var(--mute)" data-start="0" data-duration="4.5" data-track-index="2">…so why didn't the open offer shrink?</div>
+
+      <!-- PROBLEM 4.5–12 -->
+      <div id="pb-lbl" class="abs lbl clip" style="top:400px" data-start="4.5" data-duration="7.5" data-track-index="1">STAKE BOUGHT FROM THE PROMOTER</div>
+      <div id="pb-bar" class="abs barbox clip" style="top:470px" data-start="4.5" data-duration="7.5" data-track-index="2">
+        <div id="pb-fill" class="barfill" style="width:100%;background:var(--tata)"></div>
+      </div>
+      <div id="pb-num" class="abs mono clip" style="left:120px;top:610px;font-size:120px;font-weight:700" data-start="4.5" data-duration="7.5" data-track-index="3">26.38%</div>
+      <div id="pb-was" class="abs hand clip" style="left:560px;top:660px;font-size:56px;color:var(--red)" data-start="4.5" data-duration="7.5" data-track-index="4">was 26.38%</div>
+      <div id="pb-card" class="abs card clip" style="top:800px" data-start="4.5" data-duration="7.5" data-track-index="5"><h4>NOW PAYING THE FOUNDING FAMILY</h4><div class="v mono">₹9,686 cr</div></div>
+
+      <!-- TWIST 12–21 -->
+      <div id="tw-lbl" class="abs lbl clip" style="top:400px" data-start="12" data-duration="9" data-track-index="1">OPEN OFFER TO THE PUBLIC</div>
+      <div id="tw-bar" class="abs barbox clip" style="top:470px" data-start="12" data-duration="9" data-track-index="2">
+        <div id="tw-fill" class="barfill" style="width:98.6%;background:var(--apl)"></div>
+      </div>
+      <div id="tw-stamp" class="abs stamp clip" style="left:150px;top:610px" data-start="12" data-duration="9" data-track-index="3">UNCHANGED · 26%</div>
+      <div id="tw-num" class="abs mono clip" style="left:120px;top:730px;font-size:100px;font-weight:700;color:var(--apl)" data-start="12" data-duration="9" data-track-index="4">₹16,756 cr</div>
+      <div id="tw-card" class="abs card clip" style="top:840px;border-left-color:var(--green)" data-start="12" data-duration="9" data-track-index="5">
+        <h4 style="font-size:26px">PRICE PER SHARE</h4>
+        <div class="mono" style="font-size:40px;margin-top:4px;color:var(--mute)">Founder&nbsp;&nbsp;₹2,100.00</div>
+        <div id="tw-pub" class="mono" style="font-size:40px;margin-top:2px;color:var(--green)">Public&nbsp;&nbsp;&nbsp;₹2,301.40</div>
+      </div>
+
+      <!-- CTA 21–28 -->
+      <div id="ct-title" class="abs h1 clip" style="top:420px;text-align:center" data-start="21" data-duration="7" data-track-index="1">Why the law keeps the offer alive</div>
+      <div id="ct-arrow" class="abs clip" style="left:430px;top:800px;font-size:160px;font-weight:800;color:var(--red)" data-start="21" data-duration="7" data-track-index="2">↓</div>
+
+      <!-- captions (VO placeholder timing) -->
+      <div id="c1" class="abs cap clip" style="top:1030px" data-start="0.2" data-duration="4.2" data-track-index="6">TATA STEEL CUT ITS DEAL</div>
+      <div id="c2" class="abs cap clip" style="top:1030px" data-start="4.6" data-duration="3.6" data-track-index="6">26.38% DOWN TO 16.47%</div>
+      <div id="c3" class="abs cap clip" style="top:1030px" data-start="8.3" data-duration="3.6" data-track-index="6">₹9,686 CRORE TO THE FAMILY</div>
+      <div id="c4" class="abs cap clip" style="top:1030px" data-start="12.1" data-duration="4.4" data-track-index="6">BUT THE OPEN OFFER? UNTOUCHED</div>
+      <div id="c5" class="abs cap clip" style="top:1030px" data-start="16.6" data-duration="4.3" data-track-index="6">AND THE PUBLIC GETS ₹201 MORE A SHARE</div>
+      <div id="c6" class="abs cap clip" style="top:1030px" data-start="21.1" data-duration="6.8" data-track-index="6">FULL BREAKDOWN LINKED BELOW</div>
+
+      <audio id="bed" class="clip" src="assets/bed.wav" data-start="0" data-duration="28" data-volume="0.6" data-fade-out="1.2"></audio>
+      <div id="src" class="abs src clip" data-start="0" data-duration="28" data-track-index="7">Source: Tata Steel open-offer filings, Nov–Dec 2026</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      // hook: visible at frame 0, gentle punch
+      tl.fromTo("#hk-title", { scale: 1 }, { scale: 1.04, duration: 4.2, ease: "none", transformOrigin: "left top" }, 0);
+      tl.fromTo("#hk-sub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 1.4);
+      // problem: bar shrinks 26.38 -> 16.47 (scaleX 0.6243), counter follows
+      tl.fromTo("#pb-bar", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 4.5);
+      tl.fromTo("#pb-lbl", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 4.5);
+      tl.fromTo("#pb-num", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 4.6);
+      const pv = { v: 26.38 };
+      tl.fromTo(pv, { v: 26.38 }, { v: 16.47, duration: 1.4, ease: "power2.inOut",
+        onUpdate: () => { document.getElementById("pb-num").textContent = pv.v.toFixed(2) + "%"; } }, 5.4);
+      tl.fromTo("#pb-fill", { scaleX: 1 }, { scaleX: 0.6243, duration: 1.4, ease: "power2.inOut" }, 5.4);
+      tl.fromTo("#pb-was", { opacity: 0, rotation: -4 }, { opacity: 1, rotation: -4, duration: 0.3 }, 6.9);
+      tl.fromTo("#pb-card", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, 8.3);
+      // twist
+      tl.fromTo("#tw-lbl", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 12);
+      tl.fromTo("#tw-bar", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 12);
+      tl.fromTo("#tw-fill", { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power3.out" }, 12.2);
+      tl.fromTo("#tw-stamp", { opacity: 0, scale: 1.8, rotation: -5 }, { opacity: 1, scale: 1, rotation: -5, duration: 0.35, ease: "power4.out" }, 13.3);
+      const ov = { v: 0 };
+      tl.fromTo("#tw-num", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 13.8);
+      tl.fromTo(ov, { v: 0 }, { v: 16756, duration: 1.4, ease: "power2.out",
+        onUpdate: () => { document.getElementById("tw-num").textContent = "₹" + Math.round(ov.v).toLocaleString("en-IN") + " cr"; } }, 13.8);
+      tl.fromTo("#tw-card", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.45, ease: "back.out(1.6)" }, 16.6);
+      tl.fromTo("#tw-pub", { scale: 1 }, { scale: 1.12, duration: 0.35, ease: "back.out(2)", transformOrigin: "left center" }, 18.4);
+      tl.fromTo("#tw-num", { y: 0 }, { y: -10, duration: 2.2, ease: "sine.inOut" }, 18.8);
+      // cta
+      tl.fromTo("#ct-title", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 21);
+      tl.fromTo("#ct-arrow", { y: 0 }, { y: 50, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 9 }, 21.3);
+      // caption pops
+      ["#c1","#c2","#c3","#c4","#c5","#c6"].forEach((id, i) => {
+        const s = [0.2, 4.6, 8.3, 12.1, 16.6, 21.1][i];
+        tl.fromTo(id, { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.18, ease: "back.out(2)" }, s);
+      });
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
