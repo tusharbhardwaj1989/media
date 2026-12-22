@@ -1,0 +1,1 @@
+for f in wav/*.wav; do b=$(basename $f .wav); first=${b%%_*}; [ -f vo/$first.json ] && continue; t=batch/dd_text.json; [[ $b == U* ]] && t=batch/uh_text.json; python3 split.py $f vo $t ${b//_/ }; done

@@ -1,0 +1,86 @@
+@D13|Worked example, illustrative numbers
+0|HEADLINE: ₹100 CRORE|N:0:100:₹: cr:0;;S:THE HEADLINE
+1|SELLER GETS ₹70 CRORE|N:100:70:₹: cr:0;;C:SELLER'S BANK ACCOUNT=₹70 crore
+2|WHERE DID ₹30 CRORE GO?|B:Where did ₹30 crore go?
+3|TO THE LENDERS|S:TO THE LENDERS
+4|₹100 CR = ENTERPRISE VALUE|C:ENTERPRISE VALUE=₹100 crore, the whole business
+5|₹40 CR DEBT, ₹10 CR CASH|V:Debt owed=40=₹40 cr,,Cash held=10=₹10 cr
+6|100 − 40 + 10 = 70|B:100 − 40 + 10 = 70
+7|THAT IS THE EQUITY VALUE|S:EQUITY VALUE: ₹70 CR
+8|WHICH NUMBER DO HEADLINES SHOW?|B:Which number do headlines show?
+@D38|Vedanta post-offer announcement, 10 Oct 2020
+0|THE SCREEN SAID: DONE|B:The screen said the deal was done
+1|HOURS LATER: DEAD|S:HOURS LATER: DEAD
+2|134 CRORE SHARES NEEDED|N:0:134.1:: cr:1;;C:NEEDED TO DELIST=Shares from the public, October 2020
+3|BIDS SHOWED 137+ CRORE|V:Bids on screen=137.8=137.8 cr,,Needed=134.1=134.1 cr
+4|12 CRORE NEVER CONFIRMED|N:0:12.3:: cr:1;;S:NEVER CONFIRMED
+5|FINAL COUNT: 125 CRORE|V:Final count=125.5=125.5 cr,,Needed=134.1=134.1 cr;;S:OFFER FAILED
+6|TOUGH, OR FAIR? COMMENT|B:Tough rule, or a rule that worked?
+@D18|Worked example: 1x non-participating preference
+0|STARTUP SOLD FOR ₹60 CRORE|N:0:60:₹: cr:0;;S:STARTUP SOLD
+1|FOUNDERS GET ₹0|C:FOUNDERS OWN=Most of the company;;C:FOUNDERS GET=₹0
+2|HOW IS THAT LEGAL?|B:How is that legal?
+3|1X LIQUIDATION PREFERENCE|C:INVESTORS PUT IN=₹60 crore;;C:THE CLAUSE=1x liquidation preference
+4|INVESTORS ARE PAID FIRST|V:Investors get=60=₹60 cr,,Founders get=0.1=₹0
+5|AT ₹600 CRORE IT CHANGES|N:60:600:₹: cr:0;;C:INVESTORS CONVERT=Everyone shares by ownership
+6|IT BITES IN A WEAK SALE|S:BITES IN WEAK SALES
+7|FAIR, OR TOO HARSH?|B:Fair for the risk, or too harsh?
+@D55|Supreme Court, Essar Steel CoC v S.K. Gupta, 15 Nov 2019
+0|OWNERS OFFERED ₹54,000 CRORE+|N:0:54389:₹: cr:0;;S:THE OLD OWNERS' OFFER
+1|LENDERS TOOK ₹42,000 CRORE|V:Old owners=54389=₹54,389 cr,,ArcelorMittal=42000=₹42,000 cr
+2|WHY TAKE LESS?|B:Why take less?
+3|THE BIDDING WAS OVER|C:ESSAR STEEL=Already in insolvency;;S:BIDDING OVER
+4|THE OWNERS CAME BACK LATE|C:ALREADY PICKED=ArcelorMittal;;C:THEN CAME=A full repayment offer
+5|TRIBUNAL: TOO LATE|S:TOO LATE TO WITHDRAW
+6|SUPREME COURT CLEARS THE PLAN|C:NOVEMBER 2019=Supreme Court clears ArcelorMittal's plan
+7|RULES OVER MONEY?|B:Rules over money: right call, or a costly one?
+@D25|SEBI ICDR Regulations 2018
+0|YOU APPLY FOR 13 LOTS|N:0:13:: lots:0;;C:YOU=13 lots applied
+1|YOUR NEIGHBOUR: 1 LOT|V:You=13=13 lots,,Your neighbour=1=1 lot
+2|SAME CHANCE IN A HOT IPO|S:SAME CHANCE
+3|HOW?|B:How?
+4|NOT ENOUGH LOTS TO GO ROUND|C:HEAVILY OVERSUBSCRIBED=Too few minimum lots for everyone
+5|IT BECOMES A DRAW|S:A LUCKY DRAW;;C:EACH WINNER GETS=One minimum lot
+6|MORE LOTS = MORE MONEY BLOCKED|B:Asking for more only blocks more money
+7|ONE PER FAMILY ACCOUNT COUNTS|C:SEPARATE ENTRIES=One from each member's own account
+8|FAIR, OR PURE LUCK?|B:Fair lottery, or pure luck?
+@D49|Supreme Court judgment, 15 Oct 2026; Bombay HC, 20 Jan 2023
+0|₹8,415 CRORE GONE|N:8415:0:₹: cr:0;;C:WIPED OUT=₹8,415 crore, with one order
+1|SIX YEARS LATER...|S:SUPREME COURT SAYS NO
+2|MARCH 2020: YES BANK RESCUE|C:MARCH 2020=Yes Bank is rescued;;C:AT-1 BONDS=Cut to zero
+3|SHAREHOLDERS NORMALLY LOSE FIRST|C:BONDHOLDERS=Lost all of it;;C:SHAREHOLDERS=Not wiped out
+4|SO BONDHOLDERS SUED|B:So bondholders sued
+5|TWO COURTS AGREED WITH THEM|C:2023=Bombay High Court;;C:OCTOBER 2026=Supreme Court
+6|JUSTICE, OR A NEW PROBLEM?|B:Justice, or a new problem for banks?
+@D16|Deal practice; illustrative numbers
+0|YOU OWN 5% AND LOVE IT|P:5:You: 5%:Everyone else
+1|YOU ARE SELLING ANYWAY|S:YOU ARE SELLING
+2|HOW?|B:How?
+3|YOU SIGNED A DRAG-ALONG|C:THE CLAUSE=Drag-along
+4|ONE "NO" COULD KILL THE SALE|C:BUYER WANTS=The whole company;;S:ONE NO KILLS IT
+5|MAJORITY SAYS YES: ALL GO|P:75:The agreed majority says yes:Dragged along, same terms
+6|READ THE TERMS|C:BUT=Preference holders may be paid first
+7|NECESSARY, OR UNFAIR?|B:Necessary, or unfair to small holders?
+@D39|Reliance Power prospectus, Jan 2008; release, 24 Feb 2008
+0|DAY ONE: ABOUT 17% DOWN|N:0:17:-:%:0;;C:DAY ONE=India's biggest IPO of its time
+1|THEN SOMETHING RARE|B:So the company did something rare
+2|RAISED OVER ₹11,000 CRORE|N:0:11563:₹: cr:0;;C:RETAIL PRICE=₹430 a share
+3|3 FREE SHARES FOR EVERY 5|V:You hold=5=5 shares,,You get free=3=3 shares
+4|PROMOTERS GOT NONE|S:PROMOTERS GOT NONE
+5|RETAIL COST FELL TO ₹269|N:430:269:₹::0;;C:COST PER SHARE=₹430 to about ₹269
+6|GENEROUS, OR PROOF?|B:Generous fix, or proof the price was wrong?
+@D03|SEBI Takeover Regulations 2011, reg 3(2)
+0|NO OFFER TO ANYONE|B:Tighten your grip without an open offer
+1|THE TRICK IS SPEED|S:THE TRICK IS SPEED
+2|5% A YEAR ONCE YOU HOLD 25%|N:0:5:+:%:0;;C:IF YOU HOLD=25% or more;;C:YOU MAY ADD=Up to 5% in a financial year
+3|PAST 5%: OPEN OFFER|S:PAST 5%: OPEN OFFER
+4|CLIMB SLOWLY, STOP AT 75%|V:Year one=30=30%,,Year two=35=35%,,Ceiling=75=75%
+5|PATIENCE, OR A LOOPHOLE?|B:Smart patience, or a loophole?
+@D02|SEBI takeover panel report 2010; Takeover Regulations 2011
+0|25 + 26 = 51|B:25 + 26 = 51
+1|INSIDE EVERY BIG TAKEOVER|S:HIDDEN IN PLAIN SIGHT
+2|THE PANEL SAID: EVERY SHARE|N:0:100::%:0;;C:EXPERT PANEL=Offer for every share
+3|TOO COSTLY, CRITICS FEARED|C:THE FEAR=Fewer bidders would show up
+4|SEBI CHOSE 26%|N:100:26::%:0;;S:SEBI CHOSE 26%
+5|JUST OVER HALF|P:51:You own: 51%:Others: 49%
+6|IS 26% ENOUGH? COMMENT|B:Every shareholder, or is 26% enough?

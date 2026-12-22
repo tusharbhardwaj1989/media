@@ -1,0 +1,198 @@
+@D46|Zee and Sony statements, Jan and Aug 2024
+0|THE REGULATORS SAID YES|S:REGULATORS: YES
+1|THE TRIBUNAL SAID YES|S:TRIBUNAL: YES
+2|THE $10 BILLION DEAL DIED|N:0:10:$: bn:0;;S:DIED ANYWAY
+3|DECEMBER 2021: SIGNED|C:ZEE + SONY=A television giant
+4|WHO WOULD LEAD IT?|C:2 YEARS LATER=Still not closed;;C:THE FIGHT=Who leads the new company
+5|SONY ASKS FOR $90 MILLION|N:0:90:$: mn:0;;C:JANUARY 2024=Sony ends the deal
+6|ZEE DENIED ANY BREACH|C:ZEE SAID=No breach
+7|AUGUST: EVERY CLAIM DROPPED|S:SETTLED. NO CASH.
+8|WHOSE LOSS WAS BIGGER?|B:Whose loss was bigger?
+@D15|Deal practice: material adverse change clause
+0|JANUARY: YOU SIGN|C:JANUARY=You sign to buy a company
+1|MARCH: THE FACTORY BURNS|S:THE FACTORY BURNS
+2|DO YOU STILL PAY?|B:Do you still have to pay?
+3|THREE WORDS DECIDE|B:Material adverse change
+4|BUYERS WANT IT WIDE|C:BUYER WANTS=A wide clause, an easy exit
+5|SELLERS WANT IT NARROW|C:NOT COUNTED=Market crashes;;C:NOT COUNTED=New laws;;C:NOT COUNTED=Wars and pandemics
+6|DAYS SPENT ON ONE PARAGRAPH|B:Days of work on one paragraph
+7|SHIELD, OR EXCUSE TO RUN?|B:Fair shield, or an excuse to run?
+@D54|Adani group and NDTV filings, Aug 2022
+0|A 2009 LOAN DECIDED 2022|C:2009=A loan is taken;;C:2022=Control changes hands
+1|ABOUT ₹400 CRORE BORROWED|N:0:400:₹: cr:0;;C:BORROWER=The founders' holding company
+2|THE LENDER GOT WARRANTS|C:WARRANTS=Turn the loan into shares
+3|FOR YEARS, NOTHING|B:For years, nothing happened
+4|THEN SOMEONE BOUGHT THE LENDER|S:LENDER BOUGHT. RIGHT USED.
+5|29% OF NDTV. OPEN OFFER.|P:29:Holding company: 29% of NDTV:;;S:OPEN OFFER
+6|"NOBODY ASKED US"|C:FOUNDERS SAID=Nobody had asked them
+7|FINE PRINT, OR FOUL PLAY?|B:Fine print, or foul play?
+@D17|Deal practice: tag-along right
+0|THE FOUNDER SELLS AND LEAVES|C:FOUNDER=Sells at a great price
+1|YOU ARE LEFT BEHIND|S:YOU ARE LEFT BEHIND
+2|THE CLAUSE: TAG-ALONG|B:Tag-along
+3|SAME PRICE PER SHARE|C:IF HE SELLS=You can sell too;;S:SAME PRICE
+4|THE BUYER MUST CHOOSE|C:EITHER=Take your shares as well;;C:OR=Buy fewer from the founder
+5|WRITE IT DOWN FIRST|S:BEFORE THE SALE, NOT AFTER
+6|WOULD YOU INVEST WITHOUT ONE?|B:Would you invest without one?
+@D56|Supreme Court judgment, 31 Aug 2012
+0|A ROUTINE PROPERTY IPO|C:FILED WITH SEBI=Papers for a property IPO
+1|THEN ONE LINE|S:ONE LINE STOOD OUT
+2|MONEY FROM CRORES OF PEOPLE|C:TWO OTHER COMPANIES=Raising money through bonds;;C:SEBI APPROVAL=None
+3|"IT'S A PRIVATE PLACEMENT"|C:SAHARA SAID=It is a private placement
+4|THE LAW DREW THE LINE AT 50|N:0:50:: people:0;;S:THE LINE
+5|2012: RETURN ₹24,000 CRORE|N:0:24000:₹: cr:0;;C:SUPREME COURT=Return it, with interest
+6|CARELESS, OR CAUGHT?|B:Careless filing, or careful reading?
+@D19|Deal practice; illustrative numbers
+0|HE PAYS ₹100 A SHARE|N:0:100:₹::0;;C:YEAR 1=An investor buys in
+1|NEW SHARES SELL AT ₹50|V:Year 1 price=100=₹100,,Year 2 price=50=₹50
+2|HIS SHARES DOUBLE|S:FOUNDER PAYS FOR IT
+3|IT'S CALLED A FULL RATCHET|B:Full ratchet
+4|THE OLD PRICE RESETS|N:100:50:₹::0;;C:AS IF=He had paid ₹50 all along
+5|TWICE AS MANY SHARES|V:Before=1=1 share,,After=2=2 shares
+6|THE SOFTER VERSION|C:WEIGHTED AVERAGE=Counts how small the new round was
+7|PROTECTION, OR PUNISHMENT?|B:Protection, or punishment?
+@D57|LIC prospectus and listing, May 2022
+0|LIC SOLD JUST 3.5%|N:0:3.5::%:1;;P:3.5:Sold: 3.5%:Government kept the rest
+1|THE RULE: AT LEAST 5%|V:Usual minimum=5=5%,,LIC sold=3.5=3.5%
+2|WHY THE EXCEPTION?|B:So why the exception?
+3|STILL OVER ₹20,000 CRORE|N:0:20557:₹: cr:0;;C:THE WORRY=Swamping a nervous market
+4|SEBI ALLOWED IT|S:SEBI ALLOWED IT
+5|₹60 OFF FOR POLICYHOLDERS|N:0:60:₹: off:0;;C:FOR=LIC policyholders
+6|LISTED BELOW THE ISSUE PRICE|S:LISTED BELOW ISSUE PRICE
+7|CAREFUL, OR BAD TIMING?|B:Careful sizing, or bad timing?
+@D20|SEBI ICDR Regulations: warrants
+0|TODAY'S PRICE. 18 MONTHS TO PAY.|N:0:18:: months:0;;C:LOCKED IN=Today's price
+1|THE TOOL IS A WARRANT|B:A warrant
+2|25% UPFRONT|P:25:Paid today: 25%:Rest: later
+3|PRICE CLIMBS? PAY AND WIN|C:PRICE UP=Pay the rest, get shares at the old price
+4|PRICE SINKS? WALK AWAY|C:PRICE DOWN=Walk away, lose the deposit
+5|A BET WITH A KNOWN COST|S:A BET WITH A KNOWN COST
+6|CONFIDENCE, OR CHEAP OPTION?|B:Confidence, or a cheap option?
+@D21|SEBI ICDR Regulations: QIP
+0|YOU WERE NOT INVITED|C:RAISED=Thousands of crores, in days;;S:YOU WERE NOT INVITED
+1|IT'S CALLED A QIP|B:QIP;;C:FULL NAME=Qualified institutional placement
+2|ONLY BIG INSTITUTIONS|C:WHO CAN BUY=Mutual funds, insurers and the like
+3|SO THE MONEY COMES FAST|S:NO LONG PUBLIC OFFER
+4|THE PRICE HAS A FLOOR|C:FLOOR=Two-week average price;;N:0:5:up to :% off:0
+5|YOUR SLICE GETS SMALLER|C:MORE SHARES EXIST=So yours are a smaller part of the whole
+6|SPEED, OR UNFAIR?|B:Speed, or unfair to small holders?
+@D22|SEBI ICDR Regulations: anchor investors
+0|SOLD BEFORE YOU CAN APPLY|B:Sold before you can apply
+1|MEET THE ANCHORS|C:ANCHORS=Large funds that commit a day early
+2|FAMOUS NAMES CALM EVERYONE|S:FAMOUS NAMES ON THE LIST
+3|BUT NOT LOCKED IN FOR LONG|B:But not for long
+4|HALF AT 30. REST AT 90.|C:DAY 30=Half can be sold;;C:DAY 90=The rest can be sold
+5|MARK BOTH DATES|S:MARK DAY 30 AND DAY 90
+6|SIGNAL, OR JUST COMFORT?|B:Useful signal, or just comfort?
+@D58|Supreme Court judgment, 26 Mar 2021
+0|18% OF TATA SONS. STILL REMOVED.|N:0:18::%+:0;;S:REMOVED AS CHAIRMAN
+1|HOW?|B:How?
+2|A BIG SLICE IS NOT CONTROL|S:A SLICE IS NOT CONTROL
+3|THE TRUSTS HELD TWO-THIRDS|P:66:Tata trusts: about two-thirds:Others
+4|A TRIBUNAL PUT HIM BACK|C:2019=Appeals tribunal puts him back
+5|2021: SUPREME COURT REVERSES|C:MARCH 2021=Supreme Court reverses it;;C:WHY=No automatic right to a board seat
+6|HARSH, OR SIMPLY THE LAW?|B:Harsh lesson, or simply the law?
+@D43|Tata Steel and UK Takeover Panel, Jan 2007
+0|WON BY FIVE PENCE|N:0:5::p:0;;S:WON BY FIVE PENCE
+1|A MUCH BIGGER TARGET|C:CORUS=British steelmaker, far larger than Tata Steel
+2|FIRST OFFER: 455 PENCE|N:0:455::p:0
+3|CSN KEPT BIDDING HIGHER|C:THE RIVAL=CSN of Brazil
+4|SO: AN AUCTION|S:TAKEOVER PANEL ORDERS AUCTION
+5|CSN STOPS AT 603|N:455:603::p:0;;C:AFTER=Nine rounds
+6|TATA BIDS 608|V:Tata Steel=608=608p,,CSN=603=603p
+7|THEN CAME 2008|S:THEN CAME THE CRASH
+8|VICTORY, OR TOO COSTLY?|B:Victory, or a prize that cost too much?
+@D32|Finance Acts 2013, 2024 and 2026
+0|BUYBACK TAX: REWRITTEN AGAIN|B:Rewritten, again
+1|FIRST, THE COMPANY PAID|C:BEFORE OCT 2024=The company paid the tax
+2|THEN, TAXED LIKE A DIVIDEND|C:FROM OCT 2024=Whole payout taxed in your hands
+3|TAX WITHOUT A REAL PROFIT|S:TAX WITHOUT PROFIT
+4|2026: BACK TO CAPITAL GAINS|C:FROM 1 APRIL 2026=Capital gains again
+5|TAXED ON THE GAIN ONLY|C:YOU PAY ON=Price received minus your cost
+6|PROMOTERS PAY EXTRA|S:PROMOTERS PAY EXTRA
+7|FAIRER, OR CONFUSING?|B:Fairer now, or just more confusing?
+@D53|Adani Enterprises filing, 1 Feb 2023
+0|INDIA'S BIGGEST. FULLY SUBSCRIBED.|S:FULLY SUBSCRIBED
+1|NEXT DAY: CANCELLED|S:CANCELLED
+2|SHARES WORTH ₹20,000 CRORE|N:0:20000:₹: cr:0;;C:JANUARY 2023=Adani Enterprises share offer
+3|A REPORT, AND A DENIAL|C:SHORT SELLER=Publishes a report;;C:THE GROUP=Denies it;;S:PRICE FALLS BELOW THE OFFER
+4|BUYERS WOULD START WITH A LOSS|V:Offer price, low end=3112=₹3,112,,Market close, 1 Feb 2023=2135=₹2,135
+5|MONEY RETURNED|S:MONEY RETURNED
+6|DECENT, OR NO CHOICE?|B:Decent gesture, or the only choice?
+@D23|SEBI ICDR Regulations: green shoe option
+0|NAMED AFTER A SHOE COMPANY|B:A safety net named after a shoe company
+1|SELL 15% MORE THAN PLANNED|N:0:15:+:%:0;;C:HOW=The banker borrows the shares
+2|PRICE FALLS? BUY BACK|C:PRICE FALLS=Banker buys, which props it up
+3|PRICE RISES? ISSUE NEW|C:PRICE RISES=Company issues new shares
+4|ONE TRICK, BOTH CASES|S:COVERS BOTH CASES
+5|ONLY FOR 30 DAYS|N:0:30:: days:0
+6|CUSHION, OR FALSE FLOOR?|B:Helpful cushion, or a false floor?
+@D24|SEBI ICDR Regulations: price band
+0|₹95 TO ₹100|B:₹95 to ₹100
+1|WHY NOT ₹5 TO ₹500?|B:Why never ₹5 to ₹500?
+2|SEBI CAPS IT|S:SEBI CAPS IT
+3|TOP: AT MOST 20% HIGHER|V:Bottom=100=₹100,,Highest top=120=₹120
+4|THEN BANDS GOT TOO THIN|S:NOTHING LEFT TO DISCOVER
+5|NOW: AT LEAST 5% HIGHER|V:Bottom=100=₹100,,Lowest top=105=₹105
+6|REAL, OR A FORMALITY?|B:Real price discovery, or a formality?
+@D26|SEBI Takeover Regulations 2011: pledge disclosure
+0|A LENDER HOLDS THE KEYS|C:OWNER=The founder;;C:HOLDS THE KEYS=A lender
+1|THAT IS A PLEDGE|B:A pledge
+2|SHARES AS SECURITY|C:PROMOTER GIVES=Shares as security;;C:PROMOTER GETS=A loan
+3|FINE UNTIL THE PRICE FALLS|S:UNTIL THE PRICE FALLS
+4|"MORE SHARES, OR CASH"|C:LENDER ASKS FOR=More shares, or cash
+5|THEN THE LENDER SELLS|C:LENDER SELLS=The price can fall further
+6|A SLIDE NOBODY PLANNED|B:One loan can start a slide
+7|SO IT MUST BE DISCLOSED|S:MUST BE DISCLOSED
+8|NORMAL, OR A WARNING?|B:Normal borrowing, or a warning light?
+@D27|Illustrative numbers
+0|₹100 INSIDE. SELLING FOR ₹50.|V:Inside the box=100=₹100,,Price of the box=50=₹50
+1|THEY'RE HOLDING COMPANIES|B:Holding companies
+2|WORTH MORE THAN THEY TRADE FOR|C:THEY OWN=Shares in other companies;;S:TRADE FOR MUCH LESS
+3|WHY?|B:Why?
+4|YOU CANNOT OPEN THE BOX|S:YOU CANNOT OPEN THE BOX
+5|THREE REASONS|C:1=The promoter may never sell;;C:2=Tax may be due if he does;;C:3=Dividends pass through an extra layer
+6|IT CAN LAST FOR DECADES|B:It can last for decades
+7|HIDDEN, OR UNTOUCHABLE?|B:Hidden value, or untouchable value?
+@D28|SEBI Listing Regulations, reg 23
+0|70% CAN WIN ALMOST ANY VOTE|P:70:Promoter: 70%:Others: 30%
+1|ONE VOTE HE CANNOT TOUCH|S:ONE VOTE HE CANNOT TOUCH
+2|DEALS WITH HIS OWN BUSINESS|C:WHEN=A large deal with the promoter's business
+3|HE CANNOT VOTE IN FAVOUR|C:NEEDED=Shareholder approval;;C:NOT ALLOWED=Related parties voting yes
+4|SO THE 30% DECIDES|P:30:The 30% decides:
+5|IF THEY TURN UP|B:Only if small holders turn up
+6|DO YOU EVER VOTE?|B:Do you ever vote your shares?
+@D29|Companies Act 2013, s.230(6)
+0|HALF SAY YES. IT CAN STILL FAIL.|P:50:Yes: half the room:No
+1|WHY?|B:Why?
+2|THE LAW COUNTS TWO THINGS|S:TWO TESTS
+3|HEADS, AND THREE-FOURTHS BY VALUE|C:TEST 1=A majority of the people voting;;C:TEST 2=Holding three-fourths of the value voted
+4|NO GIANT, NO CROWD ALONE|C:ONE GIANT=Cannot do it alone;;C:MANY TINY HOLDERS=Cannot either
+5|AND THAT'S NOT THE END|B:Not the end yet
+6|THE TRIBUNAL DECIDES|S:NCLT MUST APPROVE
+7|GOOD CHECKS, OR TOO MANY?|B:Good checks, or too many?
+@D30|Competition Act deal value threshold, 10 Sept 2024
+0|TINY SALES. HUGE PRICE.|C:STARTUP=Tiny sales;;C:SOLD FOR=A huge price
+1|THE OLD TEST MISSED IT|C:OLD TEST=Assets and turnover only
+2|2024: A NEW TRIPWIRE|S:A NEW TRIPWIRE
+3|OVER ₹2,000 CRORE? TELL THE CCI|N:0:2000:₹: cr:0;;C:AND=Substantial business in India
+4|NO CLOSING UNTIL CLEARED|S:NO CLOSING UNTIL CLEARED
+5|SMART, OR A BRAKE?|B:Smart rule, or a brake on startups?
+@D31|Competition Act: green channel
+0|APPROVED WHEN FILED|S:APPROVED ON FILING
+1|NO HEARING, NO WAITING|B:No hearing. No waiting.
+2|THE GREEN CHANNEL|S:GREEN CHANNEL
+3|THREE "NO"s REQUIRED|C:NO=Competing with each other;;C:NO=Supplying each other;;C:NO=Linked products
+4|THE REGULATOR TRUSTS YOU|B:The regulator trusts your word
+5|WRONG? APPROVAL VANISHES|S:TREATED AS NEVER APPROVED;;C:PLUS=Penalties can follow
+6|FASTEST AND RISKIEST|B:The fastest route is the riskiest
+7|WOULD YOU USE IT?|B:Would you use it?
+@D33|SEBI Buyback Regulations 2018
+0|SMALL HOLDERS GET A QUEUE|B:Your own queue
+1|15% RESERVED|N:0:15::%:0;;C:FOR=Holdings worth up to ₹2 lakh
+2|WHY DOES IT MATTER?|B:Why does it matter?
+3|NOT EVERY SHARE IS TAKEN|C:YOU OFFER=All your shares;;C:THEY TAKE=Only some
+4|SMALLER QUEUE, BETTER ODDS|S:BETTER ODDS
+5|DEPENDS WHO ELSE JOINS|B:It depends who else joins
+6|MISS THE DATE, NO QUEUE|C:RECORD DATE=Miss it and you are out
+7|HEAD START, OR TOO SMALL?|B:Fair head start, or too small?

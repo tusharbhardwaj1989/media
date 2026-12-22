@@ -1,0 +1,187 @@
+@D36|Cairn Energy / Capricorn releases, 2020 to 2022
+0|A COURT ORDER IN PARIS|B:Indian property in Paris;;S:COURT ORDER
+1|HOW DID IT COME TO THAT?|B:How did it come to that?
+2|A TAX BILL FROM THE PAST|C:THE LAW=Reached back in time;;C:THEN=Shares seized and sold
+3|TRIBUNAL: PAY OVER $1 BILLION|N:0:1:$: bn+:0;;C:DECEMBER 2020=Tribunal rules for Cairn
+4|CAIRN CHASED ASSETS ABROAD|S:HUNTING ASSETS ABROAD
+5|PARLIAMENT SCRAPPED THE TAX|C:AUGUST 2021=Backdated tax scrapped
+6|ABOUT ₹7,900 CRORE REFUNDED|N:0:7900:₹: cr:0;;C:REFUND PAID=February 2022
+7|JUSTICE, OR A COSTLY LESSON?|B:Justice, or a costly lesson?
+@D04|SEBI Takeover Regulations 2011, reg 8
+0|THE BUYER CAN'T PICK THE PRICE|B:The buyer does not pick the price
+1|SO WHO DOES?|B:So who does?
+2|A FORMULA|S:A FORMULA
+3|FOUR PRICES GO IN|C:1=The seller's agreed price;;C:2=Buyer's 52-week average;;C:3=Buyer's 26-week highest;;C:4=60-day market average
+4|THE HIGHEST ONE WINS|S:HIGHEST ONE WINS
+5|BUT A FLOOR IS ONLY A FLOOR|B:Only a floor
+6|MARKET HIGHER? IT CAN FLOP|V:Market price=110=Above,,Offer price=100=Below;;C:RESULT=Few people sell
+7|FAIR, OR STILL TOO LOW?|B:Fair, or still too low?
+@D44|Satyam filing, Dec 2008; chairman's letter, 7 Jan 2009
+0|BUYING THE FAMILY'S FIRMS|C:BUYER=A software company;;C:TARGETS=Two property firms run by family
+1|DEAD WITHIN A DAY|S:DEAD WITHIN A DAY
+2|WHY WOULD IT WANT LAND?|B:Why buy land?
+3|THREE WEEKS LATER, A LETTER|C:7 JANUARY 2009=The chairman's letter
+4|₹5,000 CRORE THAT WASN'T THERE|N:0:5000:₹: cr+:0;;S:DID NOT EXIST
+5|FAKE ASSETS FOR REAL ONES|C:THE PLAN=Swap fake assets for real ones
+6|THEY BLOCKED IT UNKNOWINGLY|B:Shareholders blocked it without knowing
+7|LUCK, OR GOOD INSTINCT?|B:Luck, or good instinct?
+@D05|SEBI Takeover Regulations 2011, reg 5
+0|A DEAL SIGNED IN LONDON|C:LONDON=Two companies sign a deal
+1|AN OFFER LANDS IN INDIA|C:INDIA=Small shareholders get an offer
+2|NOBODY BOUGHT HERE. SO HOW?|B:So how?
+3|THE TARGET CONTROLLED ONE HERE|C:PARENT=Foreign target;;C:CHILD=Indian listed company
+4|BUY THE PARENT, GET THE CHILD|S:BUY THE PARENT, GET THE CHILD
+5|"INDIRECT ACQUISITION"|C:SEBI CALLS IT=Indirect acquisition;;S:OPEN OFFER HERE TOO
+6|GOOD PROTECTION, OR TOO FAR?|B:Good protection, or too far?
+@D45|Satyam and Tech Mahindra filings, April 2009
+0|HOW DO YOU PRICE A FALSE BOOK?|B:How do you price false accounts?
+1|2009: BIDDERS HAD TO TRY|C:2009=Satyam is up for sale
+2|NEW BOARD. LEAVING CLIENTS.|C:NEW BOARD=Put in by the government;;C:CLIENTS=Some were leaving
+3|BUT THE ENGINEERS WERE REAL|S:THE WORK WAS REAL
+4|AN AUCTION WITHOUT ACCOUNTS|B:An auction without reliable accounts
+5|TECH MAHINDRA BID ₹58|N:0:58:₹::0;;C:BIDDER=Tech Mahindra
+6|L&T BID UNDER ₹46|V:Tech Mahindra=58=₹58,,Larsen & Toubro=45.9=₹45.90
+7|MERGED 4 YEARS LATER|C:2013=Satyam merges into Tech Mahindra
+8|BRAVE BID, OR BLIND ONE?|B:Brave bid, or blind one?
+@D06|SEBI Delisting Regulations 2021
+0|IPO: THE COMPANY SETS THE BAND|C:GOING IN=Company names the price band
+1|LEAVING? THE TABLES TURN|S:THE TABLES TURN
+2|SHAREHOLDERS BID THE PRICE|C:GOING OUT=Public shareholders name the price;;C:NAME=Reverse book building
+3|THE BID THAT REACHES 90%|P:90:Promoter reaches 90%:;;C:THAT PRICE=The discovered price
+4|THE PROMOTER CAN REFUSE|S:PROMOTER CAN SAY NO
+5|A FEW HOLDERS CAN BLOCK IT|B:A few big holders can block it
+6|FAIR POWER, OR A VETO?|B:Fair power, or a veto for big ones?
+@D37|Daiichi Sankyo release, 6 May 2016
+0|₹737 A SHARE FOR RANBAXY|N:0:737:₹::0;;C:BUYER=Daiichi Sankyo, 2008
+1|THEN THE US REGULATOR CALLED|S:THEN THE REGULATOR CALLED
+2|TWO PLANTS BLOCKED|C:SEPTEMBER 2008=US blocks imports from two plants
+3|"THE SELLERS HID IT"|C:DAIICHI SAID=Sellers hid how serious it was
+4|OFF TO SINGAPORE|C:SINGAPORE=Arbitration begins
+5|2016: ABOUT ₹2,560 CRORE|N:0:2560:₹: cr:0;;C:2016=Daiichi wins, plus interest and costs
+6|BUT IT HAD ALREADY SOLD|C:ALREADY SOLD=Ranbaxy went to Sun Pharma
+7|BUYER'S MISTAKE, OR A SECRET?|B:Buyer's mistake, or seller's secret?
+@D34|SEBI ICDR Regulations; how a rights issue works
+0|YOU IGNORED THE MESSAGE|C:RIGHTS ISSUE=New shares at a discount
+1|YOU MAY HAVE LOST MONEY|S:MONEY THROWN AWAY?
+2|THE ENTITLEMENT HAS VALUE|C:YOU GET=A rights entitlement;;C:IT CAN HAVE=A value of its own
+3|YOU HAVE 3 CHOICES|C:1=Pay and take the shares;;C:2=Sell the entitlement;;C:3=Give it to someone else
+4|DO NOTHING AND IT LAPSES|S:DO NOTHING, IT LAPSES
+5|DID YOU KNOW? COMMENT|B:Did you know you could sell it?
+@D07|SEBI Delisting Regulations, Sept 2024 amendment
+0|SHAREHOLDERS NAMED THE PRICE|C:THE OLD WAY=Shareholders name the price;;S:MANY ATTEMPTS FAILED
+1|2024: A SECOND DOOR|B:SEBI opens a second door
+2|ONE FIXED PRICE, 15% ABOVE|N:0:15:+:%:0;;C:FIXED PRICE=At least 15% above the floor
+3|BUT THERE IS A CATCH|S:THE CATCH
+4|STILL MUST REACH 90%|P:90:Promoter needs 90%:;;C:OTHERWISE=The company stays listed
+5|ONE PRICE, ONE SHOT|B:One price. One shot.
+6|BETTER, OR WORSE FOR YOU?|B:Better than haggling, or worse for you?
+@D47|CCI order, Dec 2021; Supreme Court, May 2026
+0|APPROVED. THEN PUT ON HOLD.|S:APPROVED;;S:PUT ON HOLD
+1|COULD IT DO THAT?|B:Could it do that?
+2|AMAZON PAID ABOUT ₹1,400 CRORE|N:0:1400:₹: cr:0;;P:49:49% of Future Coupons:
+3|CCI: YOU HID THE REAL INTEREST|C:2021=CCI says Amazon hid its interest;;C:FINE=₹202 crore
+4|2026: SUPREME COURT SAYS NO|S:ORDER SET ASIDE;;C:WHY=CCI had already seen the documents
+5|FAIR, OR TOO LATE?|B:Fair result, or too late to matter?
+@D08|SEBI Delisting Regulations 2021, reg 26
+0|YOU MISSED THE EMAIL|B:Your company has left the exchange
+1|IS YOUR MONEY GONE?|B:Is your money gone?
+2|NO. BUT IT IS STUCK.|S:NOT GONE. STUCK.
+3|SHARES, BUT NO MARKET|C:YOU HAVE=The shares;;C:YOU DON'T HAVE=A market to sell them on
+4|AT LEAST ONE MORE YEAR|N:0:1:: year:0;;C:SELL TO=The promoter, at the exit price
+5|MISS THAT TOO?|S:FEW BUYERS LEFT
+6|IS ONE YEAR ENOUGH?|B:Is one year enough?
+@D48|Supreme Court judgment, 1 Apr 2025
+0|UP TO ₹45,000 CRORE, MAYBE|N:0:45000:₹: cr:0;;C:MIGHT BE=Recovered one day
+1|VALUED AT ₹1|S:VALUED AT ₹1
+2|TIED TO SUSPECT TRANSACTIONS|C:DHFL=A housing lender that collapsed;;C:THE MONEY=Tied to suspect transactions
+3|PIRAMAL WOULD KEEP IT|C:THE PLAN SAID=Piramal keeps any recovery
+4|TRIBUNAL: THINK AGAIN|C:APPEALS TRIBUNAL=Lenders, think again
+5|2025: SUPREME COURT BACKS PLAN|S:PLAN UPHELD;;C:WHY=The lenders had voted for it
+6|SOUND CHOICE, OR A BARGAIN?|B:Sound commercial choice, or a bargain?
+@D09|HDFC Bank merger scheme, 2023; valuation practice
+0|42 NEW FOR EVERY 25 OLD|V:New shares=42=42,,Old shares=25=25
+1|WHERE DOES IT COME FROM?|B:Where does the number come from?
+2|VALUE EACH COMPANY PER SHARE|C:1=Market price;;C:2=Future cash flow;;C:3=Earnings
+3|DIVIDE ONE BY THE OTHER|S:A ÷ B
+4|EVERY METHOD HAS ASSUMPTIONS|C:SMALL CHANGE=The ratio moves
+5|IT'S A FRACTION|B:The biggest argument is over a fraction
+6|SCIENCE, OR NEGOTIATION?|B:Science, or negotiation?
+@D10|Companies Act 2013, s.232(6)
+0|LEGAL TODAY. COUNTS LAST YEAR.|B:Legal today. Counts from last year.
+1|A MERGER THAT RUNS BACKWARDS?|B:How?
+2|EVERY SCHEME HAS TWO DATES|S:TWO DATES
+3|DATE 1: IT BECOMES LAW|C:EFFECTIVE DATE=The order is filed
+4|DATE 2: WHEN IT COUNTS FROM|C:APPOINTED DATE=The business is treated as moved
+5|PROFIT IN BETWEEN? THE BUYER'S|S:GOES TO THE BUYER
+6|THE GAP CAN MOVE TAX|C:THE GAP SHIFTS=Profits, losses and tax
+7|USEFUL, OR CONFUSING?|B:Useful, or confusing on purpose?
+@D11|Income-tax law on slump sales
+0|SELL IT ALL, PRICE NOTHING|C:SOLD TOGETHER=Factory, staff, loans, customers
+1|IT'S CALLED A SLUMP SALE|S:SLUMP SALE
+2|ONE LUMP SUM|B:One lump sum
+3|THE TAXMAN SKIPS THE MACHINES|C:NOT TAXED=Machine by machine
+4|PRICE MINUS NET WORTH|C:PRICE=What the buyer pays;;C:MINUS=Net worth of the business;;S:TAX THE GAIN
+5|A MESSY BUNDLE, ONE LINE|B:One clean line
+6|PRICE EACH ASSET? IT BREAKS|S:NO LONGER A SLUMP SALE
+7|SIMPLE, OR TOO SIMPLE?|B:Simple, or too simple?
+@D50|Supreme Court, 2 May, 31 July and 26 Sept 2025
+0|PAID, AND RAN IT 4 YEARS|C:JSW=Paid lenders, ran the plant
+1|"UNDO EVERYTHING"|S:UNDO EVERYTHING
+2|MAY 2025: LIQUIDATE IT|C:MAY 2025=Plan rejected, liquidation ordered
+3|₹19,000 CRORE AT RISK|N:0:19000:₹: cr:0;;C:BANKS=Faced handing it back
+4|THE JUDGES LOOKED AGAIN|B:The judges looked again
+5|RECALLED, THEN UPHELD|C:JULY=Own order recalled;;C:SEPTEMBER=JSW's plan upheld
+6|CORRECTION, OR CHAOS?|B:Good correction, or four months of chaos?
+@D59|SEBI buyback rules, effective 1 Aug 2026
+0|A COMPANY BUYING ITS OWN SHARES|C:THE BUYER=The company itself;;C:WHERE=The stock market
+1|SEBI HAD STOPPED IT|C:BY APRIL 2025=Phased out;;C:WHY=Not everyone got an equal chance
+2|BACK SINCE 1 AUGUST 2026|S:ALLOWED AGAIN
+3|UNDER 15%|N:0:15:<:%:0;;C:OF=Capital and reserves
+4|YOU MAY NEVER KNOW|B:Did you sell to the company?
+5|BETTER, OR LESS FAIR?|B:Better than a tender offer, or less fair?
+@D12|Deal practice: locked box pricing
+0|MARCH PRICE. DECEMBER DEAL.|C:PRICE SET=March balance sheet;;C:DEAL CLOSES=December
+1|WHO GUARDS THE TILL?|B:Who guards the till?
+2|A LOCKED BOX|S:A LOCKED BOX
+3|FREEZE ONE PAST DATE|B:Freeze the numbers
+4|"NO LEAKAGE"|C:NO=Surprise dividends;;C:NO=Bonuses to itself;;C:NO=Favours to relatives
+5|LEAK IT? PAY IT BACK|S:RUPEE FOR RUPEE
+6|BAD YEAR? BUYER'S PROBLEM|C:IF BUSINESS TURNS BAD=The buyer lives with it
+7|CERTAINTY, OR A GAMBLE?|B:Certainty, or a gamble?
+@D51|Supreme Court judgment, 7 Nov 2024
+0|A BUYER. A PLAN. A NEW CEO.|C:JET AIRWAYS HAD=A buyer, a plan, a new chief
+1|NO PAYING PASSENGER AGAIN|S:NEVER FLEW PASSENGERS AGAIN
+2|2019: STOPPED. 2021: APPROVED.|C:APRIL 2019=Stops flying;;C:2021=Rescue plan approved
+3|WHO PAYS FIRST?|B:Who pays first?
+4|YEARS PASSED ON THE GROUND|S:PLANES ON THE GROUND
+5|2024: LIQUIDATION|N:0:200:₹: cr:0;;C:FORFEITED=The buyers' money;;S:LIQUIDATION
+6|BUYERS, OR THE SYSTEM?|B:Whose fault: the buyers, or the system?
+@D35|Supreme Court, 20 Jan 2012; Taxation Laws (Amendment) Act 2021
+0|AN ₹11,000 CRORE TAX BILL|N:0:11000:₹: cr:0;;C:SOLD=One share, in the Cayman Islands
+1|COULD INDIA DO THAT?|B:Could it do that?
+2|NO INDIAN SHARE TOUCHED|C:VODAFONE BOUGHT=Control of Hutch's Indian business;;C:INDIAN SHARES MOVED=None
+3|2012: NO TAX DUE|S:NO TAX DUE
+4|PARLIAMENT REWROTE THE PAST|C:MONTHS LATER=Law changed, backwards in time
+5|2021: RULE SCRAPPED|C:2021=India scraps the rule
+6|CLEVER, OR FAIR TARGET?|B:Clever structure, or fair target?
+@D52|HDFC Bank release, 30 June 2023
+0|HDFC STARTED HDFC BANK|C:PARENT=HDFC;;C:CHILD=HDFC Bank
+1|THE BANK SWALLOWED HDFC|S:CHILD SWALLOWS PARENT
+2|WHY?|B:Why?
+3|NOT A BANK, SO COSTLIER MONEY|C:HDFC=Home loans, but not a bank
+4|THE BANK HAD CHEAP DEPOSITS|C:HDFC BANK=Cheap deposits
+5|SO THEY JOINED|B:So they joined up
+6|42 FOR EVERY 25|V:HDFC Bank shares received=42=42,,HDFC shares held=25=25
+7|A FIFTH OF THE BANK: CANCELLED|P:21:Parent held about a fifth:;;S:CANCELLED
+8|JULY 2023: HDFC WAS GONE|C:1 JULY 2023=HDFC ceases to exist
+9|SMART, OR SENTIMENTAL LOSS?|B:Smart, or sentimental loss?
+@D14|Deal practice; illustrative numbers
+0|FOUNDER SAYS ₹100 CRORE|N:0:100:₹: cr:0
+1|BUYER SAYS ₹70 CRORE|V:Founder=100=₹100 cr,,Buyer=70=₹70 cr
+2|SO HOW DO THEY SIGN?|B:So how do they sign?
+3|THEY BET ON IT|S:THEY BET ON IT
+4|₹70 NOW. ₹30 LATER, MAYBE.|C:NOW=₹70 crore;;C:LATER=Up to ₹30 crore, if targets are met
+5|AN EARN-OUT|S:EARN-OUT
+6|BUT WHO RUNS IT NOW?|C:BUYER CONTROLS=Budget, hiring, accounts
+7|THE FIGHT COMES LATER|B:The fight starts after the handshake
+8|BRIDGE, OR DISPUTE?|B:Clever bridge, or a dispute waiting?

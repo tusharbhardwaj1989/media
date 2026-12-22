@@ -1,0 +1,42 @@
+@hfcl|HFCL filings to BSE/NSE, Dec 2026
+0|1 NEW SHARE FOR EVERY 10|N:0:1:: for 10:0;;S:₹0 CHANGES HANDS
+1|WHY SPLIT HFCL IN TWO?|B:Why split in two?;;C:TODAY=HFCL Limited
+2|THE NETWORK ARM MOVES OUT|C:MOVES OUT=EPC and system integration;;C:INTO=HFCL Connectivity Systems (HCSL)
+3|EVERY HOLDER GETS HCSL SHARES|V:HFCL shares held=10=10,,HCSL shares received=1=1
+4|RECORD DATE: NOT SET YET|S:RECORD DATE NOT SET
+5|FOUR APPROVALS STILL NEEDED|C:STILL NEEDED=NCLT · SEBI · exchanges · shareholders;;C:EXPECTED FINISH=By Q4 of FY2028
+6|WORTH THE WAIT? COMMENT|B:Worth the wait, or too long?
+@D41|UB Group and Deccan Aviation announcements, 2007
+0|LUXURY BUYS LOW-COST|B:India's luxury airline;;S:BOUGHT THE CHEAPEST
+1|ONE PRIZE: A BIRTHDAY|B:One prize? A birthday.
+2|FLY 5 YEARS AT HOME FIRST|N:0:5:: years:0;;C:THE RULE=Fly at home before flying abroad;;C:KINGFISHER STARTED=2005
+3|AIR DECCAN WAS OLDER|V:Air Deccan, since 2003=5=2003,,Kingfisher, since 2005=3=2005
+4|26% FOR ₹550 CRORE|P:26:26% bought in 2007:;;N:0:550:₹: cr:0
+5|NEXT YEAR: LONDON|C:2008=Kingfisher flies to London
+6|2012: GROUNDED|S:STOPPED FLYING 2012
+7|BOLD OR FATAL? COMMENT|B:Bold shortcut, or fatal one?
+@D40|Ministry of Finance (PIB) release, 8 Oct 2021
+0|₹18,000 CRORE. ₹2,700 IN CASH.|N:0:18000:₹: cr:0;;S:CASH: ONLY ₹2,700 CR
+1|WHERE WAS THE REST?|B:Where was the rest?
+2|IT WAS DEBT|S:IT WAS DEBT
+3|₹15,300 CRORE OF LOANS MOVED|V:Loans taken over=15300=₹15,300 cr,,Cash paid=2700=₹2,700 cr;;C:TOTAL=Enterprise value ₹18,000 cr
+4|THE REST STAYED WITH THE GOVERNMENT|C:LEFT WITH GOVERNMENT=The bigger share of the debt
+5|DAILY LOSSES STOPPED|S:DAILY LOSSES STOPPED
+6|GOOD EXIT, OR TOO CHEAP?|B:Good exit, or sold too cheap?
+@D01|SEBI Takeover Regulations 2011
+0|24%: YOU CAN STAY QUIET|N:0:24::%:0;;B:Stay quiet
+1|25%: THE LAW STEPS IN|N:24:25::%:0;;S:OPEN OFFER
+2|WHY THERE?|B:Why at 25%?
+3|A 25% HOLDER CAN USUALLY BLOCK|P:25:Your votes: 25%:Big decisions need 75%
+4|OFFER TO BUY 26% MORE|N:0:26:+:%:0;;C:FROM=Public shareholders;;C:PRICE=Set by formula
+5|NOBODY HAS TO SELL|S:YOU CAN SAY NO
+6|PROTECTION, OR A TAX?|B:Fair protection, or a tax on takeovers?
+@D42|Ford and Tata Motors filings with the US SEC, 2008
+0|FORD PAID OVER $5 BILLION|N:0:5:$: bn+:0;;C:FORD BOUGHT=Jaguar and Land Rover
+1|SOLD FOR $2.3 BILLION|V:Ford paid=5.2=$5 bn+,,Tata paid=2.3=$2.3 bn;;S:AND GAVE SOME BACK
+2|WHY?|B:Why give money back?
+3|TWO BIG PENSION PROMISES|C:CAME WITH THE BRANDS=Large pension promises
+4|$600 MILLION INTO PENSIONS|N:0:600:$: mn:0;;C:JUNE 2008=Ford pays into the pension funds
+5|THEN THE GLOBAL CRASH|S:GLOBAL CRASH
+6|THE BRANDS RECOVERED|B:But the brands recovered
+7|BRAVE, OR LUCKY? COMMENT|B:Brave deal, or lucky timing?
