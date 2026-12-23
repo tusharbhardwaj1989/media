@@ -1,0 +1,126 @@
+@D66|Bharti Airtel release, 30 Mar 2010
+0|TWICE TRIED. TWICE FAILED.|S:TWO FAILED TALKS
+1|SO IT BOUGHT ONE|C:2010=Bharti buys Zain's African business
+2|$10.7 BILLION, 15 COUNTRIES|N:0:10.7:$: bn:1;;C:WHERE=15 African countries
+3|HOW THE PRICE WAS SPLIT|C:UP FRONT=$8.3 billion;;C:A YEAR LATER=$0.7 billion;;C:DEBT TAKEN OVER=$1.7 billion
+4|LOSSES AND DEBT|S:LOSS-MAKING;;C:FOR YEARS=The debt weighed on Bharti
+5|2019: LISTED IN LONDON|C:2019=Airtel Africa lists in London
+6|LONG GAME, OR LESSON?|B:Long game, or expensive lesson?
+@D67|Deal practice: no-shop clause
+0|A TERM SHEET IS SIGNED|S:SIGNED
+1|A BETTER BUYER CALLS|C:NEW BUYER=Offers more;;C:FOUNDER=Cannot even talk
+2|WHY AGREE TO THAT?|B:Why would any seller agree?
+3|THE BUYER IS SPENDING MONEY|C:BUYER PAYS FOR=Lawyers and accountants
+4|THE NO-SHOP CLAUSE|S:NO-SHOP;;C:OFTEN=30 to 90 days
+5|THIS PART USUALLY BINDS|C:TERM SHEET=Mostly not binding;;C:NO-SHOP=Usually binding
+7|WHAT THE SELLER TRADES|C:GIVES UP=A possible higher price;;C:GETS=A serious buyer
+8|SOMETIMES THERE IS AN EXIT|C:EXIT=If a clearly better bid arrives
+9|FAIR TRADE, OR A TRAP?|B:Fair trade, or a trap?
+@D68|Hindalco and Novelis releases, 2007
+0|IT BOUGHT A BIGGER COMPANY|C:HINDALCO=The buyer;;C:NOVELIS=Bigger, and losing money
+1|WHY?|B:Why?
+2|ABOUT $6 BILLION|N:0:6:$: bn:0;;C:INCLUDING=$2.4 billion of debt
+3|FIXED PRICES FOR CUSTOMERS|C:NOVELIS PROMISED=Fixed prices
+4|THEN METAL PRICES JUMPED|S:LOSING ON EVERY CONTRACT
+5|WHAT HINDALCO SAW|C:HINDALCO=Makes the raw metal;;C:NOVELIS=Makes can and car sheets
+7|JOINING THE TWO ENDS|B:From raw metal to finished sheet
+8|SMART FIT, OR TOO MUCH DEBT?|B:Smart fit, or too much debt?
+@D69|FEMA (Non-debt Instruments) Rules, 2019, rule 9(6)
+0|SOLD, BUT NOT FULLY PAID|P:80:Paid now:Locked away
+1|IT IS IN THE CONTRACT|S:NOT A MISTAKE
+3|PROBLEMS COME LATE|C:AFTER THE SALE=An old tax bill appears
+4|SO SOME MONEY WAITS|C:HOLDBACK=The buyer keeps it;;C:ESCROW=A bank keeps it
+6|FOREIGN DEAL? THERE IS A LIMIT|C:MAXIMUM=A quarter of the price;;C:LONGEST=18 months
+7|NOTHING WRONG? YOU GET IT.|S:MONEY RELEASED
+8|SAFETY NET, OR HOSTAGE?|B:Safety net, or money held hostage?
+@D70|Walmart release, 9 May 2018; Supreme Court, 15 Jan 2026
+0|INDIA ASKED FOR TAX|C:WALMART BOUGHT=Shares in a Singapore company
+1|IT OWNED FLIPKART|C:SINGAPORE COMPANY=Owned Flipkart
+2|$16 BILLION FOR 77%|N:0:16:$: bn:0;;P:77:About 77% of Flipkart:
+3|ONE SELLER USED MAURITIUS|C:TIGER GLOBAL=Invested through Mauritius;;C:IT SAID=A tax treaty protects the gain
+4|THE TAX DEPARTMENT DISAGREED|C:TAX DEPARTMENT=Mauritius was not really in charge
+5|UP TO THE SUPREME COURT|S:SUPREME COURT
+6|JANUARY 2026: TAXABLE|C:THE COURT=Sided with the tax department
+7|FAIR TAX, OR A SHOCK?|B:Fair tax, or a shock for investors?
+@D71|Deal practice: working capital adjustment
+0|THE DEAL IS CLOSED|S:CLOSED;;C:THEN THE BUYER=Asks for money back
+1|HOW IS THAT ALLOWED?|B:How is that allowed?
+2|THE WORKING CAPITAL PEG|S:THE PEG
+3|A NORMAL LEVEL|C:STOCK + CASH=What the business needs to run
+5|A SELLER COULD DRAIN IT|C:COLLECT=From customers early;;C:PAY=Suppliers late
+6|SO THE ACCOUNTS ARE CHECKED|V:Peg=100=The agreed level,,Actual=78=Below the peg
+7|BELOW THE PEG? PRICE CUT.|S:PRICE COMES DOWN
+8|FAIR, OR A SECOND ROUND?|B:Fair, or a second negotiation?
+@D72|Diageo and United Spirits offer filings, 2012 to 2014
+0|ALMOST NOBODY SOLD|C:DIAGEO OFFERED=To buy a quarter from the public
+1|₹1,440 A SHARE|N:0:1440:₹::0;;C:THE OFFER=Per share
+2|THE MARKET WAS HIGHER|V:Market price=2300=Above ₹2300,,Offer=1440=₹1440
+3|UNDER 60,000 SHARES|S:UNDER 60,000 SHARES
+4|IT STILL WANTED CONTROL|B:It still wanted control
+5|2014: ₹3,030 A SHARE|N:1440:3030:₹::0;;C:2014=The second offer
+6|THIS TIME PEOPLE SOLD|P:55:Diageo: nearly 55%:
+7|DOUBLE THE PRICE|S:MORE THAN DOUBLE
+8|PATIENT, OR COSTLY?|B:Patient buyer, or costly mistake?
+@D73|SEBI scheme circular; ICICI Bank merger, 2002
+0|LISTED WITHOUT AN IPO|S:NO IPO
+1|HOW?|B:How?
+2|MERGE INTO A LISTED COMPANY|C:UNLISTED=Merges into;;C:LISTED=Already on the exchange
+3|2002: ICICI|C:ICICI, THE PARENT=Merged into its own listed bank
+4|THE SIDE DOOR|C:EMPTY LISTED COMPANIES=Used to skip IPO checks
+5|THE RULES GOT TIGHTER|C:CHECK 1=Stock exchanges;;C:CHECK 2=SEBI;;C:CHECK 3=A tribunal
+7|AT LEAST A QUARTER|P:25:Public and large institutions: 25%:
+8|SHORTCUT, OR SIDE DOOR?|B:Useful shortcut, or still a side door?
+@D74|Bombay High Court order, Dec 2005; Supreme Court, May 2010
+0|ONE SHARE BECAME FIVE|N:1:5:: companies:0;;C:JANUARY 2006=From one Reliance share
+1|THE BROTHERS SPLIT|C:AMBANI BROTHERS=Split the family business
+2|WHAT MUKESH KEPT|C:MUKESH=Oil and petrochemicals
+3|WHAT WENT TO ANIL|C:ANIL=Telecom, power, finance, gas
+4|ONE FOR ONE|S:1 SHARE = 1 IN EACH
+5|THEY STILL NEEDED EACH OTHER|C:GAS DEAL=One sells, the other buys
+6|A FIGHT OVER THE PRICE|S:PRICE DISPUTE
+7|2010: SUPREME COURT|C:2010=The fight ends in the Supreme Court
+8|CLEAN SPLIT, OR UNFINISHED?|B:Clean split, or unfinished one?
+@D75|FEMA (Non-debt Instruments) Rules, 2019; Delhi High Court, 28 Apr 2017
+0|A PROMISED PROFIT|C:THE CONTRACT=We will buy back at a fixed profit
+1|IN INDIA, A PROBLEM|S:NOT ALLOWED
+2|SHARES CARRY RISK|C:A PROMISED RETURN=Looks like a loan
+4|WHAT IS ALLOWED|C:WAIT=At least one year;;C:PRICE=Fair value on that day
+5|BUT THERE IS A TWIST|B:But there is a twist
+6|TATA AND DOCOMO, 2017|C:DELHI COURT=Let the money be paid;;C:AS=Damages for a broken contract
+7|GOOD RULE, OR EASY TO DODGE?|B:Good rule, or easy to get around?
+@D76|Holcim release, 15 May 2022
+0|17 YEARS, THEN ALL AT ONCE|N:0:17:: years:0;;C:THEN=Sold in one go
+1|HOLCIM OWNED CONTROL|C:HOLCIM CONTROLLED=Ambuja and ACC
+2|2022: SOLD TO ADANI GROUP|C:AMBUJA=₹385 a share;;C:ACC=₹2,300 a share
+3|HOLCIM GOT $6.4 BILLION|N:0:6.4:$: bn:1
+4|THE BUYER PAID MORE|C:WHY=Open offers to the public
+5|MOVING AWAY FROM CEMENT|C:HOLCIM SAID=Less cement, more building products
+6|GOOD TIMING, OR MISSED GROWTH?|B:Well-timed exit, or missed growth?
+@D77|SEBI offer for sale framework, Jan 2023
+0|SELL A LOT, FAST, IN PUBLIC|C:PROMOTER=Wants to sell a big stake
+1|THE PROBLEM|S:PRICE COULD FALL MID-SALE
+2|A SEPARATE WINDOW|S:OFFER FOR SALE
+3|A FLOOR PRICE|C:SELLER SAYS=The lowest price he will accept
+4|TWO DAYS|C:DAY 1=Large investors;;C:DAY 2=Small investors
+5|A TENTH KEPT FOR SMALL ONES|P:10:Kept for small investors: at least 10%:
+6|THE COMPANY GETS NOTHING|N:0:0:₹::0;;C:WHY=These are old shares
+7|OPEN, OR BAD FOR THE PRICE?|B:Clean and open, or bad news for the price?
+@D78|Government petition and NCLT order, 1 Oct 2018
+0|INDIA'S SAFEST RATING|S:AAA
+1|WEEKS LATER: NO MONEY|C:WEEKS LATER=Could not pay its lenders
+2|ROADS, TUNNELS, POWER|C:IL&FS BUILT=Roads, tunnels, power plants;;C:THROUGH=Well over 100 companies
+3|LONG ROADS, SHORT LOANS|C:ROADS EARN=Over many years;;C:LOANS DUE=Very soon
+4|BORROWING TO REPAY|S:NEW LOANS PAY OLD LOANS
+5|₹91,000 CRORE OWED|N:0:91000:₹: cr:0
+6|THEN NEW LOANS STOPPED|S:NO NEW LOANS
+7|FROM THE TOP TO DEFAULT|C:RATING=AAA to default;;C:1 OCT 2018=Tribunal replaces the board
+8|BAD LUCK, OR A WARNING?|B:Bad luck, or a warning nobody read?
+@D79|IBC 2016, chapter III-A; IBC (Amendment) Act, 2026
+0|INSOLVENT, STILL IN CHARGE|C:INSOLVENCY=The owner keeps running it
+1|ONLY SMALLER BUSINESSES|S:SMALLER FIRMS ONLY
+2|A NORMAL CASE|C:DAY ONE=An outsider takes control
+3|A PRE-PACKAGED CASE|C:FIRST=Owner writes a plan;;C:SECOND=Lenders back the filing;;C:THIRD=Go to the tribunal
+4|HARDLY ANYONE USED IT|S:HARDLY USED
+5|2026: EASIER TO START|C:2026=The law was changed
+6|FROM 66% TO 51%|V:Before=66=66%,,Now=51=51%
+7|FASTER, OR TOO SOFT?|B:Faster rescue, or too soft on owners?
