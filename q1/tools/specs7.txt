@@ -1,0 +1,145 @@
+@D80|Deal practice: W&I insurance
+0|THE SELLER WON'T PAY MUCH|C:SELLER PROMISES=No hidden problems;;C:BUT=Pays very little if that is wrong
+1|SO WHO WILL?|B:So who will pay?
+2|AN INSURER|S:AN INSURER
+3|A LONG LIST OF PROMISES|C:PROMISE 1=Tax;;C:PROMISE 2=Contracts;;C:PROMISE 3=Court cases
+4|SELLERS WANT TO WALK AWAY|C:SELLER WANTS=The money, and to leave
+5|W&I INSURANCE|C:THE BUYER BUYS=Warranty and indemnity cover;;C:FEE=Often 1% to 3% of the cover
+7|A PROMISE WAS FALSE?|S:THE INSURER PAYS
+8|NOT IF YOU ALREADY KNEW|C:NOT COVERED=Problems you already found
+9|SO CHECKING STILL MATTERS|S:KEEP CHECKING
+10|SMART, OR FALSE COMFORT?|B:Smart cover, or false comfort?
+@D81|SEBI (InvIT) Regulations, 2014
+0|OWN A BIT OF A HIGHWAY|C:YOU CANNOT BUY=A highway;;C:YOU CAN OWN=A small part of what it earns
+1|HOW?|B:How?
+2|A TRUST FOR ROADS AND POWER|S:InvIT
+3|MONEY STUCK FOR YEARS|C:THE BUILDER=Its money is stuck in the road
+4|SO IT SELLS UNITS|C:MOVES=Finished projects into a trust;;C:SELLS=Units in the trust
+5|80% IN FINISHED PROJECTS|P:80:Finished and earning: at least 80%:
+6|90% OF CASH PAID OUT|P:90:Paid to holders: at least 90%:
+7|FEWER CARS, LESS MONEY|S:TRAFFIC CAN FALL
+8|INCOME, OR A TRAFFIC BET?|B:Steady income, or a bet on traffic?
+@D82|Vodafone Group release, 31 Aug 2018
+0|TWO RIVALS, ONE COMPANY|C:RIVAL 1=Idea;;C:RIVAL 2=Vodafone India
+1|2017: A PRICE WAR|S:PRICE WAR
+2|MERGED IN AUGUST 2018|C:2017=They agree;;C:AUGUST 2018=It closes
+3|VODAFONE: ABOUT 45%|P:45:Vodafone: about 45%:
+4|BIRLA PAID TO REACH 26%|P:26:Birla group: 26%:
+5|EQUAL CONTROL|S:EQUAL CONTROL
+6|BIGGER SHARE, SAME SAY|B:Bigger share. Not a bigger say.
+7|GOOD PARTNERS, OR TROUBLE?|B:Good partnership, or a problem from day one?
+@D83|Deal practice: quality of earnings report
+0|AUDITED AND CORRECT|S:ACCOUNTS: CORRECT
+1|THE PRICE WAS STILL CUT|C:THE BUYER=Still cut the price
+2|WHY?|B:Why?
+3|WHAT AN AUDIT ASKS|C:AUDIT ASKS=Do the numbers follow the rules?;;C:IT DOES NOT ASK=Will the profit come again?
+5|QUALITY OF EARNINGS REPORT|S:A SECOND STUDY
+6|OUT GO THE ONE-TIME THINGS|C:REMOVE=A building sold at a gain;;C:REMOVE=A cost pushed to next year;;C:REMOVE=A cheap family deal
+7|WHAT IS LEFT|V:Profit reported=100=As reported,,Profit that repeats=70=Lower
+8|LOWER PROFIT, LOWER OFFER|S:OFFER CUT
+9|SOME SELLERS CHECK FIRST|C:SMART SELLER=Does the study first
+10|FAIR CHECK, OR BARGAINING?|B:Fair check, or a way to bargain?
+@D84|Road ministry and cabinet notes, 2016
+0|SAME TOLL, THREE CONTRACTS|B:Who is taking the risk?
+1|1. BOT|S:BOT;;C:THE COMPANY=Builds the road, lives on the toll
+2|NO CARS? IT LOSES.|S:NO CARS, NO MONEY
+4|2016: TWO MORE|C:NEW=HAM;;C:NEW=TOT
+5|2. HAM|S:HAM;;P:40:Paid while building: 40%:
+6|NO TRAFFIC RISK|C:THE COMPANY=Does not depend on traffic
+7|3. TOT|S:TOT;;C:INVESTORS=Pay up front for a finished road
+8|COMPANY, OR PUBLIC?|B:Who should carry the risk: company, or public?
+@D85|One97 Communications prospectus, Nov 2021
+0|₹18,300 CRORE RAISED|N:0:18300:₹: cr:0;;C:THEN=India's biggest IPO at the time
+1|THE COMPANY GOT UNDER HALF|P:45:To the company: under half:
+2|WHERE DID THE REST GO?|B:Where did the rest go?
+3|TO EARLIER INVESTORS|S:EARLIER INVESTORS
+4|NOVEMBER 2021|N:0:2150:₹::0;;C:PRICE=Per share
+5|OLD OWNERS SOLD|N:0:10000:₹: cr:0
+6|NEW MONEY FOR THE BUSINESS|N:0:8300:₹: cr:0
+7|LESS THAN TWICE THE SHARES|C:DEMAND=Less than 2 times the offer
+8|DAY ONE: DOWN ABOUT 27%|N:0:27:-:%:0
+9|EXIT, OR MONEY FOR GROWTH?|B:An exit, or money for growth?
+@D86|Supreme Court, Sharp Business System, 19 Dec 2025
+0|₹3 CRORE TO DO NOTHING|N:0:3:₹: cr:0
+1|A BUSINESS SHARED BY TWO|C:SHARP=From Japan;;C:PARTNER=Larsen & Toubro
+2|SEVEN YEARS, NO COMPETING|N:0:7:: years:0;;C:L&T AGREED=Not to compete
+3|COST, OR ASSET?|C:EITHER=A normal business cost;;C:OR=Something lasting
+4|ABOUT 20 YEARS OF ARGUMENT|N:0:20:: years:0
+5|DECEMBER 2025: DECIDED|S:SUPREME COURT DECIDES
+6|NO NEW ASSET|C:THE FEE=Protected the business
+7|SO IT IS A COST|S:COUNTS AS A COST
+8|OTHER CASES SENT BACK|C:BUYING A WHOLE BUSINESS=Looked at again
+9|FAIR RULE, OR A TAX GIFT?|B:Fair rule, or a tax gift?
+@D87|IBC 2016, section 53; IBC (Amendment) Act, 2026
+0|NOT ENOUGH FOR EVERYONE|S:NOT ENOUGH MONEY
+1|WHO GETS PAID FIRST?|B:Who gets paid first?
+2|1. THE COST OF THE CASE|C:FIRST=Cost of running the case
+3|2. WORKERS AND BANKS|C:WORKERS=Up to 2 years of wages;;C:BESIDE THEM=Lenders with security
+4|3. OTHER STAFF, OTHER LENDERS|C:NEXT=Other staff;;C:THEN=Lenders without security
+5|GOVERNMENT, THEN SHAREHOLDERS|C:AFTER THEM=The government;;C:LAST=Shareholders
+6|2022: A TAX OFFICE JUMPED UP|C:SUPREME COURT, 2022=A state tax claim beside the banks
+7|2026: PUT BACK|S:LAW CHANGED
+8|RIGHT ORDER, OR UNFAIR?|B:Right order, or unfair to the public?
+@D88|SEBI investor education: corporate actions
+0|TWICE THE SHARES, NOT RICHER|V:Shares before=50=100,,Shares after=100=200
+1|WHY DO THAT?|B:Why would a company do that?
+2|CHEAPER TO BUY AND SELL|C:EACH SHARE=Costs less
+3|TWO WAYS|C:WAY 1=Bonus issue;;C:WAY 2=Stock split
+4|BONUS ISSUE|C:PAST PROFITS=Turned into new shares;;S:FREE SHARES
+5|STOCK SPLIT|C:ONE SHARE=Cut into smaller ones
+6|THE DIFFERENCE IS ON PAPER|C:SPLIT=Face value falls;;C:BONUS=Face value stays
+7|SAME SLICE OF THE COMPANY|S:SAME SLICE
+8|SO THE PRICE ADJUSTS|B:So the price adjusts
+9|USEFUL, OR A TRICK?|B:Useful change, or a trick of numbers?
+@D89|NCLT Hyderabad, Lanco Infratech orders, 2017 and 2018
+0|OWED ₹50,000 CRORE+|N:0:50000:₹: cr:0;;C:BUT=Very little to sell
+1|HOW?|B:How?
+2|KNOWN FOR POWER AND ROADS|C:LANCO=Power plants and roads
+3|EACH PROJECT STOOD ALONE|C:EACH PROJECT=Its own company, its own loans
+4|THE PARENT|C:THE PARENT=Built things, held shares
+5|2017: INSOLVENCY|C:LENDERS FOUND=A builder with few new contracts
+6|ONE RESCUE PLAN|S:TURNED DOWN
+7|AUGUST 2018|S:LIQUIDATION
+8|BAD LUCK, OR WEAK STRUCTURE?|B:Bad luck, or a weak structure?
+@D90|Project finance practice: DSCR
+0|PROFIT, AND STILL A NO|C:ON PAPER=The project makes a profit;;S:LOAN REFUSED
+1|ONE NUMBER STOPPED IT|B:One number stopped it
+2|DSCR|S:DSCR;;C:FULL NAME=Debt service coverage ratio
+3|START WITH THE CASH|C:TOP=Cash made in the year
+4|DIVIDE BY THE LOAN PAYMENTS|C:TOP=Cash made in the year;;C:BOTTOM=Principal + interest due
+5|AT 1.0, NOTHING IS LEFT|N:0:1.0:::1;;C:MEANS=Every rupee goes to the bank
+6|LENDERS WANT 1.2 OR MORE|N:0:1.2::+:1
+7|A GOOD AVERAGE IS NOT ENOUGH|B:The average can hide a bad year
+8|ONE WEAK YEAR CAN SINK IT|V:Year 1=1.5=1.5,,Year 2=1.4=1.4,,Year 3=0.9=0.9
+9|CAUTION, OR TOO STRICT?|B:Sensible caution, or too strict?
+@D91|Companies Act, s. 233; MCA rules, Sept 2025
+0|A MERGER WITHOUT A TRIBUNAL|S:NO TRIBUNAL
+1|HOW?|B:How?
+2|SECTION 233|S:SECTION 233
+3|THE USUAL WAY|C:THE USUAL WAY=Tribunal, a year or more
+4|THE FAST TRACK|C:APPROVED BY=The regional director
+5|WHO COULD USE IT|C:BEFORE=Small companies, start-ups, some groups
+6|SEPTEMBER 2025: WIDER|S:RULES WIDENED
+7|NOW ALSO OPEN TO|C:UNLISTED, OWING UP TO=₹200 crore;;C:AND=No default
+8|WELCOME, OR TOO LITTLE CHECKING?|B:Welcome change, or too little checking?
+@D92|SEBI (REIT) Regulations, 2014
+0|RENT WITHOUT A FLOOR|C:YOU EARN=Rent from an office tower;;C:YOU BUY=Not even one floor
+1|HOW?|B:How?
+2|A REIT|S:REIT
+3|MANY BUILDINGS, MANY UNITS|C:OWNS=Many buildings;;C:SELLS=Units that trade like shares
+4|FROM TENANT TO YOU|C:TENANT PAYS=The trust;;C:TRUST PAYS=You
+5|TWO MAIN RULES|B:Two main rules
+6|80% IN FINISHED BUILDINGS|P:80:Finished and rented: at least 80%:
+7|90% OF CASH PAID OUT|P:90:Paid out every 6 months: at least 90%:
+8|EMPTY OFFICES, LESS MONEY|S:EMPTY FLOORS PAY NOTHING
+9|EASY PROPERTY, OR EMPTY FLOORS?|B:Easy way to own property, or empty floors?
+@D93|RBI circular on compromise settlements, 8 June 2023
+0|OWE 10. PAY 6.|V:You owe=10=₹10,,The bank takes=6=₹6
+1|WHY WOULD A BANK DO THAT?|B:Why would a bank do that?
+2|SIX TODAY BEATS TEN SOMEDAY|C:A COURT CASE=Can take years
+3|ONE-TIME SETTLEMENT|S:ONE-TIME SETTLEMENT
+4|ALLOWED, WITH RULES|C:RESERVE BANK=Allows it, with rules
+5|THE RULES|C:RULE 1=A policy approved by the board;;C:RULE 2=The person who lent cannot approve it
+6|YOU CANNOT DEMAND IT|S:THE BANK'S CHOICE
+8|THEN YOU WAIT|N:0:12:: months:0;;C:BEFORE=A new loan, at least
+9|FRESH START, OR UNFAIR?|B:Fresh start, or unfair to those who paid?
