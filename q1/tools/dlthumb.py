@@ -5,7 +5,8 @@ ic=lambda n,c,w=340:f'<svg viewBox="0 0 200 200" width="{w}" height="{w}" style=
 F=re.findall(r'@font-face\{.*?\}',CSS)
 T={'DL1':('₹5,040 CR.<br><i>NEVER THERE</i>',ic('vault','#e0574f'),'Satyam, 7 January 2009'),
 'DL2':('THEY MUST<br><i>ASK YOU</i>',ic('opendoor','#f0a14a'),'Open offers · the 25% rule'),
-'DL3':('TAXED FOR 2007.<br><i>IN 2012.</i>',ic('clock','#e0574f'),'Vodafone, Cairn and India')}
+'DL3':('TAXED FOR 2007.<br><i>IN 2012.</i>',ic('clock','#e0574f'),'Vodafone, Cairn and India'),
+'C6':('8 BIG DEALS.<br><i>ALL WENT WRONG</i>',ic('fall','#e0574f'),'Zee, Jet Airways, Satyam and more')}
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files']); g=b.new_page(viewport={'width':1280,'height':720})
     for k,(t,i,s) in T.items():
