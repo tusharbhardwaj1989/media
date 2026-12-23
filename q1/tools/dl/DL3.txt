@@ -1,0 +1,38 @@
+@1|The Flats in Paris|Cairn Energy statement, July 2021
+0|PARIS, SUMMER 2021|I:building:About twenty flats#blue ;; C:THE OWNER=Government of India // S:FROZEN BY A COURT
+2|AN OIL COMPANY WANTED ITS MONEY|C:IT SAID INDIA OWED=More than $1 billion#red // @3 Q:How did it come to this?
+4|IT STARTS WITH ONE SHARE|I:doc:One share ;; I:island:On an island in the Caribbean
+@2|One Share in the Cayman Islands|Supreme Court judgment, Vodafone International Holdings, 20 January 2012
+0|2007: ONE IN, ONE OUT|C:WANTS IN=Vodafone#red ;; @1 C:WANTS OUT=Hutchison#blue // @2 C:BETWEEN THEM=Hutchison Essar, an Indian mobile company
+3|IT DID NOT BUY THE INDIAN COMPANY|F:Vodafone>CGP, Cayman Islands>A chain of firms>About 67% of the Indian business // @6 N:0:11:about $: bn:0:the price#blue
+7|A FOREIGN DEAL FOR AN INDIAN BUSINESS|I:island:The paper moved abroad ;; @9 I:tower:The towers, customers and licences stayed in India#blue
+10|THE TAX DEPARTMENT ASKED|B:The value is here. Why isn't the tax? // @12 N:0:11000:about ₹: cr:0:the bill
+13|VODAFONE ANSWERED|B:Show us the law that says so // @15 Q:Was there one?
+@3|The Court Says No|Bombay High Court, 8 September 2010; Supreme Court, 20 January 2012
+0|TWO COURTS, TWO ANSWERS|C:2010, BOMBAY HIGH COURT=For the tax department#red ;; @1 C:2012, SUPREME COURT=For Vodafone#green
+2|WHAT THE LAW SAID|C:TAXED=An asset in India#red ;; @3 C:NOT AN ASSET IN INDIA=A share in a Cayman company#green // @4 B:Parliament had to say so clearly
+5|GIVE THE MONEY BACK|N:0:2500:₹: cr:0:returned, with interest#green
+6|FOR A FEW WEEKS, IT LOOKED FINISHED|I:shield:Companies everywhere relaxed
+8|ONE SENTENCE, READ CAREFULLY|I:parliament:Parliament had to say so. So Parliament did.#or
+@4|The Law That Travelled Backwards|Finance Act, 2012
+0|BUDGET 2012: OFFSHORE DEALS ARE TAXABLE|B:Not strange. Many countries do it.
+3|THE STRANGE PART WAS THE DATE|F:Written in 2012>Applied from 1962 // @5 C:SO A DEAL OF 2007=Could be taxed under words of 2012#red
+6|TWO SERIOUS ARGUMENTS|C:SUPPORTERS=The tax base was leaking through paper companies#blue ;; @8 C:CRITICS=If rules change later, no deal is ever finished#or
+10|VODAFONE WAS NOT ALONE|I:letter:2015: a second bill, for something done in 2006 // @12 Q:Why did it hurt so much more?
+@5|Cairn Loses Its Shares|Arbitral awards, 25 September and 21 December 2020; Cairn Energy annual reports
+0|THE OIL OF RAJASTHAN|I:pump:One of India's biggest oilfields on land ;; C:FOUND BY=Cairn, a Scottish company
+1|MOVED FROM ONE POCKET TO ANOTHER|F:One Cairn company>Another Cairn company // @2 B:No outsider bought anything
+3|THE TAX DEPARTMENT DISAGREED|N:0:10000:about ₹: cr:0:the demand
+4|HERE IS THE DIFFERENCE|C:VODAFONE=Still had its business#green ;; @6 C:CAIRN=Had only a leftover stake#red
+7|TAKEN|I:chart:Shares seized, most of them sold ;; I:rupee:Dividends kept ;; I:doc:Tax refund held back
+8|TO ARBITRATION|C:THE PROMISE=Treaties: fair treatment for foreign investors ;; @10 C:SEPTEMBER 2020=Vodafone wins#green // @11 C:DECEMBER 2020=Cairn wins: more than $1 billion#green
+12|CAIRN DID NOT WAIT|I:gavel:Courts abroad ;; @15 I:plane:New York: Air India's aircraft ;; @16 I:building:Paris: the order#blue
+17|BACK TO THE FLATS|Q:How do you end a fight like that?
+@6|Switching It Off|Taxation Laws (Amendment) Act, 2021; Capricorn Energy announcements, 2022
+0|AUGUST 2021: A NEW LAW|I:switch:Old tax demands cancelled#green ;; @1 C:THE TERMS=Drop every case. Bring no new ones.#or // @2 C:THE REFUND=What was collected, but no interest
+3|CAIRN AGREED|N:0:7900:about ₹: cr:0:received in 2022#green // @5 B:The flats were released
+7|SO WHO WON?|C:THE COMPANIES=Money back, years late#green ;; @9 C:THE GOVERNMENT=Kept its principle for the future#blue
+10|WHAT ENDED|S:REACHING BACK IN TIME
+11|LOOK INSIDE ANY LARGE DEAL|I:doc:A tax clause that runs for pages // @12 B:Who pays if the rules change?
+13|YOUR TURN|C:WRONG TO TRY?= Tax offshore deals at all ;; C:OR ONLY WRONG=To go backwards // @14 Q:Tell us in the comments
+15|THE DEAL DESK INDIA|B:Subscribe for more deals decoded

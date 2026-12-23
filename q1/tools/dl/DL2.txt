@@ -1,0 +1,44 @@
+@1|The Envelope|SEBI (SAST) Regulations, 2011
+0|AN EMAIL ABOUT YOUR SHARES|I:letter:A buyer you have never heard of ;; C:THE OFFER=A fixed price, open for ten working days#blue
+2|YOU DID NOT ASK. YOU ARE NOT FORCED.|C:DO NOTHING=The chance disappears#red
+5|IT IS CALLED AN OPEN OFFER|I:door:Something happened in a room you were not in // @6 Q:Who set the price? What are they asking?
+@2|The Line at Twenty-Five|SEBI (SAST) Regulations, 2011, regs 3 to 5; NDTV filings, August 2022
+0|SOMEBODY BOUGHT A BIG BLOCK|P:25:25% of the votes:the rest of the company#or // @2 S:CROSS IT, AND YOU MUST OFFER
+3|WHY TWENTY-FIVE?|C:BIG DECISIONS NEED=75% of the votes#blue ;; @5 C:SO ABOUT A QUARTER=Can usually block them#or // @6 B:The company has changed
+7|TRIGGER 1: SPEED|C:ALREADY OWN 25% OR MORE?=Only 5% more in a financial year#blue ;; C:CEILING=75%#red // @10 S:GO FASTER: OPEN OFFER
+11|TRIGGER 2: CONTROL|I:people:Appoint most of the directors ;; I:doc:Or direct the company's policy // B:Even with very few shares
+13|THE ONE THAT CATCHES PEOPLE OUT|F:An old loan>A right to convert>The founders' holding firm>29% of NDTV // @16 S:ONE CONVERSION: OPEN OFFER
+17|THE TRIGGER IS CLEAR|Q:But how much must they buy?
+@3|The Strange Number: 26|SEBI (SAST) Regulations, 2011, regs 7 and 8; SCRR rule 19A; SEBI board decision, July 2011
+0|AT LEAST 26% MORE|N:0:26::%:0:of the company, from the public
+1|IT ADDS UP|B:25 + 26 = 51#blue
+3|WHAT IT DOES NOT PROMISE|V:Holders who want to sell=60=60%,,What the buyer must take=26=26%
+5|SHARED OUT IN PROPORTION|C:YOU OFFER=100 shares#blue ;; C:YOU SELL=43 shares#red
+7|WHY NOT EVERY SHARE?|C:AN EXPERT PANEL SAID=Offer for 100% ;; @8 C:SEBI SAID NO=Fewer buyers could afford it#or // @9 B:A full exit, or more takeovers?
+10|TOO SUCCESSFUL IS A PROBLEM TOO|P:75:Buyer: 75% at most:Public: at least 25%#blue // @12 B:Go over, and it must sell down later
+13|SO THEY MUST OFFER FOR 26%|Q:But at what price?
+@4|The Price Is a Formula|SEBI (SAST) Regulations, 2011, reg 8; SEBI amendment effective January 2026
+0|THE BUYER CANNOT PICK A LOW NUMBER|B:The highest of several prices
+2|FOUR PRICE TAGS|C:1=Price agreed with the seller ;; @3 C:2=Average the buyer paid, past year // @4 C:3=Highest it paid, last 26 weeks ;; @5 C:4=Average market price, 60 trading days
+6|THE HIGHEST BECOMES THE FLOOR|C:ABOVE THE FLOOR=Allowed#green ;; C:BELOW THE FLOOR=Never#red
+9|SHARES THAT HARDLY TRADE|C:SINCE JANUARY 2026=An independent registered valuer supplies that part#blue
+11|BUT A FLOOR LOOKS BACKWARDS|I:clock:Built from prices that have already happened
+13|SAME OFFER, TWO WEEKS|C:MARKET ABOVE THE OFFER=Few people tender#red ;; @14 C:MARKET BELOW THE OFFER=Many people tender#green
+16|ONE MORE WORRY|Q:Does the buyer have the money?
+@5|The Clock|SEBI (SAST) Regulations, 2011, regs 13 to 18, 20, 26
+0|PROOF COMES FIRST|I:lock:The law asks the buyer before it asks you
+2|DAY BY DAY|T:Day 0=Short public announcement>Within 5 working days=Detailed statement in the newspapers
+4|BEFORE THAT: MONEY INTO ESCROW|C:FIRST ₹500 CRORE=25%#blue ;; C:THE REST=10%#blue // @5 S:WALKING AWAY IS EXPENSIVE
+6|SEBI READS THE DRAFT|F:Draft letter of offer>SEBI's comments // @7 B:A rival can still appear#or
+9|THE PAGE MOST PEOPLE NEVER READ|I:doc:Independent directors: is it fair and reasonable? // @11 B:It is written for you#blue
+12|THE WINDOW OPENS|C:TEN WORKING DAYS=Tender through your broker, or not#blue ;; @14 C:THEN=Paid within ten working days#green
+15|ENVELOPE. PRICE. CLOCK.|Q:What are you really choosing between?
+@6|Sell or Stay|SEBI (SAST) Regulations, 2011
+0|TWO CHOICES|I:opendoor:Sell#or ;; I:house:Stay#blue
+1|QUESTION 1: WHO IS THE BUYER?|I:person:Why do they want this company? // @2 B:The letter of offer has to say
+3|QUESTION 2: SHARES NOT ACCEPTED?|C:THEY COME BACK=You stay on, with a new controlling owner#or
+5|QUESTION 3: WHAT COMES NEXT?|C:A HINT OF DELISTING?=It has its own rules, and its own price process#blue
+7|READ THE CONDITIONS|C:SOME OFFERS=Need enough shares to come in#or ;; @9 C:SOME OFFERS=Need approvals first. A refusal can end them.#red
+10|NOT A PRIZE. NOT A TRAP.|B:When control changes, you should at least be asked
+13|YOUR TURN|C:OPTION A=Offer for every share ;; C:OPTION B=26% is enough // @15 Q:Tell us in the comments
+16|THE DEAL DESK INDIA|B:Subscribe for more deals decoded

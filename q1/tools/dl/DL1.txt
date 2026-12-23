@@ -1,0 +1,48 @@
+@1|The Letter|Chairman's letter to the Satyam board, 7 January 2009
+0|7 JANUARY 2009. A LETTER ARRIVES.|I:letter:To the board ;; I:building:One of India's biggest software companies
+2|₹5,040 CRORE DID NOT EXIST|N:0:5040:₹: cr:0:in the bank accounts, but not real
+3|IT WAS NEVER LOST. IT WAS NEVER THERE.|C:THE BOOKS SAID=₹5,361 crore in cash#blue ;; @4 C:THE LETTER SAID=₹5,040 crore of it was fiction#red
+5|"RIDING A TIGER"|B:He could not stop without being caught
+6|HOW CAN THAT HAPPEN?|I:lens:Auditors ;; I:people:Independent directors ;; I:chart:Shareholders worldwide // @7 Q:And what do you do the morning after?
+@2|The Deal That Gave It Away|Satyam announcements, December 2008; chairman's letter, 7 January 2009
+0|THREE WEEKS EARLIER: A STRANGE DEAL|I:house:Maytas Properties ;; I:road:Maytas Infra // @1 N:0:1.6:$: bn:1:to buy two other companies#blue
+4|READ IT BACKWARDS|B:MAYTAS ;; @5 B:SATYAM#red // @6 C:BOTH COMPANIES=Linked to the chairman's own family
+7|THE BOARD SAID YES. INVESTORS DID NOT.|F:Software company's cash>Promoter family's companies // @9 S:WITHDRAWN IN HOURS
+10|THE SCANDAL? ONLY THE DOOR TO IT.|I:opendoor:The bad deal was the way in#or
+12|WHAT THE DEAL WAS REALLY FOR|F:Fake assets on the books>A deal to "pay" for>Real land and projects
+14|HOW THE HOLE WOULD HAVE VANISHED|C:BEFORE=Cash that does not exist#red ;; C:AFTER=Cash "spent". Real land in its place.#green
+15|THEY PULLED OUT THE LAST CARD|I:cards:The deal was holding up the house ;; @16 Q:So how was the house built?
+@3|How Do You Fake Cash?|Chairman's letter, 7 January 2009, quarter ended September 2008
+0|START WITH ONE QUARTER|C:JULY TO SEPTEMBER 2008=Revenue: ₹2,700 crore#blue ;; C:OPERATING MARGIN=24%#blue
+2|REPORTED AGAINST REAL|V:Revenue reported=2700=₹2,700 cr,,Real revenue, says the letter=2112=₹2,112 cr
+3|THE REAL MARGIN|V:Margin reported=24=24%,,Real margin=3=3%
+4|NOW FOLLOW THE LOGIC|F:Invent a sale>Invent a customer who paid>So the money must be somewhere
+7|FAKE PROFIT BECOMES FAKE CASH|F:Fake sale>Fake payment>Fake cash>Fake interest // @9 N:0:376:₹: cr:0:of interest that did not exist
+10|WHY IT CANNOT STOP|I:chart:Report a normal quarter, and everyone asks why ;; @12 S:SO YOU ADD A LITTLE MORE
+13|CASH IS THE EASY ONE TO CHECK|I:vault:Just ask the bank ;; @15 Q:So why did nobody notice?
+@4|The Question Nobody Pressed|Chairman's letter, 7 January 2009; special court judgment, April 2015
+0|THERE HAD BEEN HINTS|C:HINT 1=So much cash. Why any debt? ;; C:HINT 2=Why leave it in current accounts, earning nothing?
+2|GOOD QUESTIONS. POLITE ONES.|I:people:Tens of thousands of staff ;; I:building:Famous clients ;; I:shield:Awards on the wall // @5 B:A strange number felt like a detail
+6|THE AUDITORS SIGNED|I:doc:Signatures on the accounts ;; @7 C:INVESTIGATORS LATER SAID=Forged bank papers were used#red
+8|SOMEBODY ELSE MUST HAVE CHECKED|F:Investors trust the board>The board trusts the auditors>The auditors trust the papers
+10|THE LESSON MOST PEOPLE SKIP|C:IT NEEDS=A few people to lie#red ;; @12 C:AND=Everyone else to be comfortable#or
+13|COMFORT ENDED IN ONE MORNING|I:fall:The share price collapsed#red ;; @15 N:0:40000::+:0:people still at their desks#blue // @16 Q:Could it be saved?
+@5|A Hundred Days|Satyam board release, 13 April 2009
+0|A NEW BOARD, FAST|C:OLD BOARD=Removed by the government#red ;; C:NEW BOARD=Deepak Parekh, Kiran Karnik and others#green
+2|THREE PROBLEMS AT ONCE|I:people:Clients could leave ;; @4 I:rupee:Salaries were due ;; @5 I:doc:No page could be trusted#red
+6|SELL IT, AND FAST|S:ACCOUNTS: KNOWN TO BE FALSE // B:How do you bid for that?
+8|COUNT WHAT IS REAL|I:people:People ;; I:doc:Contracts ;; I:building:Offices
+10|APRIL 2009: THE RESULT|V:Tech Mahindra=58=₹58.00 a share,,Larsen & Toubro=45.9=₹45.90 a share // @13 S:TECH MAHINDRA WINS
+14|FOUR YEARS LATER|F:Satyam>Tech Mahindra // B:The name disappeared
+15|WHAT THE BUYER TOOK ON|C:THE BAD=Lawsuits, unknown debts, a damaged brand#red ;; @16 C:THE GOOD=A large, working software business#green
+17|THE COMPANY SURVIVED|Q:And the people who ran it?
+@6|The Long Tail|Special court judgment, April 2015; SEBI order, 15 July 2014; SAT order, 12 May 2017
+0|THE COURTS TOOK FAR LONGER|I:clock:100 days to sell the company ;; I:gavel:Six years to a verdict
+2|APRIL 2015: GUILTY|N:0:7:: years:0:for the chairman ;; C:ALSO FOUND GUILTY=Nine others // @3 C:THEN=Appeals followed. He got bail.
+4|SEBI: 14 YEARS OUT OF THE MARKET|N:0:14:: years:0:barred, with four others // C:PAY BACK=Over ₹1,800 crore, plus interest#red
+5|THE TRIBUNAL SENT PART OF IT BACK|T:2014=SEBI bars five people>2017=Tribunal agrees with the findings, sends back the ban and the sum>After=The argument goes on for years
+6|THE RULES CHANGED TOO|I:clock:Auditors must rotate ;; I:lens:A new audit regulator ;; I:people:Shareholders can sue as a group
+8|WOULD THAT CATCH THE NEXT ONE?|B:Perhaps.
+10|WHAT ACTUALLY CAUGHT THIS ONE|C:NOT=The auditors or the regulator#red ;; @12 C:BUT=Shareholders with one simple question#green // @12 B:Why are we buying this, and from whom?
+13|YOUR TURN|Q:When did you last ask it?
+15|THE DEAL DESK INDIA|B:Subscribe for more deals decoded
