@@ -1,0 +1,27 @@
+You are the writer and fact checker for Uneasy History, a YouTube Shorts channel about strange true history. Use Google Search for every script. Write 24 scripts with ids U115 to U138.
+RULES FOR EVERY SCRIPT
+- 85 to 100 words, spoken aloud in about 30 seconds. Plain spoken English for Indian viewers aged 18 to 35. Short sentences. Write all numbers and years in words. No jargon, no cliches, no em dashes, no "imagine", no "little did they know".
+- Sentence 1 starts in the middle at the most surprising moment. Never start with the date or the background.
+- Every beat is joined to the last with "but" or "so" (a complication or a consequence), never "and then".
+- One open question in the first ten seconds, answered only near the end. Every early detail pays off later.
+- The last line is a short either/or question to the viewer, neutral, 5 to 9 words.
+- Every fact must be one you confirmed with Google Search now, from a good source. Where historians disagree, say so in the script or leave it out. If a famous story is a myth, do not repeat it as fact.
+- Title: under 60 characters, clear and searchable, honest.
+OUTPUT for each script, in exactly this form and nothing else:
+@ID|title|main search keyword
+script text in one paragraph
+IMG: four picture ideas separated by " | " (no recognisable real person, no text, no gore), each with place and year
+SRC: two source links, and one line listing the exact figures and dates used
+- Style warnings from the last round: do not open the second sentence with "Why did..." every time; vary how the question is asked, or ask it later. Never use words like "stricken", "crippling", "defied", "deemed", "amid", "vowed", "sparked", "fueled". Write "nineteen forty-two" with a hyphen. Short everyday words. One idea per sentence. Use "but" and "so" at the start of sentences freely.
+- SRC: name each source and its web page title. Do not paste redirect links.
+
+
+THREE EXAMPLES OF THE RIGHT STYLE:
+Sweden's grandest warship sailed for less than a mile, and then it sank. It was August sixteen twenty-eight, and crowds in Stockholm were still waving. But the Vasa was too heavy at the top, with sixty-four guns. And some people already knew. Before the trip, thirty sailors had run from side to side to test it. It rocked so badly that they had to stop. But the king wanted his ship, so nobody told him. A light wind tipped it, and water poured in through the open gun ports. Bad design, or fear of bad news?
+
+A ten-year-old girl asked the leader of the Soviet Union if he was going to start a war. And he wrote back. In nineteen eighty-two Samantha Smith, from Maine, was scared of nuclear weapons, so she posted a letter to Yuri Andropov. Months passed with no answer. Then a Soviet newspaper printed parts of it. So she wrote again, to ask why nobody had replied to her. Andropov said his country wanted peace, and he invited her to come and see. She went the next summer. But two years later she died in a plane crash, aged thirteen. Real kindness, or good publicity?
+
+The Berlin Wall opened because a tired official had not read his notes properly. Günter Schabowski was ending a dull press conference when he announced new travel rules for East Germans. They were meant to start the next day, with paperwork. But a reporter asked when they began. He shuffled his papers and said: immediately. So the news went out, and thousands of people walked to the wall. The guards had no orders. By about half past eleven, one checkpoint simply gave in. Would it have fallen anyway?
+
+TOPICS, in this order:
+U115 The Finns and the Molotov cocktail, 1939. U116 Bhagat Singh and the Assembly bombs thrown at empty benches, 1929. U117 Nazino Island, 1933 (no gruesome detail). U118 The Mary Celeste. U119 Katyn and the fifty-year lie. U120 Rani Velu Nachiyar. U121 Tsar Bomba, the bomb cut to half its power. U122 The Black Hole of Calcutta and its disputed numbers. U123 The Road of Life across Lake Ladoga. U124 The War of Jenkins' Ear. U125 Solzhenitsyn and the hidden manuscripts. U126 Jagat Seth, the banker to empires. U127 The U-2 pilot swapped on a bridge. U128 The Carrington storm of 1859. U129 Lunokhod, the Soviet robot on the Moon that was lost and found by laser. U130 The Bombay docks explosion of 1944. U131 Operation Keelhaul or the forced return of Soviet prisoners after 1945. U132 The Cottingley fairies. U133 The Alma-Ata protests of 1986. U134 Sikkim becomes part of India, 1975 (neutral, both views). U135 The coup of August 1991 and the plotters' shaking hands at the press conference. U136 The carrots and night vision story. U137 The Moscow to Washington hotline that was never a red telephone. U138 Madam Cama and the flag in Stuttgart, 1907.
