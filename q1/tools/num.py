@@ -35,7 +35,9 @@ def conv(words):
                 else: break
                 j+=1
             tot+=cur
-            if big: out.append((pre(words[i])+f"{tot:,}"+suf(words[last]),last-i+1));i=last+1;continue
+            nx=st(words[last+1]).lower() if last+1<N and suf(words[last])=='' else ''
+            yr=big and 2001<=tot<=2030 and nx not in('crore','lakh','rupees','people','miles','shares','years','soldiers','men','dollars','tonnes','kilometres','a')
+            if big: out.append((pre(words[i])+(str(tot) if yr else f"{tot:,}")+suf(words[last]),last-i+1));i=last+1;continue
             if v is not None and i+2<N and st(words[i+1])=='point' and two(st(words[i+2])) is not None: out.append((f"{v}.{two(st(words[i+2]))}"+suf(words[i+2]),3));i+=3;continue
             if v is not None and v>10: out.append((pre(words[i])+str(v)+suf(words[i]),1));i+=1;continue
         lo=w.lower()
