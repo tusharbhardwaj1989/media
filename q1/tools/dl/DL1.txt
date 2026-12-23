@@ -36,11 +36,11 @@
 14|FOUR YEARS LATER|F:Satyam>Tech Mahindra // B:The name disappeared
 15|WHAT THE BUYER TOOK ON|C:THE BAD=Lawsuits, unknown debts, a damaged brand#red ;; @16 C:THE GOOD=A large, working software business#green
 17|THE COMPANY SURVIVED|Q:And the people who ran it?
-@6|The Long Tail|Special court judgment, April 2015; SEBI order, 15 July 2014; SAT order, 12 May 2017
+@6|The Long Tail|Special court judgment, April 2015; SEBI orders, July 2014 and November 2023; SAT order, May 2017
 0|THE COURTS TOOK FAR LONGER|I:clock:100 days to sell the company ;; I:gavel:Six years to a verdict
 2|APRIL 2015: GUILTY|N:0:7:: years:0:for the chairman ;; C:ALSO FOUND GUILTY=Nine others // @3 C:THEN=Appeals followed. He got bail.
 4|SEBI: 14 YEARS OUT OF THE MARKET|N:0:14:: years:0:barred, with four others // C:PAY BACK=Over ₹1,800 crore, plus interest#red
-5|THE TRIBUNAL SENT PART OF IT BACK|T:2014=SEBI bars five people>2017=Tribunal agrees with the findings, sends back the ban and the sum>After=The argument goes on for years
+5|THE TRIBUNAL SENT PART OF IT BACK|T:2014=SEBI bars five people>2017=Tribunal agrees with the findings, sends back the ban and the sum>2023=SEBI's new order: about ₹624 crore
 6|THE RULES CHANGED TOO|I:clock:Auditors must rotate ;; I:lens:A new audit regulator ;; I:people:Shareholders can sue as a group
 8|WOULD THAT CATCH THE NEXT ONE?|B:Perhaps.
 10|WHAT ACTUALLY CAUGHT THIS ONE|C:NOT=The auditors or the regulator#red ;; @12 C:BUT=Shareholders with one simple question#green // @12 B:Why are we buying this, and from whom?
