@@ -35,7 +35,7 @@ Style: S,Anton,92,{ac},{ac},&H00000000,&H90000000,0,0,0,0,100,100,1,0,1,5,4,8,10
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """+''.join(f"Dialogue: 0,{tm(a)},{tm(b)},{s},,0,0,0,,{x}\n" for a,b,s,x in ev)
 def run(o,inp,fc,T,wav,wt):
-    fc.append(f'[{len(inp)//2 if False else inp.count("-i")}:a]atrim=0:{wt},afade=t=out:st={max(0,wt-.06):.2f}:d=.06,aresample=48000,adelay=200|200,apad=whole_dur={T},atrim=0:{T},aformat=channel_layouts=stereo[a]')
+    fc.append(f'[{len(inp)//2 if False else inp.count("-i")}:a]atrim=0:{wt},afade=t=out:st={max(0,wt-.06):.2f}:d=0.06,aresample=48000,adelay=200|200,apad=whole_dur={T},atrim=0:{T},aformat=channel_layouts=stereo[a]')
     subprocess.run(['ffmpeg','-v','error','-y',*inp,'-i',wav,'-filter_complex',';'.join(fc),'-map','[v]','-map','[a]','-r','30','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','pcm_s16le',o],check=True)
 def pic(k,i):
     if k[0]=='U': return f'img/{k}_{i}.jpg'
@@ -46,6 +46,9 @@ def link(o,wk,pk,dd,head=None):
     wav=f'vol/{wk}.wav'; tk,t,dur=uhauto.words(wk,wav); T=round((dur+.6)*F)/F; ev=[]
     if head: ev=[(0,T,'B',head[0]),(0,T,'S',head[1])]
     for a,b,x in chunks(tk,t,dur,46): ev.append((a+.2,max(b,a+.3)+.2,'L',(r'{\pos(960,820)}' if head else '')+x))
+    if dd:
+        ev=[(x,y,'C' if False else z,t.replace('{\\pos(960,820)}',r'{\pos(960,760)\fs76}') if head else r'{\fs84}'+t) if z=='L' else (x,y,z,t) for x,y,z,t in ev]
+        open(o+'.ass','w').write(ass(ev,dd)); run(o+'.mkv',[],[f"color=c=0x141a26:s={W}x{H}:r={F}:d={T},drawgrid=w=80:h=80:t=2:c=white@0.04,format=yuv420p,ass={o}.ass[v]"],T,wav,dur); return T
     open(o+'.ass','w').write(ass(ev,dd)); n=len(pk); d=round(T*F/n); inp=[];fc=[]
     for j,p in enumerate(pk):
         dj=d if j<n-1 else round(T*F)-d*(n-1); inp+=['-i',p]
@@ -59,7 +62,7 @@ def story(o,k,num,dd):
     for a,b,x in chunks(tk,t,end,40): ev.append((a+.2,min(T,max(b,a+.3)+.2),'C',x))
     open(o+'.ass','w').write(ass(ev,dd)); inp=[];fc=[]; tot=round(T*F)
     if dd:
-        inp=['-i',f'/home/claude/ddgen/DD_{k}.mp4']; fc=[f"color=c=0x141a26:s={W}x{H}:r={F}:d={T}[bg];[0:v]crop=900:1013:90:270,scale=960:1080,setsar=1,tpad=stop_mode=clone:stop_duration=3,trim=0:{T},setpts=PTS-STARTPTS[c];[bg][c]overlay=960:0,format=yuv420p,ass={o}.ass[v]"]
+        inp=['-i',f'/home/claude/ddgen/DD_{k}.mp4']; fc=[f"color=c=0x141a26:s={W}x{H}:r={F}:d={T}[bg];[0:v]crop=900:1013:90:270,scale=960:1080,setsar=1,trim=0:{end-.05:.2f},tpad=stop_mode=clone:stop_duration=5,trim=0:{T},setpts=PTS-STARTPTS[c];[bg][c]overlay=960:0,format=yuv420p,ass={o}.ass[v]"]
     else:
         st=[t[i+1] for i,w in enumerate(tk[:-1]) if re.search(r'[.?!]$',w)]; cut=[0]
         for q in(.25,.5,.75):
