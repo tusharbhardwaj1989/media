@@ -1,0 +1,54 @@
+@D60|SEBI block deal circular, 8 Oct 2025
+0|HUNDREDS OF CRORES, UNSEEN|C:SHARES MOVE=Hundreds of crores;;C:MOST TRADERS=Never see the order
+2|IT WAS A BLOCK DEAL|S:BLOCK DEAL
+3|A SEPARATE SHORT WINDOW|C:EXCHANGES=Open short windows for large trades
+4|₹25 CRORE MINIMUM|N:0:25:₹: cr:0;;C:SINCE DEC 2025=Minimum for each order
+5|A BULK DEAL IS DIFFERENT|S:BULK DEAL
+6|MORE THAN 0.5% IN A DAY|N:0:0.5::%:1;;C:WHERE=The normal market;;C:WHO=One client, one day
+7|A PLACE AND A SIZE|C:BLOCK=A place;;C:BULK=A size
+8|FAIR, OR A SIDE DOOR?|B:Fair system, or a private side door?
+@D61|IBC 2016, sections 29A and 240A
+0|A COMPANY GOES BUST|C:IT OWES=Thousands of crores
+1|THE OLD OWNER WANTS IT BACK|C:OLD OWNER OFFERS=Buy it at a discount, debt wiped clean
+2|SECTION 29A SAYS NO|S:SECTION 29A
+3|BAD LOAN FOR A YEAR? NO BID.|C:LOAN CLASSED AS BAD=A year or more;;S:YOU CANNOT BID
+4|THE WAY BACK IN|C:FIRST=Pay the overdue amounts
+5|SMALL BUSINESSES: EXEMPT|C:BAD-LOAN RULE=Many small businesses are exempt;;C:WHY=Often there is no other buyer
+6|IT CAN BLOCK THE ONLY BIDDER|B:Sometimes it blocks the only bidder
+7|FAIR BAN, OR TOO BLUNT?|B:Fair ban, or too blunt?
+@D62|Deal practice: ROFR and ROFO
+0|YOUR PARTNER WANTS TO SELL|P:50:His half is for sale:
+1|SPEAK FIRST, OR LAST?|B:Do you speak first, or last?
+2|ONE WORD DECIDES|S:ONE WORD
+3|RIGHT OF FIRST REFUSAL|C:STEP 1=He finds a buyer;;C:STEP 2=You can match that price
+4|OUTSIDE BUYERS HATE IT|C:OUTSIDE BUYER=Does the work, may still lose
+5|RIGHT OF FIRST OFFER|S:FIRST OFFER
+6|HE COMES TO YOU FIRST|C:STEP 1=He must come to you first;;C:STEP 2=Others only on better terms
+7|FIRST WORD, OR LAST?|B:The first word, or the last?
+@D63|Deal practice: long-stop date
+0|BOTH SIDES HAVE SIGNED|S:SIGNED;;C:PRESS RELEASE=Out
+2|ONE DATE CAN END IT|B:One date can end it all
+3|THE LONG-STOP DATE|S:LONG-STOP DATE
+4|WHY DEALS TAKE TIME|C:APPROVAL 1=Regulators;;C:APPROVAL 2=Lenders;;C:APPROVAL 3=Shareholders
+5|NOBODY WAITS FOR EVER|C:THE CONTRACT=Sets a deadline
+7|MISSED IT? TWO DOORS.|C:DOOR 1=Walk away;;C:DOOR 2=Both agree to extend
+8|DISCIPLINE, OR AN EASY OUT?|B:Useful discipline, or an easy way out?
+@D64|NCLAT, 14 Nov 2018; Supreme Court, 19 Nov 2018
+0|THE LENDERS PICKED A WINNER|S:WINNER PICKED
+1|THEN THE WINNER LOST|B:A rival raised its bid
+2|BINANI CEMENT, INSOLVENT|C:TOP BIDDER=Dalmia's group
+3|ULTRATECH COMES BACK|V:UltraTech=7950=Nearly ₹8,000 cr,,Dalmia=6932=About ₹1,000 cr less
+4|THE LENDERS SWITCH|C:AT FIRST=They stayed with Dalmia;;C:THEN=They chose UltraTech
+5|THE TRIBUNAL BACKS ULTRATECH|C:BEST VALUE=For the lenders;;C:FAIRNESS=For the bidders
+6|FIVE DAYS LATER: AGREED|S:SUPREME COURT AGREES
+7|BEST PRICE, OR BROKEN RULES?|B:Best price, or broken rules?
+@D65|Singapore Court of Appeal, 2013; GMR filing, 27 Oct 2016
+0|AN INDIAN FIRM RAN THIS AIRPORT|C:MALDIVES=The main airport;;C:RUN BY=GMR, from India
+1|LEAVE WITHIN DAYS|S:LEAVE WITHIN DAYS
+2|A 25-YEAR CONTRACT|N:0:25:: years:0;;C:WON IN=2010
+3|A NEW GOVERNMENT CANCELS IT|C:NEW GOVERNMENT=Calls the deal invalid
+4|GMR GOES TO COURT|C:SINGAPORE=Stop the takeover?
+5|REFUSED ON APPEAL|C:THE REASON=Money could make up for it
+6|A TRIBUNAL: IT WAS WRONG|S:CANCELLATION WRONG
+7|2016: ABOUT $270 MILLION|N:0:270:$: mn:0;;C:AWARDED TO=GMR
+8|WIN, OR A LOST AIRPORT?|B:Did GMR win, or lose an airport?
