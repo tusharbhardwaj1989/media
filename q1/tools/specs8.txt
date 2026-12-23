@@ -1,0 +1,115 @@
+@D94|Tata Steel exchange filing, 18 May 2018
+0|₹56,000 CRORE OWED|N:0:56000:₹: cr:0;;C:TEN MONTHS LATER=A new owner
+1|A NEW INSOLVENCY LAW|C:BHUSHAN STEEL=One of the first big cases
+2|THE OLD WAY WAS SLOW|S:MANY YEARS
+3|NOW THERE WAS A DEADLINE|C:DAY ONE=The owners lose control
+4|LENDERS CHOSE TATA STEEL|C:BUYERS=Send bids;;C:LENDERS=Choose Tata Steel
+5|MAY 2018: APPROVED|S:APPROVED
+6|₹35,200 CRORE FOR 73%|N:0:35200:₹: cr:0;;P:73:Tata Steel: about 73%:
+7|A LITTLE OVER ₹60 IN ₹100|V:Owed=100=₹100,,Got back=62=Over ₹60
+8|GOOD RESULT, OR BIG LOSS?|B:Good result, or a big loss?
+@D95|Deal practice: indemnity clause
+0|A HIDDEN BILL|N:0:2:₹: lakh:0;;C:YOU FIND=A hidden bill
+1|"READ THE CONTRACT"|C:SELLER SAYS=Read the contract
+3|HE PAYS NOTHING|S:PAYS ₹0
+4|WHY?|B:Why?
+5|THE BASKET|S:BASKET
+6|LOSSES MUST CROSS A LINE|V:Agreed amount=100=The line,,Your losses=30=Too small
+7|NO FIGHTS OVER SMALL THINGS|C:SMALL LOSSES=Not worth a fight
+8|THE CAP|S:CAP
+9|THE MOST HE WILL PAY|V:The problem=100=Very big,,The seller pays=60=Up to the cap
+10|IN BETWEEN, HE PAYS|C:BELOW THE BASKET=Nothing;;C:IN BETWEEN=He pays;;C:ABOVE THE CAP=Nothing more
+11|UNLESS HE LIED|S:LIED? NO CAP
+12|FAIR, OR A SHIELD?|B:Fair deal for both, or a shield for sellers?
+@D96|Future Retail voting results, 22 Apr 2022
+0|86% SAID YES. IT DIED.|P:86:Shareholders: nearly 86% yes:
+1|HOW?|B:How?
+2|2020: SOLD TO RELIANCE|N:0:24713:₹: cr:0;;C:FUTURE GROUP=Agrees to sell its shops
+3|AMAZON WENT TO COURT|C:AMAZON=Goes to court;;C:THE FIGHT=Almost two years
+4|THE SHOPS LOST MONEY|S:LOSING MONEY
+5|APRIL 2022: THE VOTE|S:THE VOTE
+6|THREE GROUPS HAD TO AGREE|C:GROUP 1=Shareholders;;C:GROUP 2=Lenders without security;;C:GROUP 3=Lenders with security
+7|75% NEEDED|P:75:Needed: 75% yes:
+8|69% VOTED NO|P:69:Secured lenders: about 69% no:
+9|RELIANCE CALLED IT OFF|S:CALLED OFF
+10|CAREFUL, OR A MISS?|B:Careful banks, or a missed chance?
+@D97|FEMA (Non-debt Instruments) Rules, 2019
+0|₹50 CRORE, NO ORDINARY SHARES|N:0:50:₹: cr:0;;C:THE INVESTOR=Does not take ordinary shares
+1|WHY NOT?|B:Why not?
+2|OWNERS GET PAID LAST|C:SOLD CHEAPLY?=Ordinary owners are paid last
+3|CCPS|S:CCPS;;C:FULL NAME=Compulsorily convertible preference shares
+4|FIRST IN THE QUEUE|C:TODAY=First in the queue;;C:ONE DAY=Become ordinary shares
+5|WHY MUST THEY?|B:Why must they?
+6|THE FOREIGN MONEY RULES|S:FEMA RULES
+7|MUST CONVERT = EQUITY|C:MUST CONVERT=Counts as equity
+8|CAN BE REPAID = A LOAN|C:CAN BE REPAID=Counts as a loan;;C:RULES=Much tighter
+9|THE FORMULA IS FIXED EARLY|C:HOW IT CONVERTS=Fixed at the start
+10|SMART, OR TOO MUCH POWER?|B:Smart protection, or too much power?
+@D98|L&T letter of offer, June 2019; filing, 2 Jul 2019
+0|THEY SAID NO, AND LOST|S:HOSTILE TAKEOVER
+1|2019: L&T WANTS MINDTREE|C:BUYER=Larsen & Toubro;;C:TARGET=Mindtree
+2|THE FOUNDERS SAID NO|S:NOT FOR SALE
+3|ONLY ABOUT 13%|P:13:Founders: about 13%:
+4|THE BIGGEST HOLDER WAS READY|P:20:Largest outside investor: about 20%:
+5|₹980 A SHARE|N:0:980:₹::0;;C:PRICE=Per share
+6|THEN AN OPEN OFFER|C:STEP 1=Buys his shares;;C:STEP 2=Buys in the market;;C:STEP 3=Open offer to the public
+7|EARLY JULY: 60%|P:60:L&T: 60%:
+8|THE FOUNDERS LEFT|S:FOUNDERS OUT
+9|FAIR, OR UNFAIR?|B:Fair market, or an unfair fight?
+@D99|Deal practice: a sale process
+0|FOR SALE. NO NAME.|S:NAME HIDDEN
+1|WHY HIDE IT?|B:Why hide it?
+2|IF THE NEWS GETS OUT|C:STAFF=May leave;;C:CUSTOMERS=May worry
+3|1. THE TEASER|S:TEASER
+4|WHAT IT SAYS|C:IT GIVES=Size, sector, region;;C:THE NAME=Only a code name
+5|2. THE NDA|S:NDA;;C:A PROMISE=Keep everything secret
+6|3. THE INFORMATION MEMORANDUM|S:IM
+7|THE FULL BOOK|C:INSIDE=The business;;C:INSIDE=The numbers;;C:INSIDE=The plan
+8|A RIVAL COULD BE READING|C:A BUYER=Could also be a rival
+9|SECRETS COME LAST|S:SECRETS LAST
+10|SENSIBLE, OR TOO HIDDEN?|B:Sensible secrecy, or too much hiding?
+@D100|Electricity (Change in Law) Rules, Oct 2021
+0|25 YEARS, ONE PRICE|N:0:25:: years:0;;C:THE PRICE=Fixed
+1|THEN A NEW TAX|S:NEW TAX
+2|WHO PAYS?|B:So who pays for it?
+3|CHANGE IN LAW|C:ONE CLAUSE=Change in law
+4|NOBODY KNEW AT THE BID|C:AT THE BID=Nobody knew about the tax
+5|THE PRICE CAN GO UP|V:Old price=75=As fixed,,New price=95=Plus the tax
+6|YEARS OF WAITING|C:EACH CASE=Goes to a regulator;;C:THE PLANT=Waits for its money
+7|2021: FASTER RULES|S:FASTER FROM 2021
+8|WHO PAYS IN THE END|C:FIRST=The electricity company;;C:LATER=Its customers
+9|FAIR, OR UNFAIR TO YOU?|B:Fair to the plant, or unfair to you?
+@D101|Tata Tea announcement, Feb 2000; annual report 2002-03
+0|SMALL BUYS BIG|V:Tata Tea=40=Smaller,,Tetley=100=Much bigger
+1|THE YEAR 2000|C:TATA TEA WANTED=Tetley, a famous brand
+2|£271 MILLION|N:0:271:£: mn:0
+3|A NEW BRITISH COMPANY|C:STEP 1=Set up a new company
+4|PART CASH, REST BORROWED|C:TATA=Puts in part;;C:NEW COMPANY=Borrows the rest
+5|TETLEY PAYS THE LOANS|C:LOANS PAID FROM=Tetley's own cash
+6|THE DAMAGE STOPS THERE|S:PARENT PROTECTED
+7|THREE YEARS LATER: CHEAPER LOANS|V:Old interest=100=10.2%,,New interest=66=6.7%
+8|BOLD, OR RISKY?|B:Bold move, or a big risk?
+@D102|SEBI insider trading rules; circular, 21 Apr 2025
+0|THE ORDER DOES NOT GO THROUGH|S:ORDER BLOCKED
+1|NO RULE BROKEN|C:THE MANAGER=Has not broken any rule
+2|SO WHAT HAPPENED?|B:So what happened?
+3|THE WINDOW IS CLOSED|S:WINDOW CLOSED
+4|SOME PEOPLE KNOW EARLY|C:INSIDE THE COMPANY=Some already know the results
+5|UNTIL 48 HOURS AFTER RESULTS|C:CLOSES=End of the quarter;;C:OPENS=48 hours after results
+6|IT USED TO BE TRUST|C:BEFORE=It depended on honesty
+7|NOW THE PAN IS BLOCKED|S:PAN BLOCKED
+8|RELATIVES TOO|C:ALSO COVERED=Immediate relatives
+9|HIS WIFE IS BLOCKED AS WELL|S:NORMALLY BLOCKED TOO
+10|GOOD, OR TOO STRICT?|B:Good protection, or too strict?
+@D103|SEBI (ICDR) Regulations, 2018, as amended 2026
+0|YOU CAN SELL ON DAY ONE|C:YOU=Can sell on day one
+1|THE FOUNDER CANNOT|S:LOCKED IN
+2|WHY NOT?|B:Why not?
+3|IF EVERYONE SOLD AT ONCE|C:NEW BUYERS=Left holding the loss
+4|SO SEBI MAKES THEM WAIT|S:WAIT
+5|A FIFTH LOCKED: 18 MONTHS|P:20:Promoters: 20% locked:;;C:HOW LONG=Usually 18 months
+6|PROJECT MONEY? 3 YEARS|N:0:3:: years:0
+7|EARLY INVESTORS: 6 MONTHS|N:0:6:: months:0
+8|ANCHORS: 30 AND 90 DAYS|C:FIRST HALF=After 30 days;;C:THE REST=After 90 days
+9|SOME DAYS, MANY MORE SHARES|S:UNLOCK DAY
+10|GOOD, OR JUST A DELAY?|B:Good protection, or only a delay?
