@@ -1,0 +1,188 @@
+@D104|NHAI toll concession agreement, escrow clause
+0|THE OWNER CANNOT TOUCH IT|C:TOLL CASH=Collected every day;;C:THE OWNER=Cannot touch it
+1|WHY NOT?|B:Why not?
+2|ONE ACCOUNT, FIXED ORDER|C:STEP 1=Into a special account;;C:STEP 2=Out in a fixed order
+3|LENDERS CALL IT A WATERFALL|B:The cash waterfall
+4|TAXES FIRST|C:1=Taxes
+5|THEN RUNNING THE ROAD|C:1=Taxes;;C:2=Running the road
+6|THEN FEES AND LOANS|C:3=Government fees;;C:4=Loan payments
+7|SOME KEPT FOR BAD MONTHS|C:5=Reserve for bad months
+8|THE OWNER IS LAST|S:OWNER: LAST
+9|IT MAY NEVER REACH HIM|V:Good year=100=Reaches the owner,,Weak year=55=Stops at the loans
+10|A REASON TO RUN IT WELL|C:THE OWNER=Runs the road well
+11|GOOD, OR TOO STRICT?|B:Good discipline, or too strict?
+@D105|Indian Contract Act, 1872, s. 124; deal practice
+0|A TAX PROBLEM, BOUGHT ANYWAY|C:FOUND BEFORE SIGNING=A tax problem
+1|WHY?|B:Why?
+2|ONE EXTRA PROMISE|S:ONE EXTRA PROMISE
+3|THE GENERAL PROMISE|C:THE SELLER SAYS=All is well
+4|YOU KNEW? HARDER TO CLAIM|C:IF THE BUYER KNEW=A later claim can be hard
+5|SO THEY NAME IT|C:IN THE CONTRACT=This one problem, by name;;C:IF IT GOES WRONG=The seller pays
+6|A SPECIFIC INDEMNITY|B:Specific indemnity
+7|ONLY AS GOOD AS THE SELLER|C:A PROMISE=Needs someone able to pay
+8|SO HOLD SOME MONEY BACK|V:Paid now=85=Most of the price,,Held back=15=Until it is clear
+9|SMART, OR A WARNING?|B:Smart protection, or a sign to walk away?
+@D106|ITC filing on cost split, 27 Jan 2025
+0|FREE SHARES|C:YOU PAY=Nothing
+1|NOT FREE FOR TAX|S:NOT FREE FOR TAX
+2|TAKE ITC|B:Take ITC
+3|1 NEW SHARE FOR EVERY 10|C:YOU HAD=10 ITC shares;;C:YOU GOT=1 ITC Hotels share
+4|THE OLD COST IS SPLIT|B:One old cost, now in two parts
+5|86.49% AND 13.51%|V:ITC=86.49=86.49%,,ITC Hotels=13.51=13.51%
+6|SAY YOU PAID ₹1,000|N:0:1000:₹::0
+7|₹865 AND ₹135|C:ITC COST=About ₹865;;C:ITC HOTELS COST=About ₹135
+8|YOU NEED BOTH TO SELL|C:WHEN YOU SELL=You need both numbers
+9|SENSIBLE, OR TOO COMPLICATED?|B:Sensible, or needlessly complicated?
+@D107|Competition Act, 2002, ss. 6(2A), 43A
+0|SIGNED. OWNS NOTHING YET|C:SIGNED=Yes;;C:SHARES OWNED=0
+1|WHAT IS HE WAITING FOR?|B:What is he waiting for?
+2|A LIST|S:A LIST
+3|TWO DATES|C:DATE 1=Signing;;C:DATE 2=Closing
+4|WHAT MUST HAPPEN FIRST|B:Conditions precedent
+5|THE REGULATOR|C:MAY BE NEEDED=Competition approval
+6|THE LENDER|C:MAY BE NEEDED=A lender's consent
+7|THE LICENCE|C:MAY BE NEEDED=A renewed licence
+8|NO TAKING CHARGE EARLY|S:TOO EARLY
+9|OR PAY A FINE|C:NOT WAITING FOR APPROVAL=Can mean a fine
+10|THEN THE MONEY MOVES|C:LIST=Done;;C:MONEY=Moves
+11|CAREFUL, OR JUST WAITING?|B:Careful planning, or months of waiting?
+@D108|SEBI takeover rules, 1997 and 2011
+0|SAME SHARE, TWO PRICES|C:SELLER 1=Takes the price;;C:SELLER 2=Wants more
+1|WHY?|B:Why?
+2|HE IS SELLING CONTROL|S:CONTROL
+3|A BIG BLOCK PICKS THE BOARD|C:BIG BLOCK=Chooses the board
+4|A FEW SHARES DO NOT|C:A FEW SHARES=No say
+5|SO BUYERS PAY EXTRA|V:Share=75=Normal price,,Share with control=100=Normal price + extra
+6|THE CONTROL PREMIUM|B:The control premium
+7|FAIR TO SMALL OWNERS?|B:Is it fair to small owners?
+8|OLD RULES: UP TO 25% EXTRA|C:SELLER=Up to 25% extra as a fee;;C:PUBLIC=Left out
+9|THE RULES CHANGED|S:RULES CHANGED
+10|SINCE 2011 IT COUNTS|C:SINCE 2011=That money counts for everyone's price
+11|FAIR, OR COSTLIER?|B:Fair to all, or a costlier takeover?
+@D109|General deal practice
+0|"NO COURT CASES"|C:THE SELLER PROMISED=No court cases
+1|THERE WERE THREE|N:0:3:: cases:0
+2|HOW?|B:How?
+3|A LETTER|S:ONE LETTER
+4|A LONG LIST OF PROMISES|C:THE SELLER PROMISES=A long list
+5|NO COMPANY IS PERFECT|B:But no company is perfect
+6|THE DISCLOSURE LETTER|C:HANDED OVER ON SIGNING=The disclosure letter
+7|EVERYTHING THAT DOES NOT MATCH|C:IT LISTS=What does not match the promises
+8|SO YOU HAVE BEEN TOLD|S:YOU WERE TOLD
+9|USUALLY NO CLAIM|C:IN THE LETTER=Usually no claim
+10|HIDDEN OR VAGUE? MAYBE|C:HIDDEN OR VAGUE=He may still have a case
+11|HONEST, OR CLEVER?|B:Honest warning, or a clever way out?
+@D110|Companies Act, 2013, s. 236; NCLAT, 9 Jul 2019
+0|A LETTER OFFERS TO BUY YOU OUT|C:A LETTER SAYS=We want to buy your shares
+1|YOU NEVER ASKED TO SELL|S:NOT FOR SALE
+2|CAN THEY MAKE YOU?|B:Can they make you sell?
+3|NOT THAT SIMPLE|B:It is not that simple
+4|WHEN ONE OWNER HAS 90%|P:90:One owner has 90%:
+5|A VALUER SETS THE PRICE|C:THE PRICE=Set by a registered valuer
+6|THE STEPS ARE STRICT|S:STRICT STEPS
+7|2019: STOPPED|C:2019=Appeal tribunal stopped one;;C:WHY=Steps not followed
+8|SOME PROTECTION FOR YOU|C:BIG OWNER=Wants a clean company;;C:SMALL OWNER=Has some protection
+9|TIDY, OR FORCED?|B:Tidy ending, or a forced goodbye?
+@D111|NHAI substitution agreement (toll concession)
+0|THE COMPANY STOPS PAYING|C:HIGHWAY=Built with loans;;C:PAYMENTS=Stopped
+1|YOU CANNOT TAKE AWAY A ROAD|S:CANNOT TAKE IT
+2|SO WHAT CAN IT DO?|B:So what can the bank do?
+3|CHANGE THE OWNER|S:NEW OWNER
+4|THREE SIDES SIGN|C:SIGNED BY=The government;;C:AND=The company and the lenders
+5|LENDERS BRING IN A NEW ONE|C:OUT=The old company;;C:IN=A new one
+6|THE ROAD STAYS OPEN|C:THE ROAD=Stays open;;C:THE CONTRACT=Goes on
+7|IT TAKES TIME|C:THE GOVERNMENT=Has to agree
+8|FIRST, FIX THE OLD ONE|C:LENDERS PREFER=Fixing the old company
+9|SAFETY NET, OR EMPTY THREAT?|B:Safety net, or a threat nobody uses?
+@D112|European Commission, 18 May 2017; Facebook filings, 2014
+0|$19 BILLION FOR $10 MILLION OF SALES|V:Price=100=$19 billion,,Yearly sales=1=About $10 million
+1|2014: WHATSAPP|C:2014=Facebook buys WhatsApp
+2|EUROPE HAD TO APPROVE|C:NEEDED=Europe's approval
+3|"WE CANNOT RELIABLY MATCH THEM"|C:FACEBOOK SAID=Cannot reliably match accounts
+4|SO EUROPE SAID YES|S:APPROVED
+5|THEN IT LINKED PHONE NUMBERS|C:2016=Phone numbers linked
+6|THE ANSWER WAS MISLEADING|S:MISLEADING
+7|€110 MILLION FINE|N:0:110:€: mn:0
+8|THE DEAL STAYED|C:THE DEAL=Not cancelled
+9|PUNISHMENT, OR SMALL CHANGE?|B:Real punishment, or small change?
+@D113|Zomato exchange filing, 24 Jun 2022
+0|OVER ₹4,000 CRORE, NO CASH|C:PRICE=Over ₹4,000 crore;;C:CASH PAID=None
+1|HOW?|B:How?
+2|IT PRINTED NEW SHARES|S:NEW SHARES
+3|JUNE 2022: BLINKIT|C:JUNE 2022=Agrees to buy Blinkit
+4|ABOUT ₹4,450 CRORE|N:0:4447:₹: cr:0
+5|OVER 60 CRORE NEW SHARES|N:0:62.85:: cr shares:2
+6|EVERY OLD SLICE GETS SMALLER|V:Your slice before=100=Bigger,,Your slice after=93=Slightly smaller
+7|SO WHO REALLY PAID?|C:WHO PAID=Zomato's own shareholders
+8|FOR A LOSS-MAKING BUSINESS|C:BLINKIT THEN=Losing money
+9|BRAVE, OR EXPENSIVE?|B:Brave move, or an expensive one?
+@D114|UltraTech filings, 28 Jul and 24 Dec 2024
+0|ALMOST 23% OF A RIVAL|P:22.77:Bought: 22.77%:
+1|WHY NO OPEN OFFER?|B:Why?
+2|IT STOPPED BELOW 25%|C:THE LINE=25%;;C:BOUGHT=22.77%
+3|JUNE 2024: INDIA CEMENTS|C:JUNE 2024=India Cements stake
+4|A MONTH LATER: 32.72% MORE|N:0:32.72::%:2;;C:PRICE=₹390 a share
+5|FAR PAST THE LINE|S:PAST 25%
+6|OPEN OFFER: UP TO 26%|C:THE PUBLIC=Can sell too;;C:UP TO=26%
+7|DECEMBER 2024: IN CONTROL|S:IN CONTROL
+8|CLEVER, OR GOOD TIMING?|B:Clever steps, or just good timing?
+@D115|CCI Case No. 29/2022, 13 Sep 2022
+0|MERGED WITHOUT THE REGULATOR|C:PVR + INOX=Merged;;C:CCI APPROVAL=Not needed
+1|HOW?|B:How?
+2|ONE BAD YEAR|S:ONE BAD YEAR
+3|SMALL TARGETS CAN SKIP IT|C:THE RULE=Small enough? No approval
+4|THE TEST: LAST YEAR'S SALES|C:THE TEST=Sales, last audited year
+5|CINEMAS WERE SHUT|S:CINEMAS SHUT
+6|SALES FELL FAR BELOW THE LIMIT|C:THE LIMIT=₹1,000 crore;;C:INOX THAT YEAR=Far below
+7|A CONSUMER GROUP COMPLAINED|C:COMPLAINT=Bad for film-goers
+8|"IT HAS NOT HAPPENED YET"|C:THE REGULATOR=Cannot punish what has not happened
+9|2023: DONE|S:MERGED 2023
+10|FAIR, OR A GAP?|B:Fair use of the rule, or a gap in it?
+@D116|Reliance media releases, Apr to Jul 2020
+0|OVER ₹1.5 LAKH CRORE IN A LOCKDOWN|N:0:1.52:₹: lakh cr:2
+1|2020: JIO PLATFORMS|C:2020=Jio Platforms, owned by Reliance
+2|FACEBOOK CAME FIRST|C:APRIL=Facebook
+3|₹43,574 CRORE FOR 9.99%|C:PAID=₹43,574 crore;;C:GOT=9.99%
+4|ANOTHER NAME ALMOST EVERY WEEK|N:0:13:: investors:0
+5|GOOGLE CAME LAST|C:JULY=Google
+6|A THIRD SOLD|P:33:Investors: about 33%:
+7|RELIANCE KEPT CONTROL|P:67:Reliance: about 67%:
+8|AND CUT ITS DEBT|C:THE MONEY=Helped to cut debt
+9|TIMING, OR A GREAT SALESMAN?|B:Perfect timing, or a great salesman?
+@D117|Insolvency and Bankruptcy Code, s. 14
+0|NOBODY CAN COLLECT|C:OWED TO=Hundreds of people;;C:CAN COLLECT TODAY=Nobody
+1|WHY?|B:Why?
+2|THE CASE IS ACCEPTED|C:THE TRIBUNAL=Accepts the insolvency case
+3|A MORATORIUM|S:EVERYONE STOPS
+4|BANKS CANNOT TAKE THE FACTORY|C:BANKS=Cannot take the factory
+5|OLD CASES STOP|C:OLD COURT CASES=Stopped
+6|NO NEW CASES|C:NEW CASES=Not allowed
+7|THE IDEA IS SIMPLE|B:The idea is simple
+8|OR NOTHING IS LEFT TO SAVE|C:IF ALL GRAB=Nothing left to save
+9|NOT EVERYONE IS PROTECTED|S:NOT EVERYONE
+10|A PERSONAL GUARANTEE|C:OWNER'S GUARANTEE=The bank can still claim
+11|COMPANY YES, OWNER MAYBE NOT|C:THE COMPANY=Can breathe;;C:ITS OWNER=May not
+12|BREATHING SPACE, OR A FREE PASS?|B:Breathing space, or a free pass?
+@D118|Supreme Court, Ravi Development, 2009
+0|YOUR OFFER, SHOWN TO RIVALS|C:YOU=Make an offer;;C:YOUR RIVALS=Get to see it
+1|SOUNDS UNFAIR|S:UNFAIR?
+2|WHY WOULD YOU AGREE?|B:So why would you agree?
+3|YOU MAY GET THE LAST WORD|S:LAST WORD
+4|A SWISS CHALLENGE|B:The Swiss challenge
+5|FIRST OFFER = STARTING PRICE|N:0:100:₹: cr:0;;C:EXAMPLE=The starting price
+6|OTHERS TRY TO BEAT IT|V:First offer=90=₹100 cr,,A rival=100=₹110 cr
+7|MATCH IT AND WIN|C:FIRST BUYER=Can usually match and win
+8|BOTH SIDES GAIN|C:SELLER=Gets a contest;;C:FIRST BUYER=Gets a reward
+9|SOME RIVALS STAY AWAY|C:SOME RIVALS=Stay away
+10|FAIR, OR FIXED?|B:Fair contest, or a fixed one?
+@D119|General loan practice
+0|PAID ON TIME. STILL IN DEFAULT|C:INSTALMENTS=All paid;;C:THE BANK SAYS=Default
+1|HOW?|B:How?
+2|MORE THAN ONE PROMISE|S:MORE THAN ONE PROMISE
+3|STAY HEALTHY|C:ALSO PROMISED=To stay healthy
+4|DEBT AND PROFIT TESTS|C:DEBT=Not above a set level;;C:PROFIT=Must cover the interest
+5|THESE ARE COVENANTS|B:Covenants
+6|BREAK ONE, AND...|C:THE BANK CAN=Ask for more, or charge more;;C:OR=Ask for the whole loan back
+7|MOST BANKS DO NOT WANT THAT|B:Most banks do not want that
+8|SO: A WAIVER, FOR A PRICE|S:WAIVER, FOR A PRICE
+9|WARNING, OR A TRAP?|B:Early warning, or a trap in the small print?
