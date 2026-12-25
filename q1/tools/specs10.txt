@@ -1,0 +1,188 @@
+@D120|ONGC and HPCL exchange filings, Jan 2018
+0|SOLD TO ANOTHER STATE COMPANY|C:PRICE=Almost ₹37,000 crore;;C:BUYER=Another government company
+1|JANUARY 2018|C:WHEN=January 2018
+2|HPCL SELLS PETROL|C:HPCL=Sells petrol and diesel
+3|ONGC FINDS OIL|C:ONGC=Finds oil
+4|THE GOVERNMENT GETS THE MONEY|N:0:36915:₹: cr:0
+5|ONGC BORROWS TO PAY|C:ONGC=Borrows to pay
+6|NO OPEN OFFER|S:NO OPEN OFFER
+7|SMART, OR POCKET TO POCKET?|B:Smart planning, or one pocket to the other?
+@D121|SEBI Takeover Regulations, 2011, reg. 26
+0|MAKE YOUR SHARES CHEAP, FOR OTHERS|C:EVERYONE ELSE=Cheap new shares;;C:THE BUYER=Gets none
+1|THE POISON PILL|B:The poison pill
+2|BUY TOO MUCH, TRIGGER IT|S:TRIGGERED
+3|HIS SLICE SHRINKS|V:His slice before=100=Bigger,,His slice after=50=Much smaller
+4|RARE IN INDIA|S:RARE IN INDIA
+5|WHY?|B:Why?
+6|OWNERS MUST VOTE FIRST|C:AFTER AN OPEN OFFER=New shares need a vote
+7|SO FIND A FRIENDLY BUYER|C:INSTEAD=Often a friendly buyer
+8|FAIR, OR NO PROTECTION?|B:Fair fight, or no protection at all?
+@D122|HUL filings, Dec 2018 and Apr 2020; GSK, 7 May 2020
+0|HORLICKS, WITHOUT CASH|C:BOUGHT=Horlicks;;C:CASH PAID=None
+1|DECEMBER 2018|C:DECEMBER 2018=Merger agreed
+2|4.39 SHARES FOR EACH ONE|N:0:4.39:: shares:2
+3|GSK BECOMES AN OWNER|C:GSK=Now owns part of HUL
+4|BUT IT DID NOT WANT TO STAY|B:Soap and tea? Not for GSK
+5|SOLD FOR OVER ₹25,000 CRORE|N:0:25480:₹: cr:0
+6|NEAT, OR THE LONG WAY?|B:Neat way to sell, or the long way round?
+@D123|Competition Act, 2002; deal practice
+0|TWO RIVALS, SECRET PRICES|C:RIVAL 1=Wants to see prices;;C:RIVAL 2=Wants to see prices
+1|SHARING MAY BREAK THE LAW|S:MAY BE ILLEGAL
+2|SO WHAT DO THEY DO?|B:So what do they do?
+3|A CLEAN TEAM|S:CLEAN TEAM
+4|OUTSIDERS, NOT PRICE SETTERS|C:WHO=Often outside lawyers and consultants
+5|SECRETS IN, RESULTS OUT|C:THEY SEE=The secret numbers;;C:THEY REPORT=Only the results
+6|WHAT THE BOSSES LEARN|C:THEY LEARN=If the deal makes sense;;C:THEY DO NOT=See customer prices
+7|NO SECRET CROSSES OVER|C:DEAL FAILS?=No secret has crossed over
+8|SOLUTION, OR JUST TRUST?|B:Good solution, or trust with extra steps?
+@D124|Axis Bank filings, 30 Mar 2022 and 1 Mar 2023
+0|₹11,603 CRORE FOR CUSTOMERS|N:0:11603:₹: cr:0
+1|MARCH 2022: CITI TO AXIS|C:SELLER=Citibank;;C:BUYER=Axis Bank
+2|CARDS, LOANS, WEALTH|C:BOUGHT=Cards, loans and wealthy clients
+3|ABOUT 30 LAKH CUSTOMERS|N:0:30:: lakh:0
+4|A CUSTOMER IS NOT A MACHINE|B:A customer is not a machine
+5|HE CAN LEAVE|S:HE CAN LEAVE
+6|A BET THAT PEOPLE STAY|C:THE PRICE=Partly a bet that people stay
+7|TWO SYSTEMS, SIDE BY SIDE|C:CLOSED=March 2023;;C:SYSTEMS JOINED=July 2024
+8|SHORTCUT, OR A LIST OF NAMES?|B:Smart shortcut, or an expensive list of names?
+@D125|General deal practice
+0|THE SELLER CHECKS HIMSELF|C:THE SELLER=Hires experts to check his own company
+1|WHY DO THAT?|B:Why would he do that?
+2|BUYERS WILL LOOK ANYWAY|C:BUYERS=Will look anyway
+3|AND CUT THE PRICE|V:Price he wants=100=Full price,,After a surprise=80=Cut
+4|SO HE GOES FIRST|C:STEP 1=Pay for his own report;;C:STEP 2=Start the sale
+5|VENDOR DUE DILIGENCE|B:Vendor due diligence
+6|FIX SMALL, EXPLAIN BIG|C:SMALL PROBLEMS=Fix;;C:BIG ONES=Explain
+7|FIVE BUYERS, ONE REPORT|C:FIVE BUYERS=Read one report
+8|BUT THE SELLER PAID|S:SELLER PAID
+9|SO BUYERS STILL CHECK|C:CAREFUL BUYERS=Do their own checks
+10|HONEST, OR ADVERTISING?|B:Honest preparation, or good advertising?
+@D126|Supreme Court, BALCO Employees' Union, 10 Dec 2001
+0|67 DAYS ON STRIKE|N:0:67:: days:0
+1|BALCO: ALUMINIUM|C:THE COMPANY=BALCO, makes aluminium
+2|51% FOR ₹551.5 CRORE|P:51:Sold to Sterlite: 51%:;;C:PRICE=About ₹550 crore
+3|WORKERS AND STATE OBJECT|C:WORKERS=Afraid for their jobs;;C:STATE=Price too low
+4|TO THE SUPREME COURT|S:SUPREME COURT
+5|"A POLICY CHOICE"|C:THE COURT SAID=Selling is a policy choice
+6|THE SALE STOOD|S:SALE STANDS
+7|RIGHT, OR TOO EASY?|B:Right call, or too easy on the government?
+@D127|General deal practice
+0|KEEP A PART OF IT|C:THE BUYER SAYS=Keep a part
+1|WHY NOT TAKE EVERYTHING?|B:Why not take everything?
+2|SO HE STILL CARES|C:THE BUYER WANTS=Him to care
+3|ALL THE MONEY, NO REASON TO WORK|C:PAID IN FULL=May stop working hard
+4|SELL 80%, KEEP 20%|V:Sold=80=80%,,Kept=20=20%
+5|IT IS CALLED A ROLLOVER|B:The rollover
+6|THE SMALL PART CAN GROW|C:IF IT GROWS=The 20% may be worth more
+7|NOW A SMALL OWNER|C:BEFORE=In control;;C:NOW=A small owner
+8|READ YOUR RIGHTS|S:READ YOUR RIGHTS
+9|CHANCE, OR HANDCUFFS?|B:A second chance, or golden handcuffs?
+@D128|RBI and Govt of India scheme, 25 Nov 2020
+0|WORTH NOTHING IN DAYS|N:100:0:₹::0
+1|NOVEMBER 2020|C:NOVEMBER 2020=Lakshmi Vilas Bank in trouble
+2|WITHDRAWALS STOPPED|C:THE RESERVE BANK=Limits withdrawals;;C:THEN=A rescue plan
+3|JOIN DBS|C:JOINS=DBS Bank India
+4|₹2,500 CRORE PUT IN|N:0:2500:₹: cr:0
+5|DEPOSITORS GET THEIR MONEY|S:DEPOSITS SAFE
+6|OWNERS GET NOTHING|C:THE SHARES=Cancelled;;C:OWNERS GOT=₹0
+7|THEY WENT TO COURT|C:SHAREHOLDERS=Went to court
+8|OWNERS LOSE FIRST|C:THE OLD RULE=Owners take the loss first
+9|HARSH, OR CORRECT?|B:Harsh, or exactly how it should work?
+@D129|General loan practice
+0|A HUGE LOAN FOR A FEW MONTHS|C:BORROW=A huge amount;;C:PAY BACK=Within months
+1|WHY?|B:Why?
+2|THE SELLER WANTS IT NOW|C:THE SELLER=Wants his money now;;C:THE PROPER LOAN=Not ready
+3|A BRIDGE LOAN|S:BRIDGE LOAN
+4|IT COVERS THE GAP|C:TODAY=Buy;;C:LATER=Long-term money
+5|A BRIDGE IS SHORT|B:A bridge is meant to be short
+6|THE INTEREST GOES UP|V:Month 1=50=Lower interest,,Month 12=100=Higher interest
+7|STUCK IN THE MIDDLE|S:STUCK
+8|USEFUL, OR DANGEROUS?|B:Useful bridge, or a dangerous place to stop?
+@D130|VSNL sale, Feb 2002; Hemisphere Properties scheme, 2019
+0|THE FIGHT WAS ABOUT LAND|C:TATA BOUGHT=A telephone company;;C:THE ARGUMENT=Empty land
+1|2002|C:WHEN=2002
+2|INDIA'S CALLS ABROAD|C:VSNL=Carried international calls
+3|₹1,439 CRORE FOR 25%|N:0:1439:₹: cr:0;;C:GOT=25% and control
+4|HUNDREDS OF SPARE ACRES|N:0:773:: acres:0
+5|NOT PART OF THE PRICE|S:NOT INCLUDED
+6|MOVE IT TO A NEW COMPANY|C:THE LAND=To a separate company
+7|OVER FIFTEEN YEARS|C:SALE=2002;;C:LAND MOVED=2019
+8|CAREFUL, OR SLOW?|B:Careful contract, or a promise nobody hurried?
+@D131|Ministry of Finance, viability gap funding scheme
+0|ASK FOR THE LEAST, AND WIN|C:THE WINNER=Asks for the least money
+1|WHY PAY AT ALL?|B:Why would the government pay at all?
+2|TICKETS DO NOT COVER THE COST|V:Cost=100=Full cost,,Tickets and tolls=65=Not enough
+3|FILL THE GAP|S:FILL THE GAP
+4|VIABILITY GAP FUNDING|B:Viability gap funding
+5|COMPANIES BID|B:Companies then bid
+6|ONE SAYS ₹300 CRORE|C:BID 1=₹300 crore
+7|ANOTHER SAYS ₹200 CRORE|C:BID 1=₹300 crore;;C:BID 2=₹200 crore
+8|THE SECOND ONE WINS|S:₹200 CRORE WINS
+9|TOO LOW? IT MAY STOP|C:ASKED FOR TOO LITTLE=May stop halfway
+10|CHEAPEST IS NOT ALWAYS BEST|C:CHEAPEST BID=Not always the best
+11|GOOD USE, OR RISKY RACE?|B:Good use of tax money, or a risky race?
+@D132|Ministry of Disinvestment, May 2002; Maruti IPO, Jun 2003
+0|₹1,000 CRORE, BUT NO FACTORY|N:0:1000:₹: cr:0
+1|IT PAID FOR CONTROL|S:CONTROL
+2|TWO BIG OWNERS|C:OWNER 1=Government of India;;C:OWNER 2=Suzuki of Japan
+3|ALMOST EQUAL BY THEN|V:Government=99=Almost half,,Suzuki=100=About half
+4|2002: A DEAL|C:2002=They make a deal
+5|SUZUKI GETS MORE THAN HALF|P:54:Suzuki: more than 50%:
+6|THE PRICE OF CONTROL|C:GOVERNMENT GETS=₹1,000 crore
+7|2003: SHARES AT ₹125|C:2003=Sold to the public;;C:PRICE=₹125 a share
+8|GOOD PRICE, OR TOO LITTLE?|B:Good price for power, or too little?
+@D133|Insolvency Code, s. 4; notification, 24 Mar 2020
+0|LOSE IT OVER ₹1 CRORE|C:COMPANY=Worth thousands of crores;;C:DEFAULT=₹1 crore
+1|HOW?|B:How?
+2|INDIA'S INSOLVENCY LAW|C:THE LAW=Insolvency and Bankruptcy Code
+3|₹1 CRORE IS ENOUGH|C:DEBT OF=At least ₹1 crore;;C:LENDER=Can go to the tribunal
+4|THE OWNERS LOSE CONTROL|S:OWNERS OUT
+5|IT USED TO BE ₹1 LAKH|C:BEFORE=₹1 lakh
+6|RAISED IN 2020|C:BEFORE=₹1 lakh;;C:SINCE 2020=₹1 crore
+7|HARDER FOR SMALL SUPPLIERS|C:SMALL SUPPLIERS=Find it harder now
+8|MEDICINE, OR TOO STRONG?|B:Strong medicine, or too strong?
+@D134|Suzlon filings, 2007 and 2015
+0|WON THE WAR, SOLD THE PRIZE|C:WON=A bidding war;;C:LATER=Sold the prize
+1|2007|C:WHEN=2007
+2|SUZLON WANTS REPOWER|C:SUZLON=Makes wind turbines;;C:WANTS=REpower, Germany
+3|SO DID AREVA|C:AREVA OF FRANCE=Wants it too
+4|SUZLON WINS|S:SUZLON WINS
+5|MOSTLY BORROWED MONEY|C:PAID WITH=Mostly loans
+6|THEN THE CRASH|S:2008
+7|2015: SOLD FOR €1 BILLION|N:0:1:€: bn:0;;C:TO PAY=Its lenders
+8|WRONG PRICE, OR WRONG TIME?|B:Wrong price, or wrong time?
+@D135|Insolvency Code, ss. 43 to 46, as amended 2026
+0|LAND SOLD CHEAPLY TO A FRIEND|V:Real value=100=Full value,,Sold for=35=Cheap
+1|THE TRIBUNAL WANTS IT BACK|C:ONE YEAR LATER=Bankrupt
+2|CAN IT DO THAT?|B:Can it do that?
+3|YES|S:YES
+4|SOMEBODY LOOKS BACK|C:INSOLVENCY=Old deals are checked
+5|DID IT FAVOUR ONE LENDER?|C:CHECK 1=One lender favoured?
+6|SOLD FOR TOO LITTLE?|C:CHECK 1=One lender favoured?;;C:CHECK 2=Sold for too little?
+7|INSIDERS: 2 YEARS|N:0:2:: years:0
+8|OTHERS: 1 YEAR|C:INSIDERS=2 years back;;C:OTHERS=1 year back
+9|THE DEAL CAN BE UNDONE|S:UNDONE
+10|BUT IT MOVES SLOWLY|C:MUCH OF THE MONEY=Never comes back
+11|STRONG, OR ONLY ON PAPER?|B:Strong rule, or strong only on paper?
+@D136|Securities Contracts Rules, rule 19A, as amended Mar 2026
+0|OWNS 90%, TOLD TO SELL|P:90:Promoter owns 90%:
+1|WHY?|B:Why?
+2|THE PUBLIC NEEDS 25%|P:25:Public: at least 25%:
+3|FEW SHARES, EASY TO PUSH|C:TOO FEW FREE SHARES=Price is easy to push
+4|A FIXED TIME TO GET THERE|C:A FIXED TIME=To reach 25%;;C:THE BIGGEST=Up to 10 years
+5|SELL TO THE PUBLIC OR FUNDS|C:SELL TO=The public;;C:OR=Large funds
+6|OR PAY FINES|C:THE EXCHANGE=Can fine it;;C:PROMOTER SHARES=Can be frozen
+7|GOOD, OR UNFAIR?|B:Good for investors, or unfair to the builder?
+@D137|Supreme Court: U.P. State Sugar v. Sumac, 1997
+0|"WE DID NOTHING WRONG"|C:THE CONTRACTOR SAYS=We did nothing wrong
+1|₹50 CRORE GONE AFTER ONE LETTER|N:0:50:₹: cr:0
+2|HOW?|B:How?
+3|A BANK GUARANTEE|S:BANK GUARANTEE
+4|A PROMISE FROM HIS BANK|C:HIS BANK=Promises to pay the customer
+5|CUSTOMER ASKS, BANK PAYS|C:CUSTOMER=Says the work failed;;C:BANK=Must pay
+6|IT DOES NOT ASK WHO IS RIGHT|B:It does not ask who is right
+7|COURTS RARELY STOP IT|C:COURTS STOP IT=Only in rare cases
+8|THE CUSTOMER FEELS SAFE|C:THE CUSTOMER=Feels safe
+9|PAY FIRST, ARGUE LATER|C:FIRST=Pay;;C:LATER=Argue
+10|THE EXACT WORDS MATTER|S:READ THE WORDS
+11|FAIR, OR TOO MUCH POWER?|B:Fair, or too much power in one letter?
