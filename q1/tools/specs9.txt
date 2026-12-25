@@ -81,7 +81,7 @@
 5|A VALUER SETS THE PRICE|C:THE PRICE=Set by a registered valuer
 6|THE STEPS ARE STRICT|S:STRICT STEPS
 7|2019: STOPPED|C:2019=Appeal tribunal stopped one;;C:WHY=Steps not followed
-8|SOME PROTECTION FOR YOU|C:BIG OWNER=Wants a clean company;;C:SMALL OWNER=Has some protection
+8|SOME PROTECTION FOR YOU|C:BIG OWNER=A clean company;;C:SMALL OWNER=Has some protection
 9|TIDY, OR FORCED?|B:Tidy ending, or a forced goodbye?
 @D111|NHAI substitution agreement (toll concession)
 0|THE COMPANY STOPS PAYING|C:HIGHWAY=Built with loans;;C:PAYMENTS=Stopped

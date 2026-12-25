@@ -51,7 +51,7 @@ def make(key,text,wav,src,spec,out):
                 if cp:
                     x=c.el(at,D,f'<h4 style="font-size:24px">{h}</h4><div class="v" style="font-size:40px">{val}</div>','card',f'top:{y}px;padding:12px 30px'); c.pop(x,at,'card'); y+=85+49*(-(-len(val)//27)); continue
                 fs=52 if len(val)<=26 else 44
-                x=c.el(at,D,f'<h4>{h}</h4><div class="v" style="font-size:{fs}px">{val}</div>','card',f'top:{y}px'); c.pop(x,at,'card'); nl=-(-len(val)//(22 if fs==52 else 25)); y+=95+int(nl*fs*1.22)+35
+                x=c.el(at,D,f'<h4>{h}</h4><div class="v" style="font-size:{fs}px">{val}</div>','card',f'top:{y}px'); c.pop(x,at,'card'); nl=-(-len(val)//(20 if fs==52 else 23)); y+=95+int(nl*fs*1.22)+35
             elif ty=='S':
                 fs=min(56,int(760/(0.62*len(v)))); x=c.el(at,D,v,'stamp',f'left:100px;top:{y+20}px;font-size:{fs}px'); c.pop(x,at,'stamp'); y+=150
             elif ty=='P':
@@ -65,7 +65,7 @@ def make(key,text,wav,src,spec,out):
                 for q,(lab,val,show) in enumerate(rows):
                     c.el(at,D,lab,'rowlbl',f'top:{y}px;font-size:36px'); w=max(20,int(700*float(val)/mx)); col='var(--red)' if q==0 else 'var(--tata)'
                     b=c.el(at,D,'','rowbar',f'top:{y+52}px;width:{w}px;background:{col}'); c.bar(b,round(at+0.1+q*0.4,2),0,1,0.8)
-                    x=c.el(round(at+0.5+q*0.4,2),round(D-0.5-q*0.4,2),show,'rowval',f'left:140px;top:{y+58}px;color:#fff' if w>330 else f'left:{140+w}px;top:{y+58}px'); y+=150
+                    (w<=26.4*len(show)+50 and 140+w+26.4*len(show)>1040) and print('  WIDE BAR',key,show); x=c.el(round(at+0.5+q*0.4,2),round(D-0.5-q*0.4,2),show,'rowval',f'left:140px;top:{y+58}px;color:#fff' if w>26.4*len(show)+50 else f'left:{140+w}px;top:{y+58}px'); y+=150
         if len(cap)>36: print('  LONG CAP',key,cap)
         c.cap(t0,t1 if n+1<len(scenes) else round(d-0.3,2),cap)
         if y>1010: print('  OVERFLOW',key,'scene',n,y)
