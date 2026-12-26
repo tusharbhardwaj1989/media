@@ -1,0 +1,130 @@
+@D138|General deal practice
+0|SIGNED, BUT IS IT A DEAL?|C:ON PAPER=Price agreed and signed;;C:IN COURT=Maybe no deal
+1|WHY?|B:Why?
+2|IT IS ONLY A TERM SHEET|S:TERM SHEET
+3|THE MAIN POINTS|C:IT LISTS=Price, stake, board seats
+4|MOSTLY NOT BINDING|S:NOT BINDING
+5|EITHER SIDE CAN WALK AWAY|C:BUYER=Can walk away;;C:SELLER=Can walk away
+6|SOME LINES ARE DIFFERENT|B:Some lines are different
+7|THESE USUALLY BIND YOU|C:SECRECY=Binding;;C:NO OTHER BUYERS=Binding
+8|ACT AS IF IT IS DONE?|B:Act as if it is done, and a fight can last years
+9|USEFUL, OR DANGEROUS?|B:Useful first step, or a dangerous signature?
+@D139|NCLT order, 2019; Ruchi Soya exchange filings
+0|LOSE HALF, THEN LEND AGAIN|C:FIRST=Banks lose over half;;C:THEN=They lend to the buyer
+1|RUCHI SOYA|C:RUCHI SOYA=Cooking oil and Nutrela
+2|OVER ₹9,000 CRORE OWED|N:0:9000:Over ₹: cr:0
+3|THE FIRST WINNER WALKED AWAY|C:ADANI WILMAR=Won, then walked away
+4|PATANJALI GETS IT, 2019|N:0:4350:₹: cr:0
+5|MOST OF IT WAS BORROWED|C:STATE BANK=Took a big loss;;C:STATE BANK=Also lent to the buyer
+6|LOANS PAID BACK|C:LATER=New shares sold, loans repaid
+7|SMART, OR STRANGE?|B:Smart second chance, or strange banking?
+@D140|General deal practice
+0|THE COMPANY, OR THE FACTORY?|C:CHOICE 1=Buy the company;;C:CHOICE 2=Buy the factory
+1|SAME FACTORY, DIFFERENT RISK|B:Same factory. Different risk.
+2|BUY SHARES, GET EVERYTHING|S:EVERYTHING
+3|LICENCES MOSTLY STAY|C:LICENCES, CONTRACTS=Mostly stay in place
+4|SO DO THE OLD PROBLEMS|C:OLD TAX CASES=Yours;;C:LOANS=Yours;;C:HIDDEN MISTAKES=Yours
+5|BUY ASSETS, PICK AND CHOOSE|C:BUY ASSETS=Choose what you want
+6|BUT MOVE IT PIECE BY PIECE|C:EACH LICENCE=Move it;;C:EACH CONTRACT=Move it;;C:EACH WORKER=Move them
+7|THAT TAKES TIME|B:That takes time
+8|TWO SIDES, TWO WISHES|C:BUYERS OFTEN LIKE=Assets;;C:SELLERS OFTEN LIKE=Shares
+9|CLEAN START, OR QUICK START?|B:Clean start, or quick start?
+@D141|IBC (2018 amendment); NCLAT order, 24 May 2024
+0|20,000 FAMILIES BECAME LENDERS|N:0:20000:Over ::0;;B:families, unfinished flats
+1|THE BUILDER|C:JAYPEE INFRATECH=Near Delhi
+2|BANKRUPTCY COURT, 2017|C:2017=Into bankruptcy court
+3|BUYERS HAD NO REAL PLACE|C:HOME BUYERS=No real place
+4|BANKS DID|C:BANKS=Had a vote
+5|2018: THE LAW CHANGED|S:FINANCIAL CREDITORS
+6|NOW THEY CAN VOTE|B:Now they can vote
+7|2021: THEY CHOSE SURAKSHA|C:2021 VOTE=Buyers and banks choose Suraksha
+8|CONTROL ONLY IN 2024|C:VOTE=2021;;C:TAKEOVER=2024
+9|THE HOMES STILL TO BUILD|S:STILL TO BE BUILT
+10|POWER, OR A LONGER WAIT?|B:Real power, or only a longer wait?
+@D142|General deal practice
+0|HALF AND HALF, AND FIGHTING|P:50:Partner A, 50%:Partner B, 50%
+1|ONE NAMES A PRICE|C:PARTNER A=Names a price
+2|BUYING OR SELLING?|B:Buying or selling? He does not know
+3|RUSSIAN ROULETTE CLAUSE|S:RUSSIAN ROULETTE
+4|THE OTHER ONE CHOOSES|C:PARTNER B=Now chooses
+5|SELL OR BUY, SAME PRICE|C:SELL=His half at that price;;C:OR BUY=The other half at that price
+6|SO THE PRICE MUST BE FAIR|B:So the price has to be fair
+7|TOO LOW?|C:TOO LOW=You may lose your shares cheaply
+8|TOO HIGH?|C:TOO HIGH=You may have to pay it
+9|ONE PROBLEM|B:But there is one problem
+10|LITTLE CASH, NO CHOICE|S:NEEDS CASH
+11|FAIR, OR A RICH MAN'S GAME?|B:Fair fight, or a rich man's game?
+@D143|Fortis filing to NSE, 10 Nov 2025; letter of offer
+0|19 CRORE WANTED, ALMOST NONE SOLD|C:WANTED=Up to 19 crore shares;;C:SOLD=Fewer than 2,000
+1|FORTIS HOSPITALS|C:THE COMPANY=Fortis, the hospital chain
+2|₹4,000 CRORE FOR ABOUT 31%|N:0:4000:₹: cr:0;;C:STAKE=About 31%
+3|OPEN OFFER AT ₹170|N:0:170:₹::0;;B:a share
+4|THE SUPREME COURT FROZE IT|S:FROZEN
+5|2025: IT FINALLY OPENS|C:OFFER PRICE=₹170;;C:MARKET PRICE=Far above that
+6|ALMOST NOBODY SOLD|B:So almost nobody sold
+7|DID THE LAW WORK?|B:The law worked, or it worked too late?
+@D144|Companies Act, 2013, sections 14 and 114
+0|A QUARTER CAN STOP THE REST|P:26:You, 26%:Everyone else, 74%
+1|HOW?|B:How?
+2|THE BIG DECISIONS|S:SPECIAL RESOLUTION
+3|THREE VOTES FOR EVERY ONE|V:Votes for=3=At least 3,,Votes against=1=1
+4|FOR EXAMPLE|C:EXAMPLE=Changing the company's rules
+5|OVER 25% SAYS NO, IT FAILS|C:MORE THAN 25%=Votes no;;C:RESULT=It cannot pass
+6|THE FAMOUS 26%|N:0:26::%:0
+7|A POWER TO STOP|C:YOU CAN=Stop;;C:YOU CANNOT=Run
+8|YOU CANNOT PICK THE BOSS|S:NOT THE BOSS
+9|EVERYDAY MATTERS|C:EVERYDAY MATTERS=Simple majority is enough
+10|PROTECTION, OR A ROADBLOCK?|B:Good protection, or a way to block everything?
+@D145|Sun Pharma release, 6 Apr 2014; Daiichi Sankyo, 2015
+0|OVER $4 BILLION, THEN SWAPPED|C:PAID=Over $4 billion;;C:SIX YEARS LATER=Swapped for shares
+1|2008: DAIICHI BUYS CONTROL|C:2008=Daiichi Sankyo buys control
+2|AMERICA STOPS ITS MEDICINES|S:STOPPED
+3|2014: A WAY OUT|C:2014=Sun Pharma offers a way out
+4|NO CASH|S:NO CASH
+5|8 SHARES FOR EVERY 10|C:YOU HOLD=10 Ranbaxy shares;;C:YOU GET=8 Sun shares
+6|DAIICHI GETS ABOUT 9%|N:0:9:: %:0;;B:of Sun Pharma
+7|IT DID NOT STAY|B:But it did not stay long
+8|2015: SOLD WITHIN WEEKS|C:2015=Sold within weeks
+9|ESCAPE, OR A COSTLY LESSON?|B:Good escape, or a very costly lesson?
+@D146|FEMA Non-Debt Instruments Rules, 2019, rule 9(6)
+0|THE LAW LIMITS PAYING LATER|C:FOREIGN BUYER=Can pay only a part later
+1|TWO INDIANS? ALMOST ANYTHING|C:INDIAN TO INDIAN=Agree almost anything
+2|FOREIGN BUYER? A RULE|S:FEMA RULE
+3|ONLY 25% CAN WAIT|P:75:Pay now, at least 75%:Can wait, up to 25%
+4|18 MONTHS, NO MORE|N:0:18:: months:0
+5|LONG EARN-OUTS GET HARD|C:3-YEAR EARN-OUT=Hard to write
+6|LAWYERS LOOK FOR OTHER WAYS|B:Lawyers look for other ways
+7|IT PROTECTS THE SELLER TOO|C:THE SELLER=Gets most money early
+8|SENSIBLE, OR OLD?|B:Sensible safety, or an old rule?
+@D147|Tata Consumer exchange filing, 17 Mar 2023
+0|ALMOST SOLD, THEN SILENCE|B:Almost sold. Then the talks stopped.
+1|LATE 2022|C:RAMESH CHAUHAN=Chairman, over 80
+2|TALKING TO TATA CONSUMER|C:IN TALKS WITH=Tata Consumer
+3|₹6,000 TO 7,000 CRORE|N:0:7000:Up to ₹: cr:0;;B:in press reports
+4|EVERYBODY THOUGHT IT WAS DONE|B:Everybody thought it was done
+5|MARCH 2023: TALKS OVER|C:TALKS=Ended;;C:BINDING PAPERS=Never signed
+6|THE DAUGHTER TAKES OVER|C:JAYANTI CHAUHAN=To run it with its managers
+7|MANY STORIES, NO DEAL|S:NO DEAL
+8|LOST CHANCE, OR LUCKY ESCAPE?|B:Lost chance, or lucky escape for the family?
+@D148|General project finance practice
+0|MONEY THE OWNER CANNOT TOUCH|C:IN THE BANK=Crores of rupees;;C:THE OWNER=Cannot touch it
+1|WHY?|B:Why?
+2|THE LENDER ASKED FOR IT|C:THE LENDER=Asked for it
+3|DEBT SERVICE RESERVE ACCOUNT|S:DSRA
+4|3 TO 6 MONTHS OF PAYMENTS|C:OFTEN HOLDS=3 or 6 months of loan payments
+5|THE LOAN STILL GETS PAID|C:WIND STOPS=Loan still paid;;C:LATE CUSTOMER=Loan still paid
+6|IT EARNS VERY LITTLE|B:But it earns very little
+7|SWAP IT FOR A GUARANTEE|C:GIVE=A bank guarantee;;C:GET=The cash back
+8|USED IT? FILL IT FIRST|C:FIRST=Fill the reserve;;C:THEN=Pay the owner
+9|SAFETY, OR LAZY MONEY?|B:Good safety, or lazy money?
+@D149|Adobe and Figma, 18 Dec 2023; Contract Act, s. 74
+0|$1 BILLION FOR NOTHING|N:0:1:$: billion:0;;B:And it got nothing
+1|2022: ADOBE WANTS FIGMA|N:0:20:$: billion:0
+2|REGULATORS WERE WORRIED|C:EUROPE=Worried;;C:BRITAIN=Worried
+3|DECEMBER 2023: IT ENDS|S:CALLED OFF
+4|THE CONTRACT SAID|C:NO APPROVAL?=Adobe pays $1 billion
+5|A REVERSE BREAK FEE|B:A reverse break fee
+6|WHAT IT DOES|C:THE SELLER=Paid for lost time;;C:THE BUYER=Thinks before he promises
+7|IN INDIA TOO|C:IN INDIA=Such fees exist too
+8|BUT NOT A PUNISHMENT|C:A COURT MAY GIVE=Only a reasonable amount
+9|CERTAINTY, OR NOTHING?|B:Fair price for certainty, or money for nothing?
