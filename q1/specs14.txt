@@ -1,4 +1,4 @@
-D156|SEBI draft letter of offer, 8 Dec 2026
+D156|SEBI draft offer; company filings
 0|EIGHT DAYS LATER|B:Announced. Then half torn up
 1|A TWO-WAY DEAL|B:The plan ran both ways
 2|APL APOLLO BUYS|C:TUBES AND COATED STEEL=Up to ₹28,000 crore
@@ -9,7 +9,7 @@ D156|SEBI draft letter of offer, 8 Dec 2026
 7|ONE THING STAYED|B:One thing did not move
 8|THE PUBLIC OFFER|C:OPEN OFFER, PER SHARE=₹2,301.40
 9|WIN, OR SIMPLER?|B:Did investors win?
-@D157|Sagar Cements notice to BSE, 16 Dec 2026
+@D157|Sagar notice to BSE, 16 Dec 2026
 0|75% IS NOT ENOUGH|P:75:Sagar, 75%:Public
 1|SAME BRAND ALREADY|C:ANDHRA SELLS UNDER=Sagar's brand
 2|NO CASH|S:NO CASH
