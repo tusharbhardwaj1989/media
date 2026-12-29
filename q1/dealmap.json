@@ -1,0 +1,258 @@
+{
+ "D113": {
+  "head": "ZOMATO × BLINKIT",
+  "sub": "A huge purchase. No cash.",
+  "src": "Zomato exchange filing, 24 June 2022",
+  "nodes": [
+   {
+    "id": "z",
+    "at": "tl",
+    "t": 0,
+    "icon": "bowl",
+    "name": "Zomato",
+    "sub": "food delivery"
+   },
+   {
+    "id": "b",
+    "at": "tr",
+    "t": [
+     0,
+     0.35
+    ],
+    "icon": "scooter",
+    "name": "Blinkit",
+    "sub": "groceries in minutes"
+   },
+   {
+    "id": "o",
+    "at": "br",
+    "t": 5,
+    "icon": "owners",
+    "name": "Blinkit's owners",
+    "sub": "the sellers"
+   },
+   {
+    "id": "s",
+    "at": "bl",
+    "t": 6,
+    "icon": "people",
+    "name": "Zomato's owners",
+    "sub": "existing shareholders"
+   }
+  ],
+  "links": [
+   {
+    "a": "z",
+    "b": "b",
+    "t": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "a": "b",
+    "b": "o",
+    "t": [
+     5,
+     0.2
+    ]
+   },
+   {
+    "a": "z",
+    "b": "o",
+    "t": [
+     5,
+     0.3
+    ],
+    "col": "#d9601a"
+   },
+   {
+    "a": "s",
+    "b": "z",
+    "t": [
+     6,
+     0.3
+    ],
+    "col": "#24508f"
+   }
+  ],
+  "moves": [
+   {
+    "a": "z",
+    "b": "b",
+    "t": [
+     0,
+     0.7
+    ],
+    "kind": "cash",
+    "txt": "₹",
+    "n": 5,
+    "gap": 0.42,
+    "dur": 0.9,
+    "stop": 0.5
+   },
+   {
+    "a": "z",
+    "b": "b",
+    "t": [
+     2,
+     0.2
+    ],
+    "kind": "sh",
+    "txt": "SHARE",
+    "n": 5,
+    "gap": 0.3,
+    "dur": 0.8,
+    "stop": 0.75
+   },
+   {
+    "a": "z",
+    "b": "o",
+    "t": [
+     5,
+     0.6
+    ],
+    "kind": "sh",
+    "txt": "SHARE",
+    "n": 9,
+    "gap": 0.3,
+    "dur": 1.0
+   },
+   {
+    "a": "s",
+    "b": "z",
+    "t": [
+     7,
+     0.2
+    ],
+    "kind": "sh",
+    "txt": "SLICE",
+    "n": 6,
+    "gap": 0.36,
+    "dur": 0.8
+   }
+  ],
+  "tags": [
+   {
+    "mid": [
+     "z",
+     "b"
+    ],
+    "t": [
+     0,
+     3.6
+    ],
+    "end": 2,
+    "txt": "NO CASH"
+   },
+   {
+    "on": "s",
+    "t": [
+     7,
+     0.9
+    ],
+    "txt": "SMALLER SLICE",
+    "dy": -150
+   },
+   {
+    "on": "b",
+    "t": [
+     8,
+     1.5
+    ],
+    "txt": "LOSING MONEY",
+    "dy": 150
+   }
+  ],
+  "cam": [
+   [
+    2,
+    "z",
+    1.45
+   ],
+   [
+    3,
+    "b",
+    1.45
+   ],
+   [
+    4,
+    "all",
+    1
+   ],
+   [
+    8,
+    "b",
+    1.35
+   ],
+   [
+    9,
+    "all",
+    1
+   ]
+  ],
+  "panels": [
+   {
+    "type": "num",
+    "t": 0,
+    "end": 1,
+    "pre": "₹",
+    "to": 4000,
+    "post": " crore+",
+    "sub": "paid for one company",
+    "dur": 2.2
+   },
+   {
+    "type": "txt",
+    "t": 1,
+    "end": 3,
+    "txt": "New shares",
+    "sub": "printed, instead of cash"
+   },
+   {
+    "type": "txt",
+    "t": 3,
+    "end": 4,
+    "txt": "June 2022",
+    "sub": "Zomato agrees to buy Blinkit"
+   },
+   {
+    "type": "num",
+    "t": 4,
+    "end": 5,
+    "pre": "₹",
+    "from": 4000,
+    "to": 4450,
+    "post": " crore",
+    "sub": "the price, roughly"
+   },
+   {
+    "type": "num",
+    "t": 5,
+    "end": 6,
+    "to": 60,
+    "post": " crore+",
+    "sub": "new Zomato shares to the sellers",
+    "dur": 2.6
+   },
+   {
+    "type": "donut",
+    "t": 6,
+    "end": 8,
+    "pct": 14,
+    "old": "Existing owners",
+    "new": "New shares"
+   },
+   {
+    "type": "txt",
+    "t": 8,
+    "txt": "Loss-making",
+    "sub": "when Zomato agreed to buy it"
+   }
+  ],
+  "ask": [
+   9,
+   "Brave move, or an expensive one?"
+  ]
+ }
+}
