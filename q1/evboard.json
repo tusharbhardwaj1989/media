@@ -1,3 +1,173 @@
-{"D44":{"head":"SATYAM × MAYTAS","sub":"6 clues. 1 cover-up.","src":"Satyam filings and chairman's letter, 2008–09",
-"cards":[[0,"CLUE 1","Two property firms","run by the chairman's family","building"],[1,"CLUE 2","Investors revolt","deal dead within a day","crowd"],[2,"CLUE 3","Why land?","for a software company","land"],[3,"CLUE 4","The letter","three weeks later","letter"],[4,"CLUE 5","₹5,000 crore+","of cash that never existed","cash"],[5,"CLUE 6","Fake for real","the last attempt","swap"]],
-"verdict":[6,"COVER-UP BLOCKED"],"ask":[7,"Luck, or good instinct?"]}}
+{
+ "D44": {
+  "head": "SATYAM × MAYTAS",
+  "sub": "6 clues. 1 cover-up.",
+  "src": "Satyam filings and chairman's letter, 2008–09",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "Two property firms",
+    "run by the chairman's family",
+    "building"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "Investors revolt",
+    "deal dead within a day",
+    "crowd"
+   ],
+   [
+    2,
+    "CLUE 3",
+    "Why land?",
+    "for a software company",
+    "land"
+   ],
+   [
+    3,
+    "CLUE 4",
+    "The letter",
+    "three weeks later",
+    "letter"
+   ],
+   [
+    4,
+    "CLUE 5",
+    "₹5,000 crore+",
+    "of cash that never existed",
+    "cash"
+   ],
+   [
+    5,
+    "CLUE 6",
+    "Fake for real",
+    "the last attempt",
+    "swap"
+   ]
+  ],
+  "verdict": [
+   6,
+   "COVER-UP BLOCKED"
+  ],
+  "ask": [
+   7,
+   "Luck, or good instinct?"
+  ]
+ },
+ "D56": {
+  "head": "SAHARA × SEBI",
+  "sub": "One filing. Six clues.",
+  "src": "Supreme Court judgment, 31 Aug 2012",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "Routine IPO",
+    "a property company files",
+    "form"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "One line",
+    "catches SEBI's eye",
+    "lens"
+   ],
+   [
+    2,
+    "CLUE 3",
+    "Crores of people",
+    "paid in, no SEBI approval",
+    "collect"
+   ],
+   [
+    3,
+    "CLUE 4",
+    "“Private”",
+    "Sahara's explanation",
+    "lock"
+   ],
+   [
+    4,
+    "CLUE 5",
+    "The limit: 50",
+    "people, by law",
+    "fifty"
+   ],
+   [
+    5,
+    "CLUE 6",
+    "₹24,000 crore",
+    "to return, with interest",
+    "gavel"
+   ]
+  ],
+  "verdict": [
+   6,
+   "ORDERED TO REPAY"
+  ],
+  "ask": [
+   6,
+   "Careless filing, or sharp SEBI?"
+  ]
+ },
+ "D78": {
+  "head": "IL&FS, 2018",
+  "sub": "Six clues. One collapse.",
+  "src": "Government petition and NCLT order, 1 Oct 2018",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "Top rating",
+    "then it could not pay",
+    "aaa"
+   ],
+   [
+    2,
+    "CLUE 2",
+    "100+ companies",
+    "roads, tunnels, power",
+    "web"
+   ],
+   [
+    3,
+    "CLUE 3",
+    "Slow roads",
+    "but short-term loans",
+    "road"
+   ],
+   [
+    4,
+    "CLUE 4",
+    "Borrow to repay",
+    "new loans, old debts",
+    "swap"
+   ],
+   [
+    5,
+    "CLUE 5",
+    "₹91,000 crore",
+    "owed by 2018, roughly",
+    "stack"
+   ],
+   [
+    6,
+    "CLUE 6",
+    "Loans stop",
+    "no new money",
+    "stop"
+   ]
+  ],
+  "verdict": [
+   7,
+   "TOP TO DEFAULT"
+  ],
+  "ask": [
+   8,
+   "Bad luck, or a missed warning?"
+  ]
+ }
+}
