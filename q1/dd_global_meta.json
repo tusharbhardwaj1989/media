@@ -1,0 +1,72 @@
+[
+ {
+  "id": "D158",
+  "date": "11 Jan 2027 (Mon) 12:30",
+  "title": "WeWork: From $47 Billion to Bankruptcy",
+  "look": "evidence board",
+  "tags": "wework,ipo"
+ },
+ {
+  "id": "D159",
+  "date": "18 Jan 2027 (Mon) 12:30",
+  "title": "Anthropic IPO: Why an $80 Billion Loss Didn't Stop It",
+  "look": "paper scenes",
+  "tags": "anthropic,ipo"
+ },
+ {
+  "id": "D160",
+  "date": "21 Jan 2027 (Thu) 12:30",
+  "title": "Netflix Lost Warner Bros and Got Paid $2.8 Billion",
+  "look": "deal map",
+  "tags": "netflix,warnerbros"
+ },
+ {
+  "id": "D161",
+  "date": "25 Jan 2027 (Mon) 12:30",
+  "title": "Elon Musk Tried to Quit the Twitter Deal. He Couldn't.",
+  "look": "evidence board",
+  "tags": "elonmusk,twitter"
+ },
+ {
+  "id": "D162",
+  "date": "28 Jan 2027 (Thu) 12:30",
+  "title": "SpaceX Bought xAI: One Man on Both Sides",
+  "look": "deal map",
+  "tags": "spacex,xai"
+ },
+ {
+  "id": "D163",
+  "date": "1 Feb 2027 (Mon) 12:30",
+  "title": "Evergrande: $45 Billion Claimed, $255 Million Found",
+  "look": "evidence board",
+  "tags": "evergrande,china"
+ },
+ {
+  "id": "D164",
+  "date": "4 Feb 2027 (Thu) 12:30",
+  "title": "HP and Autonomy: An $11 Billion Deal, $8.8 Billion Gone",
+  "look": "evidence board",
+  "tags": "hewlettpackard,autonomy"
+ },
+ {
+  "id": "D165",
+  "date": "8 Feb 2027 (Mon) 12:30",
+  "title": "Credit Suisse: The Bonds That Went to Zero",
+  "look": "paper scenes",
+  "tags": "creditsuisse,ubs"
+ },
+ {
+  "id": "D166",
+  "date": "11 Feb 2027 (Thu) 12:30",
+  "title": "AOL and Time Warner: The Worst Merger Ever?",
+  "look": "deal map",
+  "tags": "aol,timewarner"
+ },
+ {
+  "id": "D167",
+  "date": "15 Feb 2027 (Mon) 12:30",
+  "title": "Toys R Us: The Debt That Ate the Toy Shop",
+  "look": "paper scenes",
+  "tags": "toysrus,leveragedbuyout"
+ }
+]
