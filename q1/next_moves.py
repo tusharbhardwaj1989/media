@@ -4,6 +4,7 @@ A=json.load(open('move_all.json')); up=json.load(open('up.json'))
 if sys.argv[1]=='done':
     for a in A:
         if a['id'] in sys.argv[2:]:
+            if not a['publish_at']: continue
             d=datetime.datetime.fromisoformat(a['publish_at']); up[a['id']]['date']=d.strftime('%b ')+str(d.day)+d.strftime(', %Y'); up[a['id']]['time']=str(int(d.strftime('%I')))+d.strftime(':%M %p')
     A=[a for a in A if a['id'] not in sys.argv[2:]]
     json.dump(A,open('move_all.json','w'),indent=0); json.dump(up,open('up.json','w'),ensure_ascii=False,indent=0); print(len(A),'left'); import runpy; runpy.run_path('sync_dates.py')
