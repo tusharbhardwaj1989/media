@@ -1,0 +1,842 @@
+[
+{
+"name": "N1_1_01",
+"ch": 1,
+"s": "Before dawn on Monday",
+"pos": 0
+},
+{
+"name": "N1_1_02",
+"ch": 1,
+"s": "They hit four",
+"pos": 129
+},
+{
+"name": "N1_1_03",
+"ch": 1,
+"s": "Washington says the buildings",
+"pos": 155
+},
+{
+"name": "N1_1_04",
+"ch": 1,
+"s": "Cuba says it has",
+"pos": 257
+},
+{
+"name": "N1_1_05",
+"ch": 1,
+"s": "One person was hurt",
+"pos": 314
+},
+{
+"name": "N1_1_06",
+"ch": 1,
+"s": "The top American general",
+"pos": 399
+},
+{
+"name": "N1_1_07",
+"ch": 1,
+"s": "Within hours, Cuba cut",
+"pos": 458
+},
+{
+"name": "N1_1_08",
+"ch": 1,
+"s": "So that is what happened",
+"pos": 502
+},
+{
+"name": "N1_1_09",
+"ch": 1,
+"s": "But this one strike",
+"pos": 528
+},
+{
+"name": "N1_1_10",
+"ch": 1,
+"s": "Take any one",
+"pos": 702
+},
+{
+"name": "N1_1_11",
+"ch": 1,
+"s": "Put them together",
+"pos": 778
+},
+{
+"name": "N1_1_12",
+"ch": 1,
+"s": "Start with the drones",
+"pos": 837
+},
+{
+"name": "N1_2_01",
+"ch": 2,
+"s": "What was in those",
+"pos": 0
+},
+{
+"name": "N1_2_02",
+"ch": 2,
+"s": "American officials told",
+"pos": 30
+},
+{
+"name": "N1_2_03",
+"ch": 2,
+"s": "They said that Cuban officers",
+"pos": 180
+},
+{
+"name": "N1_2_04",
+"ch": 2,
+"s": "For the Pentagon",
+"pos": 295
+},
+{
+"name": "N1_2_05",
+"ch": 2,
+"s": "Florida is full",
+"pos": 434
+},
+{
+"name": "N1_2_06",
+"ch": 2,
+"s": "That is the military case",
+"pos": 459
+},
+{
+"name": "N1_2_07",
+"ch": 2,
+"s": "Now the doubts",
+"pos": 486
+},
+{
+"name": "N1_2_08",
+"ch": 2,
+"s": "Independent experts",
+"pos": 502
+},
+{
+"name": "N1_2_09",
+"ch": 2,
+"s": "Nobody has shown",
+"pos": 612
+},
+{
+"name": "N1_2_10",
+"ch": 2,
+"s": "And the president himself",
+"pos": 653
+},
+{
+"name": "N1_2_11",
+"ch": 2,
+"s": "There is one more",
+"pos": 724
+},
+{
+"name": "N1_2_12",
+"ch": 2,
+"s": "Is this a warning",
+"pos": 855
+},
+{
+"name": "N1_2_13",
+"ch": 2,
+"s": "In war, that depends",
+"pos": 912
+},
+{
+"name": "N1_2_14",
+"ch": 2,
+"s": "And whether America",
+"pos": 968
+},
+{
+"name": "N1_3_01",
+"ch": 3,
+"s": "After the Second World War",
+"pos": 0
+},
+{
+"name": "N1_3_02",
+"ch": 3,
+"s": "There are two exceptions",
+"pos": 109
+},
+{
+"name": "N1_3_03",
+"ch": 3,
+"s": "The first is when",
+"pos": 135
+},
+{
+"name": "N1_3_04",
+"ch": 3,
+"s": "Here it did not",
+"pos": 200
+},
+{
+"name": "N1_3_05",
+"ch": 3,
+"s": "The second is Article",
+"pos": 217
+},
+{
+"name": "N1_3_06",
+"ch": 3,
+"s": "Those are the words",
+"pos": 323
+},
+{
+"name": "N1_3_07",
+"ch": 3,
+"s": "So can you hit first",
+"pos": 371
+},
+{
+"name": "N1_3_08",
+"ch": 3,
+"s": "Many lawyers say yes",
+"pos": 393
+},
+{
+"name": "N1_3_09",
+"ch": 3,
+"s": "America's own ambassador",
+"pos": 478
+},
+{
+"name": "N1_3_10",
+"ch": 3,
+"s": "He said that the threat",
+"pos": 563
+},
+{
+"name": "N1_3_11",
+"ch": 3,
+"s": "Critics, among them",
+"pos": 601
+},
+{
+"name": "N1_3_12",
+"ch": 3,
+"s": "Antonio Guterres",
+"pos": 721
+},
+{
+"name": "N1_3_13",
+"ch": 3,
+"s": "The defenders have",
+"pos": 832
+},
+{
+"name": "N1_3_14",
+"ch": 3,
+"s": "The outgoing Republican",
+"pos": 921
+},
+{
+"name": "N1_3_15",
+"ch": 3,
+"s": "A country that uses",
+"pos": 1094
+},
+{
+"name": "N1_3_16",
+"ch": 3,
+"s": "When we checked",
+"pos": 1185
+},
+{
+"name": "N1_3_17",
+"ch": 3,
+"s": "And could the Council",
+"pos": 1239
+},
+{
+"name": "N1_3_18",
+"ch": 3,
+"s": "No.",
+"pos": 1277
+},
+{
+"name": "N1_3_19",
+"ch": 3,
+"s": "So the law can judge",
+"pos": 1301
+},
+{
+"name": "N1_3_20",
+"ch": 3,
+"s": "That leaves one place",
+"pos": 1351
+},
+{
+"name": "N1_4_01",
+"ch": 4,
+"s": "The American constitution",
+"pos": 0
+},
+{
+"name": "N1_4_02",
+"ch": 4,
+"s": "The strike came a few",
+"pos": 92
+},
+{
+"name": "N1_4_03",
+"ch": 4,
+"s": "And it came a few",
+"pos": 190
+},
+{
+"name": "N1_4_04",
+"ch": 4,
+"s": "From the third",
+"pos": 238
+},
+{
+"name": "N1_4_05",
+"ch": 4,
+"s": "Their leaders say",
+"pos": 300
+},
+{
+"name": "N1_4_06",
+"ch": 4,
+"s": "It uses the War Powers",
+"pos": 416
+},
+{
+"name": "N1_4_07",
+"ch": 4,
+"s": "Would it work",
+"pos": 532
+},
+{
+"name": "N1_4_08",
+"ch": 4,
+"s": "The president can veto",
+"pos": 566
+},
+{
+"name": "N1_4_09",
+"ch": 4,
+"s": "To beat a veto",
+"pos": 593
+},
+{
+"name": "N1_4_10",
+"ch": 4,
+"s": "So watch the Republicans",
+"pos": 717
+},
+{
+"name": "N1_4_11",
+"ch": 4,
+"s": "Most of their leaders",
+"pos": 743
+},
+{
+"name": "N1_4_12",
+"ch": 4,
+"s": "In a YouGov poll",
+"pos": 837
+},
+{
+"name": "N1_4_13",
+"ch": 4,
+"s": "Among Republicans",
+"pos": 965
+},
+{
+"name": "N1_4_14",
+"ch": 4,
+"s": "Congress has two stronger",
+"pos": 1005
+},
+{
+"name": "N1_4_15",
+"ch": 4,
+"s": "Then there is Florida",
+"pos": 1120
+},
+{
+"name": "N1_4_16",
+"ch": 4,
+"s": "In a poll last September",
+"pos": 1143
+},
+{
+"name": "N1_4_17",
+"ch": 4,
+"s": "The Secretary of State",
+"pos": 1286
+},
+{
+"name": "N1_4_18",
+"ch": 4,
+"s": "Supporters say that this",
+"pos": 1408
+},
+{
+"name": "N1_4_19",
+"ch": 4,
+"s": "Critics say that foreign",
+"pos": 1472
+},
+{
+"name": "N1_4_20",
+"ch": 4,
+"s": "So the vote may",
+"pos": 1533
+},
+{
+"name": "N1_4_21",
+"ch": 4,
+"s": "But what about the other",
+"pos": 1642
+},
+{
+"name": "N1_5_01",
+"ch": 5,
+"s": "In Havana, the president",
+"pos": 0
+},
+{
+"name": "N1_5_02",
+"ch": 5,
+"s": "But American newspapers",
+"pos": 85
+},
+{
+"name": "N1_5_03",
+"ch": 5,
+"s": "Havana says that it will",
+"pos": 235
+},
+{
+"name": "N1_5_04",
+"ch": 5,
+"s": "Raul Castro is",
+"pos": 290
+},
+{
+"name": "N1_5_05",
+"ch": 5,
+"s": "The army also runs",
+"pos": 390
+},
+{
+"name": "N1_5_06",
+"ch": 5,
+"s": "So there may be",
+"pos": 455
+},
+{
+"name": "N1_5_07",
+"ch": 5,
+"s": "And outside, there",
+"pos": 546
+},
+{
+"name": "N1_5_08",
+"ch": 5,
+"s": "Hundreds have been",
+"pos": 694
+},
+{
+"name": "N1_5_09",
+"ch": 5,
+"s": "Some Cubans hope",
+"pos": 760
+},
+{
+"name": "N1_5_10",
+"ch": 5,
+"s": "Others, who dislike",
+"pos": 828
+},
+{
+"name": "N1_5_11",
+"ch": 5,
+"s": "A strike from outside",
+"pos": 914
+},
+{
+"name": "N1_5_12",
+"ch": 5,
+"s": "A hungry one",
+"pos": 1006
+},
+{
+"name": "N1_6_01",
+"ch": 6,
+"s": "Now follow the money",
+"pos": 0
+},
+{
+"name": "N1_6_02",
+"ch": 6,
+"s": "Only a small part",
+"pos": 113
+},
+{
+"name": "N1_6_03",
+"ch": 6,
+"s": "Nickel mining",
+"pos": 166
+},
+{
+"name": "N1_6_04",
+"ch": 6,
+"s": "Most of the hotels",
+"pos": 189
+},
+{
+"name": "N1_6_05",
+"ch": 6,
+"s": "Havana blames",
+"pos": 216
+},
+{
+"name": "N1_6_06",
+"ch": 6,
+"s": "Washington blames",
+"pos": 244
+},
+{
+"name": "N1_6_07",
+"ch": 6,
+"s": "The army's business",
+"pos": 359
+},
+{
+"name": "N1_6_08",
+"ch": 6,
+"s": "But pressure has",
+"pos": 460
+},
+{
+"name": "N1_6_09",
+"ch": 6,
+"s": "Up to a quarter",
+"pos": 508
+},
+{
+"name": "N1_6_10",
+"ch": 6,
+"s": "And one of Cuba's first",
+"pos": 613
+},
+{
+"name": "N1_6_11",
+"ch": 6,
+"s": "So here is a problem",
+"pos": 722
+},
+{
+"name": "N1_6_12",
+"ch": 6,
+"s": "In nineteen eighty",
+"pos": 873
+},
+{
+"name": "N1_6_13",
+"ch": 6,
+"s": "Poverty can break",
+"pos": 1020
+},
+{
+"name": "N1_6_14",
+"ch": 6,
+"s": "Which brings us",
+"pos": 1079
+},
+{
+"name": "N1_7_01",
+"ch": 7,
+"s": "In eighteen twenty-three",
+"pos": 0
+},
+{
+"name": "N1_7_02",
+"ch": 7,
+"s": "Two centuries later",
+"pos": 103
+},
+{
+"name": "N1_7_03",
+"ch": 7,
+"s": "In eighteen ninety-eight",
+"pos": 178
+},
+{
+"name": "N1_7_04",
+"ch": 7,
+"s": "They would leave",
+"pos": 267
+},
+{
+"name": "N1_7_05",
+"ch": 7,
+"s": "In June nineteen hundred",
+"pos": 462
+},
+{
+"name": "N1_7_06",
+"ch": 7,
+"s": "The troops did come",
+"pos": 551
+},
+{
+"name": "N1_7_07",
+"ch": 7,
+"s": "In nineteen fifty-nine",
+"pos": 577
+},
+{
+"name": "N1_7_08",
+"ch": 7,
+"s": "In nineteen sixty-one",
+"pos": 744
+},
+{
+"name": "N1_7_09",
+"ch": 7,
+"s": "So he accepted",
+"pos": 905
+},
+{
+"name": "N1_7_10",
+"ch": 7,
+"s": "Kennedy had real",
+"pos": 981
+},
+{
+"name": "N1_7_11",
+"ch": 7,
+"s": "His generals wanted",
+"pos": 1063
+},
+{
+"name": "N1_7_12",
+"ch": 7,
+"s": "His lawyers were split",
+"pos": 1092
+},
+{
+"name": "N1_7_13",
+"ch": 7,
+"s": "The Justice Department",
+"pos": 1116
+},
+{
+"name": "N1_7_14",
+"ch": 7,
+"s": "The State Department said",
+"pos": 1178
+},
+{
+"name": "N1_7_15",
+"ch": 7,
+"s": "He chose a ring",
+"pos": 1266
+},
+{
+"name": "N1_7_16",
+"ch": 7,
+"s": "The missiles went home",
+"pos": 1352
+},
+{
+"name": "N1_7_17",
+"ch": 7,
+"s": "In return, Kennedy",
+"pos": 1376
+},
+{
+"name": "N1_7_18",
+"ch": 7,
+"s": "It was never put",
+"pos": 1436
+},
+{
+"name": "N1_8_01",
+"ch": 8,
+"s": "After that, Cuba",
+"pos": 0
+},
+{
+"name": "N1_8_02",
+"ch": 8,
+"s": "On the third of January",
+"pos": 77
+},
+{
+"name": "N1_8_03",
+"ch": 8,
+"s": "Washington threatened any",
+"pos": 220
+},
+{
+"name": "N1_8_04",
+"ch": 8,
+"s": "Mexico suspended",
+"pos": 270
+},
+{
+"name": "N1_8_05",
+"ch": 8,
+"s": "A Russian tanker",
+"pos": 303
+},
+{
+"name": "N1_8_06",
+"ch": 8,
+"s": "The rest of the world",
+"pos": 342
+},
+{
+"name": "N1_8_07",
+"ch": 8,
+"s": "Britain said that",
+"pos": 374
+},
+{
+"name": "N1_8_08",
+"ch": 8,
+"s": "France called it",
+"pos": 425
+},
+{
+"name": "N1_8_09",
+"ch": 8,
+"s": "China and Russia",
+"pos": 476
+},
+{
+"name": "N1_8_10",
+"ch": 8,
+"s": "Mexico condemned it too",
+"pos": 598
+},
+{
+"name": "N1_8_11",
+"ch": 8,
+"s": "A few governments",
+"pos": 623
+},
+{
+"name": "N1_8_12",
+"ch": 8,
+"s": "And India",
+"pos": 659
+},
+{
+"name": "N1_8_13",
+"ch": 8,
+"s": "It said that it was",
+"pos": 670
+},
+{
+"name": "N1_8_14",
+"ch": 8,
+"s": "It did not condemn",
+"pos": 767
+},
+{
+"name": "N1_8_15",
+"ch": 8,
+"s": "That is a careful",
+"pos": 803
+},
+{
+"name": "N1_8_16",
+"ch": 8,
+"s": "That is the real",
+"pos": 952
+},
+{
+"name": "N1_9_01",
+"ch": 9,
+"s": "@start",
+"pos": 0
+},
+{
+"name": "N1_9_02",
+"ch": 9,
+"s": "So here is the case",
+"pos": 107
+},
+{
+"name": "N1_9_03",
+"ch": 9,
+"s": "And here is the case",
+"pos": 295
+},
+{
+"name": "N1_9_04",
+"ch": 9,
+"s": "Which one is right",
+"pos": 461
+},
+{
+"name": "N1_9_05",
+"ch": 9,
+"s": "So watch six",
+"pos": 534
+},
+{
+"name": "N1_9_06",
+"ch": 9,
+"s": "One: does",
+"pos": 555
+},
+{
+"name": "N1_9_07",
+"ch": 9,
+"s": "Two: does",
+"pos": 595
+},
+{
+"name": "N1_9_08",
+"ch": 9,
+"s": "Three: how",
+"pos": 650
+},
+{
+"name": "N1_9_09",
+"ch": 9,
+"s": "Four: does",
+"pos": 714
+},
+{
+"name": "N1_9_10",
+"ch": 9,
+"s": "Five: do",
+"pos": 748
+},
+{
+"name": "N1_9_11",
+"ch": 9,
+"s": "And six:",
+"pos": 795
+},
+{
+"name": "N1_9_12",
+"ch": 9,
+"s": "If you had to choose",
+"pos": 872
+},
+{
+"name": "N1_9_13",
+"ch": 9,
+"s": "For the full picture",
+"pos": 1041
+}
+]
