@@ -16,8 +16,8 @@ add('They said that Cuban officers',map({hl:CUBA,c:[-77.5,21.3],z:5600,pts:[{at:
 add('For the Pentagon',split(['A cheap drone','Small, low, easy to replace'],['An expensive target','Ships, aircraft, bases'],2));
 add('Florida is full',map({hl:US,c:[-81,26.4],z:5600,pts:[{at:[-81.5,28.2],t:'FLORIDA',nodot:1,fs:84,dx:0,an:'middle'},{at:[-81.5,28.2],t:'ships and bases',nodot:1,fs:42,dx:0,dy:66,an:'middle',tc:'#d5dde3'},{at:HAV,t:'Havana'}]}));
 add('That is the military case',ask('That is the<br>military case.'));
-const D=[['Simple machines','say several independent experts who saw the pictures'],['Range not shown','nobody has said how far they could fly'],['No claim of a coming attack','from the president himself']];
-add('Now the doubts',ask('Now the doubts.'));add('Independent experts',list('The doubts',D,1));add('Nobody has shown',list('The doubts',D,2));add('And the president himself',list('The doubts',D,3));
+const D=[['Simple machines','say several independent experts who saw the pictures'],['Range is hard to judge','pictures alone cannot prove it'],['No claim of a coming attack','from the president himself']];
+add('Now the doubts',ask('Now the doubts.'));add('Independent experts',list('The doubts',D,1));add('But pictures alone',list('The doubts',D,2));add('And the president himself',list('The doubts',D,3));
 add('There is one more',map({world:1,pts:[{at:[-78,22],t:'CUBA',dx:-30,an:'end'},{at:[56.3,26.5],t:'IRAN · HORMUZ',dx:28,dy:-22}],box:['Two fronts?',''],bp:'bc'}));
 add('Is this a warning',split(['A warning shot?','One strike, then talks'],['Another front?','One strike, then the next']));
 add('In war, that depends',ask('It depends on<br>the answer.'));
@@ -119,9 +119,14 @@ add('And India',map({world:1,pts:[{at:[77.2,28.6],t:'NEW DELHI',dx:28},{at:[-78,
 add('It said that it was',list('India’s statement',[['“Deeply concerned”',''],['Restraint',''],['Respect for sovereignty','']],3),'Ministry of External Affairs, 28 December 2026');
 add('It did not condemn',ask('It did not condemn<br>America by name.'));
 add('That is a careful',tiles([['A trade deal','with Washington'],['Old ties','with Havana'],['Its own','neighbours']],'all'));
-add('That is the real',ask('Which rule is<br>still alive?'));
+add('And this is why',ask('Which rule is<br>still alive?'));
 ch(9);
-add('@start',ask('Where things stand'));
+add('@start',ask('Where things stood<br><u>on 2 January</u>'));
+add('Trump says that all',list('Washington',[['“All options are open”','asked about ground troops'],['The Castro family','he expects them to leave']],2),'31 December, Mar-a-Lago');
+add('Cuba says that it is ready',list('Havana',[['Ready to talk',''],['Not under pressure','']],2));
+add('And America\'s intelligence',`<div class="doc"><h5>FOUR US INTELLIGENCE CHIEFS TO CONGRESS · 31 DECEMBER 2026</h5><div class="dt em"><i></i><i></i><i></i><i style="width:55%"></i></div><div class="df">Five pages, since made public</div></div>`);
+add('They say that Cuba was',split(['They say','Cuba was building drones faster, to guard against an American attack'],['They do not say','Cuba was about to attack'],0),'AP, PBS, UPI, 1 January');
+add('They do not say',split(['They say','Cuba was building drones faster, to guard against an American attack'],['They do not say','Cuba was about to attack'],1),'AP, PBS, UPI, 1 January');
 const S9=[['The case for','A dictatorship 90 miles away was arming in secret. Patience changed nothing. A president must protect his country.'],['The case against','There was no attack and none was coming. Congress was not asked. A large country decided for a small one.']];
 add('So here is the case',split(...S9,0));add('And here is the case',split(...S9,1));add('Which one is right',split(...S9,2));
 const W9=['Does Washington show its evidence?','Does it send the Article 51 letter?','How many Republicans vote for the resolution?','Does a tanker reach Havana?','Do the boats start to leave?','Who picks up the telephone in Cuba?'];
