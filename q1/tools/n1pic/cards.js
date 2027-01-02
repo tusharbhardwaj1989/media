@@ -29,7 +29,8 @@ add('Trump calls them',split(['The CIA’s view','made in Cuba: cannot reach Ame
 add('some of the weapons',split(['From Iran?','Trump says it is possible'],['No','says Iran'],2));
 add('There is one more',ask('One more<br>military question'));
 add('Cuba is no longer',map({world:1,pts:[{at:[-78,22],t:'CUBA',dx:-30,an:'end'},{at:[51.4,35.7],t:'IRAN',dx:28,dy:-22}],box:['Two places under fire',''],bp:'bc'}));
-add('On Friday night',list('Friday, 1 January, evening in Washington',[['New attack on Iran','by the United States and Israel'],['The first big one in months','']],2),'CBS News, NPR, Axios: 1 and 2 January 2027');
+add('On Friday night',list('Friday, 1 January, evening in Washington',[['New attack on Iran','by the United States and Israel']],1),'CBS News, NPR, Axios: 1 and 2 January 2027');
+add('their first big',list('Friday, 1 January, evening in Washington',[['New attack on Iran','by the United States and Israel'],['The first big one in months','']],2),'CBS News, NPR, Axios: 1 and 2 January 2027');
 add('So was Havana',split(['A warning shot?','One strike, then talks'],['One front?','Of a larger war']));
 add('In war, that depends',ask('It depends on<br>the answer.'));
 add('And whether America',ask('Two words<br><u>decide the law</u>'));

@@ -16,6 +16,7 @@ Sources
 - Strike, briefing and damage: CBS News, USNI News, Cuban government statements
 - The plant and its drones: NPR, AP and Reuters on the tour of 1 January 2027; CBS News on the CIA's view, 30 December 2026
 - Possible second strike: The Wall Street Journal, 1 January 2027
+- New strikes on Iran: CBS News, NPR, Axios, 1 and 2 January 2027
 - Article 51, "the threat was building" and the letter of law experts: CNN, TIME, The Hill; UN Charter (un.org)
 - 1962 legal opinions: Lawfare; US State Department, Office of the Historian
 - Polls: YouGov, 28 December 2026; Florida International University poll of Cuban Americans, September 2026
