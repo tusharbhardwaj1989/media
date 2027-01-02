@@ -7,7 +7,9 @@ J=json.load(open('/home/claude/media/q1/long_new.json')); uhauto.T=J; K=json.loa
 TT=['The Strike','The Drones','Two Words in the UN Charter','The Congress That Arrives Today','Who Speaks for Cuba?','The Money and the Boats','The Clause','Who Backs Whom','Six Things to Watch']
 os.makedirs('lout',exist_ok=True)
 def chap(n):
-    k=f'N1_{n}'; wav=f'{VO}/{k}.wav'; tk,t,dur=uhauto.words(k,wav); tot=round((dur+0.7)*F); T=tot/F
+    k=f'N1_{n}'; wav=f'{VO}/{k}.wav'
+    if os.environ.get('REDO') and str(n) not in os.environ['REDO'].split(',') and os.path.exists(f'lout/{k}.mkv'): return round(float(subprocess.run(['ffprobe','-v','error','-show_entries','stream=duration:format=duration','-of','csv=p=0',f'lout/{k}.mkv'],capture_output=True,text=True).stdout.split()[-1])*F)/F
+    tk,t,dur=uhauto.words(k,wav); tot=round((dur+0.7)*F); T=tot/F
     txt=J[k]; C=[c for c in K if c['ch']==n]; cut=[]
     for c in C:
         p=max(txt.find(c['s']) if c['s'] not in('@start','No.') else c['pos'],0); cut.append(0 if not cut else round((t[len(txt[:p].split())]+O-0.08)*F))
