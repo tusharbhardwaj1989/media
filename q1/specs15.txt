@@ -1,0 +1,33 @@
+D159|Anthropic prospectus and results, 2026
+0|$80 BILLION LOST|C:LOSS IN SIX MONTHS=$80 billion;;C:THEN=The biggest IPO on record
+1|HOW?|B:How does that work?
+2|NOT MONEY GOING OUT|B:Most of it was not cash leaving
+3|NOTES, NOT A LOAN|C:NOTES THAT BECOME=Shares
+4|THE VALUE ROSE|C:VALUE OF THE NOTES=Up;;C:IN THE ACCOUNTS=A loss
+5|THE REAL BUSINESS|C:BUSINESS LOSS=About $700 million;;C:SALES=$16 billion
+6|THE ODD RESULT|S:SUCCESS MADE THE LOSS BIGGER
+7|WHO IS IN CONTROL?|B:Not the people who bought shares
+8|A TRUST DECIDES|C:CAN CHOOSE=Most of the board;;C:MONEY AT STAKE=None
+9|WHAT IS IT?|B:Safeguard, or blind spot?
+@D165|FINMA order, March 2023; Swiss court, 2025
+0|WORTH NOTHING|C:CREDIT SUISSE BONDS=CHF 16.5 billion;;C:AFTER ONE WEEKEND=Zero
+1|THE STRANGE PART|B:Look at who got paid
+2|THE USUAL ORDER|C:FIRST TO LOSE=Shareholders
+3|BUT THIS TIME|C:SHAREHOLDERS RECEIVED=About CHF 3 billion
+4|THE BONDHOLDERS|S:ZERO
+5|THEY SUED|B:So they went to court
+6|THE COURT, 2025|C:THE ORDER HAD=No proper legal basis
+7|STILL ZERO|C:WAITING FOR=The top court
+8|INDIA'S OWN CASE|C:YES BANK=Already decided
+9|WHICH WAY?|B:Which way should this one go?
+@D167|Company filings; US bankruptcy court, 2017–18
+0|NOT ITS OWN LOAN|B:Toys R Us did not borrow it
+1|ITS BUYERS DID|S:ITS BUYERS DID
+2|THE BUYOUT, 2005|C:THREE INVESTORS PAID=About $6.6 billion
+3|MOSTLY BORROWED|C:THE DEBT WAS PUT ON=The toy shop itself
+4|EVERY YEAR|C:INTEREST=About $400 million
+5|THEN CAME ONLINE|B:Online shopping arrived
+6|THE RIVALS|C:SPENT ON=Websites and delivery
+7|TOYS R US|C:SPENT ON=Its lenders
+8|THE END, 2018|S:AMERICAN SHOPS CLOSED
+9|WHAT KILLED IT?|B:The internet, or the loan?

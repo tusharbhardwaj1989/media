@@ -169,5 +169,233 @@
    8,
    "Bad luck, or a missed warning?"
   ]
+ },
+ "D158": {
+  "head": "WEWORK",
+  "sub": "Six clues. One bankruptcy.",
+  "src": "WeWork IPO filing, 2019; court filing, 2023",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "$47 billion",
+    "rent promised to landlords",
+    "form"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "$47 billion",
+    "what investors said it was worth",
+    "chart"
+   ],
+   [
+    2,
+    "CLUE 3",
+    "15-year leases",
+    "desks rented by the month",
+    "clock"
+   ],
+   [
+    3,
+    "CLUE 4",
+    "The IPO papers",
+    "2019: the public reads them",
+    "lens"
+   ],
+   [
+    4,
+    "CLUE 5",
+    "$1.9 billion lost",
+    "on $1.8 billion of sales",
+    "lossd"
+   ],
+   [
+    5,
+    "CLUE 6",
+    "Six weeks",
+    "founder out, IPO dead",
+    "door"
+   ]
+  ],
+  "verdict": [
+   6,
+   "BANKRUPT, 2023"
+  ],
+  "ask": [
+   7,
+   "Bad idea, or just the price?"
+  ]
+ },
+ "D161": {
+  "head": "MUSK × TWITTER",
+  "sub": "Six clues. One clause.",
+  "src": "Merger agreement, April 2022; court filings",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "One clause",
+    "pulled him back",
+    "lens"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "$44 billion",
+    "agreed in April 2022",
+    "stackd"
+   ],
+   [
+    2,
+    "CLUE 3",
+    "Fake accounts",
+    "his reason to leave",
+    "crowd"
+   ],
+   [
+    3,
+    "CLUE 4",
+    "$1 billion fee",
+    "many thought: pay and go",
+    "door"
+   ],
+   [
+    4,
+    "CLUE 5",
+    "Another line",
+    "in the same contract",
+    "form"
+   ],
+   [
+    5,
+    "CLUE 6",
+    "“Finish the deal”",
+    "a court could order it",
+    "gavel"
+   ]
+  ],
+  "verdict": [
+   7,
+   "PAID IN FULL"
+  ],
+  "ask": [
+   8,
+   "Would you sign that clause?"
+  ]
+ },
+ "D163": {
+  "head": "EVERGRANDE",
+  "sub": "Six clues. Who gets paid?",
+  "src": "Liquidators' report; Hong Kong High Court, 2024",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "$45 billion",
+    "claimed by creditors",
+    "form"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "$255 million",
+    "sold in 18 months",
+    "stackd"
+   ],
+   [
+    2,
+    "CLUE 3",
+    "A giant builder",
+    "one of China's biggest",
+    "building"
+   ],
+   [
+    3,
+    "CLUE 4",
+    "Sell, then build",
+    "borrow, and go again",
+    "swap"
+   ],
+   [
+    4,
+    "CLUE 5",
+    "Borrowing limited",
+    "by Beijing",
+    "halt"
+   ],
+   [
+    5,
+    "CLUE 6",
+    "Court: close it",
+    "Hong Kong, 2024",
+    "gavel"
+   ]
+  ],
+  "verdict": [
+   6,
+   "OUT OF REACH"
+  ],
+  "ask": [
+   7,
+   "What is that win worth?"
+  ]
+ },
+ "D164": {
+  "head": "HP × AUTONOMY",
+  "sub": "Six clues. Who lost the rest?",
+  "src": "HP filing, 2012; London High Court, 2022 and 2025",
+  "cards": [
+   [
+    0,
+    "CLUE 1",
+    "$11 billion",
+    "paid by HP",
+    "stackd"
+   ],
+   [
+    1,
+    "CLUE 2",
+    "$8.8 billion gone",
+    "one year later",
+    "lossd"
+   ],
+   [
+    3,
+    "CLUE 3",
+    "False accounts",
+    "what HP blamed",
+    "lens"
+   ],
+   [
+    4,
+    "CLUE 4",
+    "London: fraud",
+    "says the civil judge",
+    "gavel"
+   ],
+   [
+    5,
+    "CLUE 5",
+    "US jury: cleared",
+    "a criminal trial, 2024",
+    "scales"
+   ],
+   [
+    7,
+    "CLUE 6",
+    "About $1 billion",
+    "HP's loss, says the judge",
+    "form"
+   ]
+  ],
+  "verdict": [
+   8,
+   "THE GAP IS HUGE"
+  ],
+  "ask": [
+   8,
+   "Who lost the rest?"
+  ]
  }
 }

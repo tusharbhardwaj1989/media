@@ -254,5 +254,723 @@
    9,
    "Brave move, or an expensive one?"
   ]
+ },
+ "D160": {
+  "head": "THE WARNER FIGHT",
+  "sub": "The loser got paid.",
+  "src": "Company announcements, 2025–2026",
+  "nodes": [
+   {
+    "id": "n",
+    "at": "tl",
+    "t": 0,
+    "icon": "tv",
+    "name": "Netflix",
+    "sub": "the first buyer"
+   },
+   {
+    "id": "w",
+    "at": "tr",
+    "t": [
+     0,
+     0.3
+    ],
+    "icon": "film",
+    "name": "Warner Bros",
+    "sub": "films, TV, news"
+   },
+   {
+    "id": "o",
+    "at": "br",
+    "t": [
+     1,
+     0.3
+    ],
+    "icon": "owners",
+    "name": "Warner's owners",
+    "sub": "the shareholders"
+   },
+   {
+    "id": "p",
+    "at": "bl",
+    "t": 2,
+    "icon": "camera",
+    "name": "Paramount",
+    "sub": "the rival buyer"
+   }
+  ],
+  "links": [
+   {
+    "a": "n",
+    "b": "w",
+    "t": [
+     0,
+     0.4
+    ]
+   },
+   {
+    "a": "w",
+    "b": "o",
+    "t": [
+     1,
+     0.5
+    ]
+   },
+   {
+    "a": "p",
+    "b": "o",
+    "t": [
+     2,
+     0.4
+    ],
+    "col": "#d9601a"
+   },
+   {
+    "a": "p",
+    "b": "n",
+    "t": [
+     7,
+     0.1
+    ],
+    "col": "#d9601a"
+   }
+  ],
+  "moves": [
+   {
+    "a": "w",
+    "b": "n",
+    "t": [
+     0,
+     1.2
+    ],
+    "kind": "cash",
+    "txt": "$",
+    "n": 7,
+    "gap": 0.4,
+    "dur": 1.0
+   },
+   {
+    "a": "p",
+    "b": "o",
+    "t": [
+     2,
+     1.0
+    ],
+    "kind": "cash",
+    "txt": "$",
+    "n": 8,
+    "gap": 0.35,
+    "dur": 1.0
+   },
+   {
+    "a": "p",
+    "b": "n",
+    "t": [
+     7,
+     0.3
+    ],
+    "kind": "cash",
+    "txt": "$",
+    "n": 6,
+    "gap": 0.25,
+    "dur": 0.8
+   },
+   {
+    "a": "p",
+    "b": "o",
+    "t": [
+     8,
+     0.2
+    ],
+    "kind": "cash",
+    "txt": "$",
+    "n": 6,
+    "gap": 0.3,
+    "dur": 0.9
+   }
+  ],
+  "tags": [
+   {
+    "mid": [
+     "n",
+     "w"
+    ],
+    "t": [
+     1,
+     0.8
+    ],
+    "end": 3,
+    "txt": "SIGNED"
+   },
+   {
+    "on": "n",
+    "t": [
+     3,
+     0.3
+    ],
+    "end": 5,
+    "txt": "WILL NOT PAY MORE",
+    "dy": -10
+   },
+   {
+    "on": "w",
+    "t": [
+     6,
+     0
+    ],
+    "end": 7,
+    "txt": "NOT WARNER"
+   },
+   {
+    "on": "p",
+    "t": [
+     7,
+     0.5
+    ],
+    "end": 9,
+    "txt": "PARAMOUNT PAID",
+    "dy": -130
+   }
+  ],
+  "cam": [
+   [
+    1,
+    "w",
+    1.35
+   ],
+   [
+    2,
+    "all",
+    1
+   ],
+   [
+    3,
+    "n",
+    1.4
+   ],
+   [
+    4,
+    "all",
+    1
+   ]
+  ],
+  "panels": [
+   {
+    "type": "num",
+    "t": 0,
+    "end": 1,
+    "pre": "$",
+    "to": 2.8,
+    "dec": 1,
+    "post": " billion",
+    "sub": "paid to Netflix, for losing",
+    "dur": 1.8
+   },
+   {
+    "type": "txt",
+    "t": 1,
+    "end": 2,
+    "txt": "A signed deal",
+    "sub": "Netflix would buy the studios"
+   },
+   {
+    "type": "num",
+    "t": 2,
+    "end": 3,
+    "pre": "$",
+    "to": 31,
+    "post": " a share",
+    "sub": "Paramount's offer, in cash, for everything"
+   },
+   {
+    "type": "txt",
+    "t": 3,
+    "end": 4,
+    "txt": "Netflix stops",
+    "sub": "it refused to go higher"
+   },
+   {
+    "type": "txt",
+    "t": 4,
+    "end": 5,
+    "txt": "The exit fee",
+    "sub": "the price of leaving a signed deal"
+   },
+   {
+    "type": "txt",
+    "t": 5,
+    "end": 7,
+    "txt": "So who paid?",
+    "sub": "think before you answer"
+   },
+   {
+    "type": "num",
+    "t": 7,
+    "end": 8,
+    "pre": "$",
+    "to": 2.8,
+    "dec": 1,
+    "post": " billion",
+    "sub": "covered by Paramount, to win",
+    "from": 2.8
+   },
+   {
+    "type": "txt",
+    "t": 8,
+    "txt": "October 2026",
+    "sub": "the deal closes"
+   }
+  ],
+  "ask": [
+   9,
+   "Smart exit, or missed chance?"
+  ]
+ },
+ "D162": {
+  "head": "SPACEX × XAI",
+  "sub": "One man. Both sides.",
+  "src": "SpaceX and xAI announcements, February 2026",
+  "nodes": [
+   {
+    "id": "m",
+    "at": "tl",
+    "t": 0,
+    "icon": "man",
+    "name": "Elon Musk",
+    "sub": "led both companies"
+   },
+   {
+    "id": "s",
+    "at": "bl",
+    "t": 1,
+    "icon": "rocket",
+    "name": "SpaceX",
+    "sub": "the buyer"
+   },
+   {
+    "id": "x",
+    "at": "tr",
+    "t": [
+     1,
+     0.5
+    ],
+    "icon": "chip",
+    "name": "xAI",
+    "sub": "the company sold"
+   },
+   {
+    "id": "i",
+    "at": "br",
+    "t": 6,
+    "icon": "judge",
+    "name": "Independent",
+    "sub": "directors and valuers"
+   }
+  ],
+  "links": [
+   {
+    "a": "m",
+    "b": "s",
+    "t": [
+     1,
+     0.6
+    ]
+   },
+   {
+    "a": "m",
+    "b": "x",
+    "t": [
+     1,
+     0.9
+    ]
+   },
+   {
+    "a": "s",
+    "b": "x",
+    "t": [
+     2,
+     0.9
+    ],
+    "col": "#d9601a"
+   },
+   {
+    "a": "i",
+    "b": "s",
+    "t": [
+     6,
+     0.4
+    ],
+    "col": "#2f8f5b"
+   },
+   {
+    "a": "i",
+    "b": "x",
+    "t": [
+     6,
+     0.7
+    ],
+    "col": "#2f8f5b"
+   }
+  ],
+  "moves": [
+   {
+    "a": "s",
+    "b": "x",
+    "t": [
+     3,
+     0.5
+    ],
+    "kind": "sh",
+    "txt": "SHARE",
+    "n": 11,
+    "gap": 0.33,
+    "dur": 1.0
+   }
+  ],
+  "tags": [
+   {
+    "on": "m",
+    "t": [
+     0,
+     1.1
+    ],
+    "end": 2,
+    "txt": "BUYER + SELLER",
+    "dy": 140
+   },
+   {
+    "mid": [
+     "s",
+     "x"
+    ],
+    "t": [
+     3,
+     3.6
+    ],
+    "end": 4,
+    "txt": "NO CASH"
+   },
+   {
+    "on": "m",
+    "t": [
+     5,
+     1.4
+    ],
+    "end": 6,
+    "txt": "WHO ARGUES?",
+    "dy": 140
+   },
+   {
+    "on": "m",
+    "t": [
+     7,
+     2.2
+    ],
+    "txt": "CANNOT VOTE",
+    "dy": 140
+   }
+  ],
+  "cam": [
+   [
+    0,
+    "m",
+    1.5
+   ],
+   [
+    1,
+    "all",
+    1
+   ],
+   [
+    5,
+    "m",
+    1.4
+   ],
+   [
+    6,
+    "all",
+    1
+   ]
+  ],
+  "panels": [
+   {
+    "type": "txt",
+    "t": 0,
+    "end": 1,
+    "txt": "Biggest takeover",
+    "sub": "on record, by reported price"
+   },
+   {
+    "type": "txt",
+    "t": 1,
+    "end": 3,
+    "txt": "February 2026",
+    "sub": "SpaceX buys xAI"
+   },
+   {
+    "type": "num",
+    "t": 3,
+    "end": 4,
+    "pre": "$",
+    "to": 250,
+    "post": " billion",
+    "sub": "reported, paid in SpaceX shares",
+    "dur": 2
+   },
+   {
+    "type": "txt",
+    "t": 4,
+    "end": 6,
+    "txt": "The hard part",
+    "sub": "who argues about the price?"
+   },
+   {
+    "type": "txt",
+    "t": 6,
+    "end": 7,
+    "txt": "Outside eyes",
+    "sub": "independent directors and valuers"
+   },
+   {
+    "type": "txt",
+    "t": 7,
+    "txt": "In India",
+    "sub": "related owners often cannot vote on it"
+   }
+  ],
+  "ask": [
+   8,
+   "Fair rule, or too strict?"
+  ]
+ },
+ "D166": {
+  "head": "AOL × TIME WARNER",
+  "sub": "The small one bought the big one.",
+  "src": "Merger announcement, January 2000; 2002 results",
+  "nodes": [
+   {
+    "id": "a",
+    "at": "tl",
+    "t": 0,
+    "icon": "modem",
+    "name": "AOL",
+    "sub": "dial-up internet"
+   },
+   {
+    "id": "t",
+    "at": "tr",
+    "t": [
+     0,
+     0.3
+    ],
+    "icon": "film",
+    "name": "Time Warner",
+    "sub": "CNN, HBO, films"
+   },
+   {
+    "id": "o",
+    "at": "br",
+    "t": [
+     2,
+     0.3
+    ],
+    "icon": "owners",
+    "name": "Their owners",
+    "sub": "got AOL's shares"
+   },
+   {
+    "id": "q",
+    "at": "bl",
+    "t": 4,
+    "icon": "people",
+    "name": "AOL's owners",
+    "sub": "took 55%"
+   }
+  ],
+  "links": [
+   {
+    "a": "a",
+    "b": "t",
+    "t": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "a": "t",
+    "b": "o",
+    "t": [
+     2,
+     0.5
+    ]
+   },
+   {
+    "a": "a",
+    "b": "o",
+    "t": [
+     3,
+     0.3
+    ],
+    "col": "#d9601a"
+   },
+   {
+    "a": "q",
+    "b": "a",
+    "t": [
+     4,
+     0.3
+    ],
+    "col": "#24508f"
+   }
+  ],
+  "moves": [
+   {
+    "a": "a",
+    "b": "t",
+    "t": [
+     0,
+     0.8
+    ],
+    "kind": "sh",
+    "txt": "SHARE",
+    "n": 6,
+    "gap": 0.45,
+    "dur": 1.0
+   },
+   {
+    "a": "a",
+    "b": "o",
+    "t": [
+     3,
+     0.5
+    ],
+    "kind": "sh",
+    "txt": "SHARE",
+    "n": 8,
+    "gap": 0.33,
+    "dur": 1.0
+   },
+   {
+    "a": "a",
+    "b": "q",
+    "t": [
+     4,
+     0.5
+    ],
+    "kind": "sh",
+    "txt": "SLICE",
+    "n": 6,
+    "gap": 0.3,
+    "dur": 0.8
+   }
+  ],
+  "tags": [
+   {
+    "on": "t",
+    "t": [
+     2,
+     1.6
+    ],
+    "end": 3,
+    "txt": "EARNED FAR MORE",
+    "dy": 150
+   },
+   {
+    "on": "a",
+    "t": [
+     5,
+     0.5
+    ],
+    "end": 7,
+    "txt": "BUBBLE BURSTS",
+    "dy": 140
+   },
+   {
+    "on": "t",
+    "t": [
+     7,
+     0.8
+    ],
+    "txt": "REAL BUSINESS",
+    "dy": 150
+   }
+  ],
+  "cam": [
+   [
+    1,
+    "a",
+    1.45
+   ],
+   [
+    2,
+    "t",
+    1.45
+   ],
+   [
+    3,
+    "all",
+    1
+   ]
+  ],
+  "panels": [
+   {
+    "type": "num",
+    "t": 0,
+    "end": 1,
+    "pre": "$",
+    "to": 99,
+    "post": " billion",
+    "sub": "almost: the loss it ended with",
+    "dur": 2.4
+   },
+   {
+    "type": "txt",
+    "t": 1,
+    "end": 3,
+    "txt": "January 2000",
+    "sub": "at the top of the internet boom"
+   },
+   {
+    "type": "txt",
+    "t": 3,
+    "end": 4,
+    "txt": "Paid in shares",
+    "sub": "because AOL's price was enormous"
+   },
+   {
+    "type": "donut",
+    "t": 4,
+    "end": 5,
+    "pct": 45,
+    "old": "AOL's owners, 55%",
+    "new": "Time Warner's owners"
+   },
+   {
+    "type": "txt",
+    "t": 5,
+    "end": 6,
+    "txt": "The bubble bursts",
+    "sub": "and the price falls with it"
+   },
+   {
+    "type": "num",
+    "t": 6,
+    "end": 7,
+    "pre": "$",
+    "to": 99,
+    "post": " billion",
+    "sub": "almost: the loss reported for 2002"
+   },
+   {
+    "type": "txt",
+    "t": 7,
+    "txt": "A lucky price",
+    "sub": "expensive shares, real business"
+   }
+  ],
+  "ask": [
+   8,
+   "Who was cheated, if anyone?"
+  ]
  }
 }

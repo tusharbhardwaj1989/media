@@ -10,6 +10,15 @@ IC={
 'owners':'<circle cx="66" cy="50" r="22" fill="#1c2230"/><rect x="38" y="76" width="56" height="70" rx="17" fill="#1c2230"/><rect x="108" y="84" width="76" height="58" rx="7" fill="#d9601a"/><path d="M130 84V70h32v14" fill="none" stroke="#1c2230" stroke-width="8"/>',
 'factory':'<path d="M18 148V80l42 26V80l42 26V80l42 26V28h34v120z" fill="#24508f"/><g fill="#fffdf8"><rect x="36" y="118" width="18" height="16"/><rect x="78" y="118" width="18" height="16"/><rect x="120" y="118" width="18" height="16"/></g>',
 'bank':'<path d="M100 18l84 44H16z" fill="#1c2230"/><g fill="#24508f"><rect x="32" y="70" width="20" height="58"/><rect x="72" y="70" width="20" height="58"/><rect x="110" y="70" width="20" height="58"/><rect x="150" y="70" width="20" height="58"/></g><rect x="16" y="134" width="168" height="16" fill="#1c2230"/>'}
+IC.update({
+'tv':'<rect x="18" y="22" width="164" height="100" rx="10" fill="#1c2230"/><rect x="30" y="34" width="140" height="76" rx="4" fill="#24508f"/><path d="M84 50l40 22-40 22z" fill="#fffdf8"/><path d="M70 146h60M100 122v24" stroke="#1c2230" stroke-width="11" stroke-linecap="round"/>',
+'film':'<rect x="26" y="62" width="148" height="88" rx="8" fill="#1c2230"/><g transform="rotate(-9 30 56)"><rect x="26" y="34" width="148" height="24" rx="4" fill="#d9601a"/><g fill="#fffdf8"><path d="M50 34h18l-12 24H38zM92 34h18l-12 24H80zM134 34h18l-12 24h-18z"/></g></g><path d="M86 86l34 20-34 20z" fill="#fffdf8"/>',
+'camera':'<rect x="26" y="62" width="104" height="76" rx="10" fill="#24508f"/><path d="M130 90l46-26v72l-46-26z" fill="#1c2230"/><circle cx="54" cy="38" r="22" fill="#d9601a"/><circle cx="102" cy="38" r="22" fill="#d9601a"/>',
+'rocket':'<path d="M100 8q34 34 34 82v28H66V90q0-48 34-82z" fill="#24508f"/><circle cx="100" cy="66" r="14" fill="#fffdf8"/><path d="M66 88l-24 34v16l24-12zM134 88l24 34v16l-24-12z" fill="#1c2230"/><path d="M84 122h32l-16 34z" fill="#d9601a"/>',
+'chip':'<rect x="52" y="34" width="96" height="96" rx="8" fill="#1c2230"/><rect x="72" y="54" width="56" height="56" rx="4" fill="#d9601a"/><path d="M72 34V14M100 34V14M128 34V14M72 150v-20M100 150v-20M128 150v-20M52 54H30M52 82H30M52 110H30M170 54h-22M170 82h-22M170 110h-22" stroke="#24508f" stroke-width="9"/>',
+'man':'<circle cx="100" cy="46" r="30" fill="#1c2230"/><path d="M48 152v-26q0-40 40-40h24q40 0 40 40v26z" fill="#24508f"/><path d="M92 86h16l6 40-14 14-14-14z" fill="#d9601a"/>',
+'judge':'<circle cx="60" cy="58" r="20" fill="#1c2230"/><rect x="34" y="82" width="52" height="66" rx="16" fill="#1c2230"/><rect x="100" y="36" width="78" height="100" rx="7" fill="#fffdf8" stroke="#24508f" stroke-width="7"/><path d="M116 64h46M116 84h46" stroke="#8b93a5" stroke-width="7"/><path d="M118 110l12 12 26-26" fill="none" stroke="#2f8f5b" stroke-width="10"/>',
+'modem':'<rect x="20" y="88" width="160" height="50" rx="9" fill="#24508f"/><g fill="#d9601a"><circle cx="46" cy="113" r="7"/><circle cx="70" cy="113" r="7"/><circle cx="94" cy="113" r="7"/></g><path d="M150 88V60M118 46q32-32 64 0M130 60q20-20 40 0" fill="none" stroke="#1c2230" stroke-width="9" stroke-linecap="round"/>'})
 def go(k):
     J=json.load(open('dealmap.json'))[k]; T=json.load(open('batch/dd_text.json'))[k]; wav=f'/home/claude/q1/vo/{k}.wav'
     S,TT,dur=sent_times(T,wav); d=round(dur+O+0.5,2)
@@ -41,7 +50,7 @@ def go(k):
         tl.append(f'tl.to("#cam",{{x:{tx},y:{ty},scale:{z},duration:.6,ease:"power3.inOut"}},{t(a)});')
     for i,p in enumerate(J['panels']):
         a=t(p['t']); e=t(p['end']) if 'end' in p else None
-        if p['type']=='num': body=f'<div class="nm">{p.get("pre","")}<span id="v{i}">{p["to"]:,}</span>{p["post"]}</div><div class="ns">{p["sub"]}</div>'; tl.append(f'(()=>{{const o={{v:{p.get("from",0)}}};tl.to(o,{{v:{p["to"]},duration:{p.get("dur",1.1)},ease:"power2.out",onUpdate:()=>{{document.getElementById("v{i}").textContent=Math.round(o.v).toLocaleString("en-IN")}}}},{a});}})();')
+        if p['type']=='num': body=f'<div class="nm">{p.get("pre","")}<span id="v{i}">{p["to"]:,}</span>{p["post"]}</div><div class="ns">{p["sub"]}</div>'; tl.append(f'(()=>{{const o={{v:{p.get("from",0)}}};tl.to(o,{{v:{p["to"]},duration:{p.get("dur",1.1)},ease:"power2.out",onUpdate:()=>{{document.getElementById("v{i}").textContent={"o.v.toFixed("+str(p["dec"])+")" if p.get("dec") else "Math.round(o.v).toLocaleString(\"en-IN\")"}}}}},{a});}})();')
         elif p['type']=='txt': body=f'<div class="nm">{p["txt"]}</div><div class="ns">{p["sub"]}</div>'
         else:
             body=f'<svg class="dn" viewBox="0 0 230 230"><circle cx="115" cy="115" r="78" fill="none" stroke="#24508f" stroke-width="58"/><circle id="dz{i}" cx="115" cy="115" r="78" fill="none" stroke="#d9601a" stroke-width="58" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 115 115)"/></svg><div class="dl"><p><i style="background:#24508f"></i>{p["old"]}</p><p><i style="background:#d9601a"></i>{p["new"]}</p><small>Illustration, not to scale</small></div>'
@@ -49,7 +58,7 @@ def go(k):
         pn.append(f'<div id="p{i}" class="pn">{body}</div>')
         tl.append((f'tl.fromTo("#p{i}",{{scale:.96}},{{scale:1,duration:.4}},0);' if a==0 else f'tl.fromTo("#p{i}",{{opacity:0,y:50}},{{opacity:1,y:0,duration:.3,ease:"back.out(1.5)"}},{a});')+(f'tl.to("#p{i}",{{opacity:0,duration:.12}},{e-.12:.2f});' if e else ''))
     q,qt=J['ask']; dc=next(i for i,s in enumerate(S) if s.startswith('This explains the deal')); cp=''
-    for i in range(q): cp+=f'<div id="c{i}" class="cp">{S[i]}</div>'; tl.append(f'tl.fromTo("#c{i}",{{opacity:{1 if i==0 else 0}}},{{opacity:1,duration:.1}},{t(i)});tl.to("#c{i}",{{opacity:0,duration:.08}},{t(i+1)-.08:.2f});')
+    for i in range(q): cp+=f'<div id="c{i}" class="cp">{S[i].replace('x A I','xAI').replace('U B S','UBS')}</div>'; tl.append(f'tl.fromTo("#c{i}",{{opacity:{1 if i==0 else 0}}},{{opacity:1,duration:.1}},{t(i)});tl.to("#c{i}",{{opacity:0,duration:.08}},{t(i+1)-.08:.2f});')
     tl.append(f'tl.fromTo("#ask",{{opacity:0,y:60}},{{opacity:1,y:0,duration:.35,ease:"back.out(1.6)"}},{t(q)});tl.fromTo("#dis",{{opacity:0}},{{opacity:1,duration:.3}},{t(dc)});')
     css='''#rt2{position:absolute;inset:0;background:#f4f2ec;overflow:hidden;font-family:"InterX",sans-serif;color:#1c2230}#rt2:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#cfcabb 3px,transparent 3.5px);background-size:54px 54px}
 .hd{position:absolute;left:60px;top:172px;width:854px;display:flex;justify-content:space-between;align-items:center}.hd b{font-size:58px;font-weight:800;letter-spacing:-1px}.hd span{font-size:29px;font-weight:800;color:#fff;background:#d9601a;padding:10px 18px;border-radius:6px}.hs{position:absolute;left:60px;top:252px;font-size:36px;font-weight:600;color:#59627a}
