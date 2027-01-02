@@ -27,8 +27,10 @@ add('Nobody independent',ask('Nobody independent<br>has <u>tested the range</u>.
 add('But American officials',split(['The CIA’s view','made in Cuba: cannot reach America'],['Trump','“a deadly threat”'],0),'Two US officials to CBS News, 30 December 2026');
 add('Trump calls them',split(['The CIA’s view','made in Cuba: cannot reach America'],['Trump','“a deadly threat”'],1));
 add('some of the weapons',split(['From Iran?','Trump says it is possible'],['No','says Iran'],2));
-add('There is one more',map({world:1,pts:[{at:[-78,22],t:'CUBA',dx:-30,an:'end'},{at:[56.3,26.5],t:'IRAN · HORMUZ',dx:28,dy:-22}],box:['Two fronts?',''],bp:'bc'}));
-add('Is this a warning',split(['A warning shot?','One strike, then talks'],['Another front?','One strike, then the next']));
+add('There is one more',ask('One more<br>military question'));
+add('Cuba is no longer',map({world:1,pts:[{at:[-78,22],t:'CUBA',dx:-30,an:'end'},{at:[51.4,35.7],t:'IRAN',dx:28,dy:-22}],box:['Two places under fire',''],bp:'bc'}));
+add('On Friday night',list('Friday, 1 January, evening in Washington',[['New attack on Iran','by the United States and Israel'],['The first big one in months','']],2),'CBS News, NPR, Axios: 1 and 2 January 2027');
+add('So was Havana',split(['A warning shot?','One strike, then talks'],['One front?','Of a larger war']));
 add('In war, that depends',ask('It depends on<br>the answer.'));
 add('And whether America',ask('Two words<br><u>decide the law</u>'));
 ch(3);
@@ -131,7 +133,7 @@ add('That is a careful',tiles([['A trade deal','with Washington'],['Old ties','w
 add('And this is why',ask('Which rule is<br>still alive?'));
 ch(9);
 add('@start',ask('Where things stood<br><u>on 2 January</u>'));
-add('Trump says that all',list('Washington',[['“All options are open”','asked about ground troops'],['The Castro family','he expects them to leave']],2),'31 December, Mar-a-Lago');
+add('America is at war',list('Since Friday night',[['Iran','America is at war there again'],['Everything else','may slow down']],2));add('On Cuba, Trump',list('Washington',[['“All options are open”','asked about ground troops'],['The Castro family','he expects them to leave']],2),'31 December, Mar-a-Lago');
 add('The Wall Street Journal',list('Reported, not confirmed',[['A possible second strike','American forces are getting ready'],['No decision yet','by the president']],2),'The Wall Street Journal, 1 January 2027');add('Cuba says that it is ready',list('Havana',[['Ready to talk',''],['Not under pressure','']],2));
 add('And America\'s intelligence',`<div class="doc"><h5>FOUR US INTELLIGENCE CHIEFS TO CONGRESS · 31 DECEMBER 2026</h5><div class="dt em"><i></i><i></i><i></i><i style="width:55%"></i></div><div class="df">Five pages, since made public</div></div>`);
 add('They say that Cuba was',split(['They say','Cuba was building drones faster, to guard against an American attack'],['They do not say','Cuba was about to attack'],0),'AP, PBS, UPI, 1 January');
