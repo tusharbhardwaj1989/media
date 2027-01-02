@@ -1,7 +1,7 @@
 # description for N1; chapters are filled from the build output
 import sys
 ch=open('/home/claude/q1/lout/chapters.txt').read().strip()
-d=f"""On 28 December 2026, American jets bombed four warehouses in the port of Havana. Washington says they held attack drones. Cuba says it has no weapons meant for attacking America. This is the full picture: the drones, Article 51 of the UN Charter, the new US Congress, the money, the migrants, and one sentence Cuba was made to write down in 1901.
+d=f"""On 28 December 2026, American jets bombed four warehouses in the port of Havana. Washington says they held attack drones. Cuba now admits that drones were made there, but says they were for defence and could not fly further than 10 km. This is the full picture: the drones, Article 51 of the UN Charter, the new US Congress, the money, the migrants, and one sentence Cuba was made to write down in 1901.
 
 Both sides' best case, and no verdict. Facts as known on Saturday, 2 January 2027.
 
@@ -14,6 +14,8 @@ Visit the channel: https://www.youtube.com/@UneasyHistoryDocs
 
 Sources
 - Strike, briefing and damage: CBS News, USNI News, Cuban government statements
+- The plant and its drones: NPR, AP and Reuters on the tour of 1 January 2027; CBS News on the CIA's view, 30 December 2026
+- Possible second strike: The Wall Street Journal, 1 January 2027
 - Article 51, "the threat was building" and the letter of law experts: CNN, TIME, The Hill; UN Charter (un.org)
 - 1962 legal opinions: Lawfare; US State Department, Office of the Historian
 - Polls: YouGov, 28 December 2026; Florida International University poll of Cuban Americans, September 2026

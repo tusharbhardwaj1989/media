@@ -182,44 +182,86 @@
 {
 "name": "N1_2_08",
 "ch": 2,
-"s": "Independent experts",
+"s": "On Friday, Cuba",
 "pos": 502
 },
 {
 "name": "N1_2_09",
 "ch": 2,
-"s": "But pictures alone",
-"pos": 631
+"s": "Its director admitted",
+"pos": 564
 },
 {
 "name": "N1_2_10",
 "ch": 2,
-"s": "And the president himself",
-"pos": 687
+"s": "up to thirty",
+"pos": 615
 },
 {
 "name": "N1_2_11",
 "ch": 2,
-"s": "There is one more",
-"pos": 758
+"s": "Before that",
+"pos": 667
 },
 {
 "name": "N1_2_12",
 "ch": 2,
-"s": "Is this a warning",
-"pos": 889
+"s": "He says that the drones",
+"pos": 743
 },
 {
 "name": "N1_2_13",
 "ch": 2,
-"s": "In war, that depends",
-"pos": 946
+"s": "Florida is a hundred",
+"pos": 831
 },
 {
 "name": "N1_2_14",
 "ch": 2,
+"s": "Nobody independent",
+"pos": 868
+},
+{
+"name": "N1_2_15",
+"ch": 2,
+"s": "But American officials",
+"pos": 910
+},
+{
+"name": "N1_2_16",
+"ch": 2,
+"s": "Trump calls them",
+"pos": 1022
+},
+{
+"name": "N1_2_17",
+"ch": 2,
+"s": "some of the weapons",
+"pos": 1070
+},
+{
+"name": "N1_2_18",
+"ch": 2,
+"s": "There is one more",
+"pos": 1136
+},
+{
+"name": "N1_2_19",
+"ch": 2,
+"s": "Is this a warning",
+"pos": 1267
+},
+{
+"name": "N1_2_20",
+"ch": 2,
+"s": "In war, that depends",
+"pos": 1324
+},
+{
+"name": "N1_2_21",
+"ch": 2,
 "s": "And whether America",
-"pos": 1002
+"pos": 1380
 },
 {
 "name": "N1_3_01",
@@ -842,97 +884,103 @@
 {
 "name": "N1_9_03",
 "ch": 9,
-"s": "Cuba says that it is ready",
+"s": "The Wall Street Journal",
 "pos": 150
 },
 {
 "name": "N1_9_04",
 "ch": 9,
-"s": "And America's intelligence",
-"pos": 210
+"s": "Cuba says that it is ready",
+"pos": 284
 },
 {
 "name": "N1_9_05",
 "ch": 9,
-"s": "They say that Cuba was",
-"pos": 270
+"s": "And America's intelligence",
+"pos": 344
 },
 {
 "name": "N1_9_06",
 "ch": 9,
-"s": "They do not say",
-"pos": 354
+"s": "They say that Cuba was",
+"pos": 404
 },
 {
 "name": "N1_9_07",
 "ch": 9,
-"s": "So here is the case",
-"pos": 401
+"s": "They do not say",
+"pos": 488
 },
 {
 "name": "N1_9_08",
 "ch": 9,
-"s": "And here is the case",
-"pos": 589
+"s": "So here is the case",
+"pos": 535
 },
 {
 "name": "N1_9_09",
 "ch": 9,
-"s": "Which one is right",
-"pos": 755
+"s": "And here is the case",
+"pos": 723
 },
 {
 "name": "N1_9_10",
 "ch": 9,
-"s": "So watch six",
-"pos": 828
+"s": "Which one is right",
+"pos": 889
 },
 {
 "name": "N1_9_11",
 "ch": 9,
-"s": "One: does",
-"pos": 849
+"s": "So watch six",
+"pos": 962
 },
 {
 "name": "N1_9_12",
 "ch": 9,
-"s": "Two: does",
-"pos": 889
+"s": "One: does",
+"pos": 983
 },
 {
 "name": "N1_9_13",
 "ch": 9,
-"s": "Three: how",
-"pos": 944
+"s": "Two: does",
+"pos": 1023
 },
 {
 "name": "N1_9_14",
 "ch": 9,
-"s": "Four: does",
-"pos": 1008
+"s": "Three: how",
+"pos": 1078
 },
 {
 "name": "N1_9_15",
 "ch": 9,
-"s": "Five: do",
-"pos": 1042
+"s": "Four: does",
+"pos": 1142
 },
 {
 "name": "N1_9_16",
 "ch": 9,
-"s": "And six:",
-"pos": 1089
+"s": "Five: do",
+"pos": 1176
 },
 {
 "name": "N1_9_17",
 "ch": 9,
-"s": "If you had to choose",
-"pos": 1166
+"s": "And six:",
+"pos": 1223
 },
 {
 "name": "N1_9_18",
 "ch": 9,
+"s": "If you had to choose",
+"pos": 1300
+},
+{
+"name": "N1_9_19",
+"ch": 9,
 "s": "For the full picture",
-"pos": 1335
+"pos": 1469
 }
 ]
