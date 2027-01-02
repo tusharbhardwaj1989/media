@@ -1,0 +1,10 @@
+from playwright.sync_api import sync_playwright
+js='''(k)=>{const P=d3.geoMercator().center(k=='a'?[-80.9,23.9]:[-79.6,23.4]).scale(k=='a'?4300:3300).translate([k=='a'?820:640,400]),g=d3.geoPath(P),h=P(HAV);
+const M=FE.map(f=>`<path d="${g(f)||''}" fill="${f.properties.name=='Cuba'?'#c8392b':f.properties.name[0]=='U'?'#3e6a8e':'#33424e'}" stroke="#0c2233" stroke-width="2"/>`).join('');
+const X={a:`${rect(0,0,1280,720,'#0c2233')}${M}<circle cx="${h[0]}" cy="${h[1]}" r="120" fill="${Y}" opacity=".35"/><circle cx="${h[0]}" cy="${h[1]}" r="70" fill="${Y}" opacity=".7"/><circle cx="${h[0]}" cy="${h[1]}" r="32" fill="#fff"/>${[0,1,2,3].map(i=>jet(h[0]+90+i*95,h[1]-190-i*48,215,.8)).join('')}${rect(0,0,470,720,'#0a0f14',0,'opacity=".78"')}${T('WHY',50,250,210,C,{a:'start'})}${T('CUBA?',50,470,210,R,{a:'start'})}${T('THE FULL PICTURE',54,600,60,Y,{a:'start'})}`,
+b:`${rect(0,0,1280,720,'#2b1512')}<g transform="translate(900 370) scale(.78)">${paper(0,0,820,800,4,ser('PLATT AMENDMENT',0,-280,68)+rect(-340,-250,680,6,'#1b1b1b')+ser('the United States',0,-130,78)+ser('may exercise',0,-30,78)+rect(-385,40,770,230,Y)+ser('THE RIGHT',0,135,104)+ser('TO INTERVENE',0,240,98)+ser('1901',0,345,56,'#6b6250'))}</g>${T('1 SENTENCE',40,270,140,C,{a:'start'})}${T('STARTED',40,430,140,C,{a:'start'})}${T('THIS',40,610,170,R,{a:'start'})}`,
+c:`${rect(0,0,640,720,'#1f4f78')}${rect(640,0,640,720,'#7d1420')}${jet(330,500,70,2.6)}<g transform="translate(900 200) scale(1)">${M.replace(/transform/g,'')? '' : ''}</g>${T('BOMB FIRST?',640,210,200,C)}${T('SELF-DEFENCE',960,470,120,C)}${T('OR NOT?',960,610,130,Y)}`};
+document.body.innerHTML=`<svg width="1280" height="720" viewBox="0 0 1280 720" style="display:block">${X[k]}</svg>`}'''
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox','--allow-file-access-from-files']);g=b.new_page(viewport={'width':1280,'height':720});g.goto('file:///home/claude/q1/sv/p.html')
+    for k in 'abc': g.evaluate(js,k);g.screenshot(path=f't_{k}.jpg',type='jpeg',quality=93)
