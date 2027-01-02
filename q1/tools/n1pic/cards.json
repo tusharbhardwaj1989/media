@@ -8,65 +8,131 @@
 {
 "name": "N1_1_02",
 "ch": 1,
+"s": "four American fighter",
+"pos": 54
+},
+{
+"name": "N1_1_03",
+"ch": 1,
+"s": "thirty-two bombs",
+"pos": 89
+},
+{
+"name": "N1_1_04",
+"ch": 1,
 "s": "They hit four",
 "pos": 129
 },
 {
-"name": "N1_1_03",
+"name": "N1_1_05",
 "ch": 1,
 "s": "Washington says the buildings",
 "pos": 155
 },
 {
-"name": "N1_1_04",
+"name": "N1_1_06",
 "ch": 1,
 "s": "Cuba says it has",
 "pos": 257
 },
 {
-"name": "N1_1_05",
+"name": "N1_1_07",
 "ch": 1,
 "s": "One person was hurt",
 "pos": 314
 },
 {
-"name": "N1_1_06",
+"name": "N1_1_08",
 "ch": 1,
 "s": "The top American general",
 "pos": 399
 },
 {
-"name": "N1_1_07",
+"name": "N1_1_09",
 "ch": 1,
 "s": "Within hours, Cuba cut",
 "pos": 458
 },
 {
-"name": "N1_1_08",
+"name": "N1_1_10",
 "ch": 1,
 "s": "So that is what happened",
 "pos": 502
 },
 {
-"name": "N1_1_09",
+"name": "N1_1_11",
 "ch": 1,
 "s": "But this one strike",
 "pos": 528
 },
 {
-"name": "N1_1_10",
+"name": "N1_1_12",
+"ch": 1,
+"s": "weapons, law",
+"pos": 579
+},
+{
+"name": "N1_1_13",
+"ch": 1,
+"s": "law, votes",
+"pos": 588
+},
+{
+"name": "N1_1_14",
+"ch": 1,
+"s": "votes, money",
+"pos": 593
+},
+{
+"name": "N1_1_15",
+"ch": 1,
+"s": "money, migrants",
+"pos": 600
+},
+{
+"name": "N1_1_16",
+"ch": 1,
+"s": "migrants, and",
+"pos": 607
+},
+{
+"name": "N1_1_17",
+"ch": 1,
+"s": "one old sentence",
+"pos": 621
+},
+{
+"name": "N1_1_18",
+"ch": 1,
+"s": "Cuba was forced",
+"pos": 643
+},
+{
+"name": "N1_1_19",
 "ch": 1,
 "s": "Take any one",
 "pos": 702
 },
 {
-"name": "N1_1_11",
+"name": "N1_1_20",
+"ch": 1,
+"s": "you will think",
+"pos": 734
+},
+{
+"name": "N1_1_21",
 "ch": 1,
 "s": "Put them together",
 "pos": 778
 },
 {
-"name": "N1_1_12",
+"name": "N1_1_22",
+"ch": 1,
+"s": "the headline looks",
+"pos": 801
+},
+{
+"name": "N1_1_23",
 "ch": 1,
 "s": "Start with the drones",
 "pos": 837

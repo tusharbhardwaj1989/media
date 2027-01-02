@@ -32,7 +32,7 @@ with sync_playwright() as p:
         cnt[k['ch']]=cnt.get(k['ch'],0)+1; name=f"N1_{k['ch']}_{cnt[k['ch']]:02d}"; T=J[f"N1_{k['ch']}"]
         pos=0 if k['s']=='@start' else T.find(k['s'])
         if k['s']=='No.': pos=T.find('No. America has')
-        assert pos>=0 and (k['s']=='@start' or k['s'] in('No.',) or pos==0 or T[pos-2] in '.?!]'),(name,k['s'],pos)
+        assert pos>=0 and (k['s']=='@start' or k['s'][0].islower() or k['s'] in('Cuba was forced','thirty-two bombs','four American fighter') or k['s'] in('No.',) or pos==0 or T[pos-2] in '.?!]'),(name,k['s'],pos)
         assert not out or out[-1]['ch']!=k['ch'] or pos>out[-1]['pos'],(name,'order')
         out.append(dict(name=name,ch=k['ch'],s=k['s'],pos=pos))
         if only and name not in only: continue

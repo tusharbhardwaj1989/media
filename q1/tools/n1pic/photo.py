@@ -4,7 +4,8 @@ from playwright.sync_api import sync_playwright
 J=json.load(open(sys.argv[1]));os.makedirs('over',exist_ok=True)
 CH=['','The strike','The drones','Two words in the UN Charter','The Congress that arrives today','Who speaks for Cuba?','The money and the boats','The clause','Who backs whom','Six things to watch']
 # card: (name part, title html, tag, object-position)
-M={'N1_1_08':('ISS036','One strike.<br>Six stories.','REAL PHOTO · Havana from space, NASA','50% 50%'),
+M={'N1_1_02':('8859376','Four jets.','FILE PHOTO · F-35A, US Air Force','50% 40%'),
+'N1_1_10':('ISS036','One strike.<br>Six stories.','REAL PHOTO · Havana from space, NASA','50% 50%'),
 'N1_2_05':('ISS-42','Florida: <u>ships and bases</u>','REAL PHOTO · Florida and Key West, NASA','50% 50%'),
 'N1_2_06':('8859376','That is the<br>military case.','FILE PHOTO · F-35A, US Air Force','50% 40%'),
 'N1_2_12':('GBU39','A warning shot?<br><u>Or another front?</u>','FILE PHOTO · F-35 and small bombs, not this strike','50% 50%'),

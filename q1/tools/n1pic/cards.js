@@ -1,6 +1,6 @@
 ch(1);
 add('Before dawn on Monday',map({hl:US,c:[-79,24],pts:[{at:HAV,t:'HAVANA',dx:-24,an:'end',fs:58},{at:MIA,t:'Miami',col:B}],box:['28 December 2026','Four fighter jets · 32 bombs'],bp:'tr'}),'Pentagon briefing, CBS News');
-add('They hit four',`<div class="ctr"><div class="wh">${'<div><i></i></div>'.repeat(4)}</div><div class="bl">Four warehouses, Port of Havana</div></div>`,'Pentagon briefing');
+add('four American fighter',ask('Four jets.'));add('thirty-two bombs',big('32','bombs','on the port of Havana'));add('They hit four',`<div class="ctr"><div class="wh">${'<div><i></i></div>'.repeat(4)}</div><div class="bl">Four warehouses, Port of Havana</div></div>`,'Pentagon briefing');
 const s12=[['Washington says','The buildings held attack drones and torpedoes that could threaten the United States'],['Cuba says','It has no weapons meant for attacking America']];
 add('Washington says the buildings',split(...s12,0));add('Cuba says it has',split(...s12,1));
 const f1=[['1 person hurt','according to the Cuban government'],['No deaths reported',''],['Cuba was warned before','according to General Dan Caine']];
@@ -8,7 +8,7 @@ add('One person was hurt',list('',f1,2));add('The top American general',list('',
 add('Within hours, Cuba cut',`<div class="ctr"><div class="cut"><b>United States</b><s></s><em>✕</em><s></s><b>Cuba</b></div><div class="bl">Diplomatic ties cut</div><div class="bs">28 December 2026</div></div>`);
 const S6=['Weapons','Law','Votes','Money','Migrants','One old sentence'];
 add('So that is what happened',ask('One strike.<br>Six stories.'));
-add('But this one strike',tiles(S6,'all'));add('Take any one',tiles(S6,3));add('Put them together',tiles(S6,'all'));add('Start with the drones',tiles(S6,0));
+add('But this one strike',ask('Six stories<br><u>at once</u>'));add('weapons, law',tiles(S6,0));add('law, votes',tiles(S6,1));add('votes, money',tiles(S6,2));add('money, migrants',tiles(S6,3));add('migrants, and',tiles(S6,4));add('one old sentence',tiles(S6,5));add('Cuba was forced',big('1901','one old sentence','that Cuba was forced to write down'));add('Take any one',tiles(S6,2));add('you will think',ask('“Now I understand it.”'));add('Put them together',tiles(S6,'all'));add('the headline looks',ask('The headline<br><u>looks different</u>'));add('Start with the drones',ask('First: <u>the drones</u>'));
 ch(2);
 add('What was in those',ask('What was in<br>the warehouses?'));
 add('American officials told',big('300+','military drones','bought from Russia and Iran since 2023, US officials said in May 2026'),'A claim by US officials, Axios');
@@ -44,7 +44,7 @@ add('So the law can judge',split(['The law','It can judge'],['But','It cannot st
 add('That leaves one place',ask('One place can.<br><u>Washington</u>'));
 ch(4);
 add('The American constitution',doc('CONSTITUTION OF THE UNITED STATES · ARTICLE I','<mark>The Congress</mark> shall have Power … To <mark>declare War</mark>','Section 8'),'National Archives, Washington');
-const T4=[['December','Old Congress goes home'],['28 Dec','The strike'],['3 Jan','New Congress sits'],['5 Jan','First vote planned']];
+const T4=[['December','Old Congress goes home'],['28 Dec','The strike'],['3 Jan','New Congress'],['5 Jan','First vote (plan)']];
 add('The strike came a few',time(T4,2));add('And it came a few',time(T4,3));
 add('From the third',split(['House','Democratic majority'],['Senate','Democratic majority']));
 add('Their leaders say',time(T4,4),'The Hill, 31 December');
