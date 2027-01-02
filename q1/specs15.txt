@@ -9,7 +9,7 @@ D159|Anthropic prospectus and results, 2026
 7|WHO IS IN CONTROL?|B:Not the people who bought shares
 8|A TRUST DECIDES|C:CAN CHOOSE=Most of the board;;C:MONEY AT STAKE=None
 9|WHAT IS IT?|B:Safeguard, or blind spot?
-@D165|FINMA order, March 2023; Swiss court, 2025
+@D165|FINMA, 2023; Swiss court, 2025
 0|WORTH NOTHING|C:CREDIT SUISSE BONDS=CHF 16.5 billion;;C:AFTER ONE WEEKEND=Zero
 1|THE STRANGE PART|B:Look at who got paid
 2|THE USUAL ORDER|C:FIRST TO LOSE=Shareholders
@@ -20,7 +20,7 @@ D159|Anthropic prospectus and results, 2026
 7|STILL ZERO|C:WAITING FOR=The top court
 8|INDIA'S OWN CASE|C:YES BANK=Already decided
 9|WHICH WAY?|B:Which way should this one go?
-@D167|Company filings; US bankruptcy court, 2017–18
+@D167|Company filings; US court, 2017
 0|NOT ITS OWN LOAN|B:Toys R Us did not borrow it
 1|ITS BUYERS DID|S:ITS BUYERS DID
 2|THE BUYOUT, 2005|C:THREE INVESTORS PAID=About $6.6 billion
@@ -29,5 +29,5 @@ D159|Anthropic prospectus and results, 2026
 5|THEN CAME ONLINE|B:Online shopping arrived
 6|THE RIVALS|C:SPENT ON=Websites and delivery
 7|TOYS R US|C:SPENT ON=Its lenders
-8|THE END, 2018|S:AMERICAN SHOPS CLOSED
+8|THE END, 2018|S:SHOPS CLOSED
 9|WHAT KILLED IT?|B:The internet, or the loan?
